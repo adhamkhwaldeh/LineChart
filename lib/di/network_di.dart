@@ -2,6 +2,7 @@ import 'package:flutter_pretty_dio_logger/flutter_pretty_dio_logger.dart';
 import 'package:dio/dio.dart';
 import 'package:injectable/injectable.dart';
 import 'package:enpal_assignment/di/env.dart';
+import 'package:enpal_assignment/api_services/interceptors/dio_header_interceptor.dart';
 
 @module
 abstract class NetworkDi {
@@ -13,7 +14,7 @@ abstract class NetworkDi {
     dio.options.connectTimeout = const Duration(seconds: 10);
     
     //We can add any Interceptor here
-    // dio.interceptors.add(DioHeaderInterceptors());
+     dio.interceptors.add(DioHeaderInterceptors());
 
     if (Env.data.debugApiClient) {
       dio.interceptors.add(

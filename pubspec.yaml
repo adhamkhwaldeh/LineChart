@@ -38,6 +38,7 @@ dependencies:
   # Great library for utilities, localization, themes, observation, navigation and dependencies
   # I'm using it here mainly for localization, navigation and themes
   # I'm not using it as state management either here or in other applications
+  # Great library for utilities , observation , navigation and dependencies
   get: ^4.1.1
 
   # Dependency injection library
@@ -45,7 +46,7 @@ dependencies:
   injectable: ^2.1.2
 
   #I'm using it here for the states and events (almost as sealed class)
-  freezed_annotation: ^2.2.0
+  freezed_annotation: ^3.0.0-0.0.dev
 
   # Networking library
   dio: ^5.2.1+1
@@ -61,9 +62,10 @@ dependencies:
 
   # I'm using hooks instead of stateful widget
   flutter_hooks: ^0.20.5
+  hooked_bloc: ^1.6.0
 
   # VelocityX for UI Chain features as swift UI
-  velocity_x: ^4.1.0
+  velocity_x: ^4.3.0
 
   # Shared preferences
   shared_preferences: ^2.0.3 #for storing user credentials persistence
@@ -87,6 +89,16 @@ dependencies:
   #To relaunch the application after changing the language or the theme
   flutter_phoenix: ^1.0.0
   intl: ^0.20.2
+
+  provider: ^6.0.3
+  
+  getwidget: ^5.0.0
+
+  #Shimmer library
+  shimmer: ^3.0.0
+
+  # Paging options
+  infinite_scroll_pagination: ^4.1.0
 
 dev_dependencies:
   flutter_test:

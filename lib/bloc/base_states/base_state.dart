@@ -29,7 +29,6 @@ class BaseState<T> with _$BaseState {
   const factory BaseState.loadedSuccessfully({required T data}) =
       BaseStateLoadedSuccessfully<T>;
 
-  const factory BaseState.listLoadedSuccessfully({
-    required List<T> data,
-  }) = BaseStateListLoadedSuccessfully<T>;
+  const factory BaseState.listLoadedSuccessfully({required List<T> data,required bool lastPage}) =
+      BaseStateListLoadedSuccessfully<T>;
 }

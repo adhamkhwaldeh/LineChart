@@ -4,6 +4,26 @@ import 'package:shared_preferences/shared_preferences.dart';
 @lazySingleton
 class GeneralRepository {
   final SharedPreferences sharedPreferences;
+  
+  static const String _userTag = "User_Tag";
+
+  setLoggedUser(SignInResponse loggedUser) async {
+    await sharedPreferences.setString(_userTag, json.encode(loggedUser));
+  }
+
+  Future<SignInResponse?> getLoggedUser() async {
+    String? user = sharedPreferences.getString(_userTag);
+    if ((user?.isNotEmpty ?? false) == true) {
+      return SignInResponse.fromJson(
+          Map<String, dynamic>.from(json.decode(user!)));
+    }
+    return null;
+  }
+
+  void clearLoggedUser() async {
+    await sharedPreferences.remove(_userTag);
+  }
+  
 
   static const String _appNotificationTag = "appNotificationTag";
 

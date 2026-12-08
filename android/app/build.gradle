@@ -24,16 +24,21 @@ if (flutterVersionName == null) {
 
 android {
     namespace "com.enpal.assignment.enpal_assignment"
-    compileSdk flutter.compileSdkVersion
-    ndkVersion flutter.ndkVersion
+     compileSdkVersion 36
+     buildToolsVersion "36.1.0"
+     ndkVersion = "29.0.14206865"
 
     compileOptions {
-        sourceCompatibility JavaVersion.VERSION_1_8
-        targetCompatibility JavaVersion.VERSION_1_8
+       // Flag to enable support for the new language APIs
+        coreLibraryDesugaringEnabled true
+
+        // Sets Java compatibility to Java 8
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
     }
 
     kotlinOptions {
-        jvmTarget = '1.8'
+       jvmTarget = '17'
     }
 
     sourceSets {
@@ -45,8 +50,8 @@ android {
         applicationId "com.enpal.assignment.enpal_assignment"
         // You can update the following values to match your application needs.
         // For more information, see: https://docs.flutter.dev/deployment/android#reviewing-the-gradle-build-configuration.
-        minSdkVersion flutter.minSdkVersion
-        targetSdkVersion flutter.targetSdkVersion
+        minSdkVersion 24
+        targetSdkVersion 36
         versionCode flutterVersionCode.toInteger()
         versionName flutterVersionName
     }
