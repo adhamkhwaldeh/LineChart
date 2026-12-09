@@ -1,4 +1,4 @@
-import 'package:enpal_assignment/bloc/base_events/base_event.dart';
+import 'package:enpal_assignment/bloc/base_events/monitoring_event.dart';
 import 'package:enpal_assignment/bloc/monitoring_bloc.dart';
 import 'package:enpal_assignment/data/models/monitoring_filter_model.dart';
 import 'package:enpal_assignment/data/models/monitoring_model.dart';
@@ -23,7 +23,7 @@ class LineGraphWidget extends HookWidget {
   @override
   Widget build(BuildContext context) {
     useEffect(() {
-      bloc.add(BaseEventPollingForMonitoring(monitoringFilter));
+      bloc.add(MonitoringEventPollingForMonitoring(monitoringFilter));
       return () {
         //The existed time will be canceled as well
         bloc.dispose();

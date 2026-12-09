@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:enpal_assignment/data/models/user.dart';
+import 'package:enpal_assignment/data/models/user_model.dart';
 import 'package:enpal_assignment/helpers/dimensions_helper.dart';
 import 'package:velocity_x/velocity_x.dart';
 
 class UserDetailsComponent extends StatelessWidget {
-  final User user;
+  final UserModel user;
   const UserDetailsComponent(this.user, {super.key});
 
   @override

@@ -3,7 +3,7 @@ import 'package:enpal_assignment/di/di.dart';
 import 'package:enpal_assignment/get_localization/base_l10s.dart';
 import 'package:enpal_assignment/get_localization/messages_translations.dart';
 import 'package:enpal_assignment/repositories/general_repository.dart';
-import 'package:enpal_assignment/themes/dark_theme.dart';
+import 'package:enpal_assignment/themes/app_dark_theme.dart';
 import 'package:enpal_assignment/themes/light_theme.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';

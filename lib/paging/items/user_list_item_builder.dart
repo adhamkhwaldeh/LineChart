@@ -3,12 +3,12 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:get/get.dart';
 import 'package:enpal_assignment/helpers/routing_helper.dart';
-import 'package:enpal_assignment/data/models/user.dart';
-import 'package:enpal_assignment/helpers/dimensions_helper.dart';
+import 'package:enpal_assignment/data/models/user_model.dart';
+import 'package:main_library/helpers/dimensions_helper.dart';
 import 'package:velocity_x/velocity_x.dart';
 
 class UserListItemBuilder extends HookWidget {
-  final User model;
+  final UserModel model;
 
   const UserListItemBuilder({
     required this.model,

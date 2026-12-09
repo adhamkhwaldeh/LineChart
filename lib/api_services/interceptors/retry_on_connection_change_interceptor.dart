@@ -1,10 +1,10 @@
 import 'dart:io';
 
 import 'package:dio/dio.dart';
-import 'package:enpal_assignment/api_services/connectivity/dio_connectivity_request_retrier.dart';
+import 'package:main_library/api_services/connectivity/dio_connectivity_request_retry.dart';
 
 class RetryOnConnectionChangeInterceptor extends Interceptor {
-  final DioConnectivityRequestRetrier requestRetrier;
+  final DioConnectivityRequestRetry requestRetrier;
 
   RetryOnConnectionChangeInterceptor({
     required this.requestRetrier,

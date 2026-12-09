@@ -1,5 +1,4 @@
-import 'package:enpal_assignment/bloc/base_events/base_event.dart';
-import 'package:enpal_assignment/bloc/base_states/base_state.dart';
+import 'package:enpal_assignment/bloc/base_events/monitoring_event.dart';
 import 'package:enpal_assignment/bloc/monitoring_bloc.dart';
 import 'package:enpal_assignment/components/line_graph_widget.dart';
 import 'package:enpal_assignment/data/enums/monitoring_type_enum.dart';
@@ -12,7 +11,7 @@ import 'package:enpal_assignment/helpers/date_helper.dart';
 import 'package:enpal_assignment/repositories/cache_repository.dart';
 import 'package:enpal_assignment/repositories/general_repository.dart';
 import 'package:enpal_assignment/repositories/monitoring_repository.dart';
-import 'package:enpal_assignment/widgets/date_time_filter.dart';
+import 'package:main_library/widgets/date_time_filter.dart';
 import 'package:enpal_assignment/widgets/state_widgets/internal_server_error_layout.dart';
 import 'package:enpal_assignment/widgets/state_widgets/no_data_layout.dart';
 import 'package:enpal_assignment/widgets/state_widgets/no_internet_connection_layout.dart';
@@ -22,6 +21,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:flutter_phoenix/flutter_phoenix.dart';
 import 'package:get/get.dart';
+import 'package:main_library/bloc/base_state/base_state.dart';
 import 'package:velocity_x/velocity_x.dart';
 
 class HomePage extends HookWidget {
@@ -39,8 +39,8 @@ class HomePage extends HookWidget {
       () => MonitoringBloc(
         // UnitTestHelper.isUnitTest()
         //     ? getIt<MonitoringMockedRepository>()
-        //     : 
-            getIt<MonitoringRepository>(),
+        //     :
+        getIt<MonitoringRepository>(),
         getIt<CacheRepository>(),
       ),
     );
@@ -59,7 +59,7 @@ class HomePage extends HookWidget {
 
     // This function is being called first time and upon updating monitoringFilter
     useEffect(() {
-      bloc.add(BaseEventLoadMonitoring(monitoringFilter.value));
+      bloc.add(MonitoringEventLoadMonitoring(monitoringFilter.value));
       return null;
     }, [monitoringFilter.value]);
 
@@ -107,7 +107,7 @@ class HomePage extends HookWidget {
             icon: const Icon(Icons.refresh),
             onPressed: () {
               bloc.add(
-                BaseEventLoadMonitoring(
+                MonitoringEventLoadMonitoring(
                   monitoringFilter.value.copyWith(forceUpdate: true),
                 ),
               );
@@ -165,7 +165,7 @@ class HomePage extends HookWidget {
             bloc: bloc,
             builder: (context, state) {
               return state.maybeWhen(
-                progress: () {
+                loading: () {
                   return const CircularProgressIndicator.adaptive().centered();
                 },
                 noDataFound: () {
@@ -174,7 +174,8 @@ class HomePage extends HookWidget {
                 noInternetConnection: () {
                   return NotInternetConnectionLayout(
                     reTry: () {
-                      bloc.add(BaseEventLoadMonitoring(monitoringFilter.value));
+                      bloc.add(MonitoringEventLoadMonitoring(
+                          monitoringFilter.value));
                     },
                   ).centered();
                 },
@@ -187,14 +188,16 @@ class HomePage extends HookWidget {
                 notAuthorize: (String error) {
                   return NotAuthorizedLayout(
                     requestAuthorization: () {
-                      bloc.add(BaseEventLoadMonitoring(monitoringFilter.value));
+                      bloc.add(MonitoringEventLoadMonitoring(
+                          monitoringFilter.value));
                     },
                   );
                 },
-                listLoadedSuccessfully: (List<dynamic> data) {
+                listLoadedSuccessfully:
+                    (data, pageSize, page, total, lastPage) {
                   return LineGraphWidget(
                     bloc: bloc,
-                    data: data as List<MonitoringModel>,
+                    data: data,
                     monitoringFilter: monitoringFilter.value,
                   );
                 },

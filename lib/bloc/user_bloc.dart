@@ -1,35 +1,49 @@
-import 'package:enpal_assignment/bloc/base/base_bloc.dart';
-import 'package:enpal_assignment/bloc/base_event/base_event.dart';
-import 'package:enpal_assignment/bloc/base_state/base_state.dart';
-import 'package:enpal_assignment/bloc/helpers/base_state_helper.dart';
-import 'package:enpal_assignment/data/responses/user_list_response.dart';
+import 'package:enpal_assignment/data/models/user_model.dart';
+import 'package:enpal_assignment/di/di.dart';
+import 'package:main_library/api_services/connectivity/connectivity_request_retry.dart';
+import 'package:main_library/bloc/helpers/base_state_helper.dart';
 import 'package:enpal_assignment/repositories/implementations/iuser_repository.dart';
+import 'package:main_library/bloc/base/base_crud_bloc.dart';
+import 'package:main_library/bloc/base_event/base_event_crud.dart';
+import 'package:main_library/bloc/base_state/base_state.dart';
+import 'package:main_library/data/filterModel/base_filter_model.dart';
 
-class UserBloc extends BaseBloc<BaseEvent, BaseState> {
-  final IUserRepository repository;
-
-  UserBloc(this.repository) : super(const BaseStateInitial()) {
-    on<BaseEventLoadPagingList2>(
+class UserBloc extends BaseCRUDBloc<String, UserModel, BaseFilterModel> {
+  UserBloc(IUserRepository repository)
+      : super(
+          repository,
+          getIt<ConnectivityRequestRetry>(),
+          const BaseStateInitial(),
+        ) {
+    on<BaseEventCRUDLoadPagingList<UserModel, BaseFilterModel>>(
       (event, emit) async {
-        emit(const BaseStateProgress());
+        emit(const BaseStateLoading());
         try {
           //Load the data from the api
-          UserListResponse dt =
-              await repository.pageList(event.page, event.limit);
-          emit(const BaseStateProgressDismiss());
-          if (dt.users.isNotEmpty) {
-            emit(
-              BaseStateListLoadedSuccessfully(
-                data: dt.users,
-                lastPage: dt.total <= event.page * event.limit,
-              ),
-            );
-          } else {
-            emit(const BaseStateNoDataFound());
-          }
+          var dt = await repository.pageList(event);
+
+          // UserListResponse dt = await repository.pageList(
+          //   event.filter.page,
+          //   event.filter.pageSize,
+          // );
+          emit(const BaseStateDismissLoading());
+          emit(dt);
+          // if (dt.users.isNotEmpty) {
+          //   emit(
+          //     BaseStateListLoadedSuccessfully(
+          //       data: dt.users,
+          //       lastPage: dt.total <= event.filter.page * event.filter.pageSize,
+          //       pageSize: 20,
+          //       total: dt.total,
+          //       page: event.filter.page,
+          //     ),
+          //   );
+          // } else {
+          //   emit(const BaseStateNoDataFound());
+          // }
         } catch (error) {
           if (isClosed) return;
-          emit(const BaseStateProgressDismiss());
+          emit(const BaseStateDismissLoading());
 
           emit(BaseStateHelper.getEither(error as Exception));
         }

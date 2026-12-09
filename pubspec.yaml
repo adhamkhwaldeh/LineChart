@@ -35,6 +35,9 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.6
 
+  main_library:
+    path: ./main_library
+
   # Great library for utilities, localization, themes, observation, navigation and dependencies
   # I'm using it here mainly for localization, navigation and themes
   # I'm not using it as state management either here or in other applications
@@ -42,12 +45,12 @@ dependencies:
   get: ^4.1.1
 
   # Dependency injection library
-  get_it: ^8.0.3
+  get_it: ^9.1.0
   injectable: ^2.1.2
-  connectivity_plus: ^6.1.0
+  connectivity_plus: ^7.0.0
 
   #I'm using it here for the states and events (almost as sealed class)
-  freezed_annotation: ^3.0.0-0.0.dev
+  freezed_annotation: ^3.1.0
 
   # Networking library
   dio: ^5.2.1+1
@@ -62,7 +65,7 @@ dependencies:
   flutter_bloc: ^9.0.0
 
   # I'm using hooks instead of stateful widget
-  flutter_hooks: ^0.20.5
+  flutter_hooks: ^0.21.3+1
   hooked_bloc: ^1.6.0
 
   # VelocityX for UI Chain features as swift UI
@@ -93,13 +96,13 @@ dependencies:
 
   provider: ^6.0.3
   
-  getwidget: ^5.0.0
+  getwidget: ^7.0.0
 
   #Shimmer library
   shimmer: ^3.0.0
 
   # Paging options
-  infinite_scroll_pagination: ^4.1.0
+  infinite_scroll_pagination: ^5.1.1
 
 dev_dependencies:
   flutter_test:
@@ -123,7 +126,7 @@ dev_dependencies:
   json_serializable: ^6.7.1
 
   #Freezed for unions/pattern-matching/copy.
-  freezed: ^3.0.0-0.0.dev
+  freezed: ^3.0.3
 
   #Networking generator
   retrofit_generator: 9.1.7

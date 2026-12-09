@@ -9,7 +9,7 @@ part of 'user_list_response.dart';
 UserListResponse _$UserListResponseFromJson(Map<String, dynamic> json) =>
     UserListResponse(
       users: (json['users'] as List<dynamic>)
-          .map((e) => User.fromJson(e as Map<String, dynamic>))
+          .map((e) => UserModel.fromJson(e as Map<String, dynamic>))
           .toList(),
       total: (json['total'] as num).toInt(),
     );

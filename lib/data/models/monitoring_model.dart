@@ -1,12 +1,13 @@
 // 1
 import 'package:json_annotation/json_annotation.dart';
+import 'package:main_library/data/model/base_model.dart';
 
 // 2
 part 'monitoring_model.g.dart';
 
 // 3
 @JsonSerializable()
-class MonitoringModel {
+class MonitoringModel extends BaseModel<int?> {
   String timestamp;
   num value;
 
@@ -41,10 +42,8 @@ class MonitoringModel {
   }
 
   // 6
-  MonitoringModel({
-    required this.timestamp,
-    required this.value,
-  });
+  MonitoringModel({required this.timestamp, required this.value})
+      : super(id: 0);
 
   // 7
   factory MonitoringModel.fromJson(Map<String, dynamic> json) =>

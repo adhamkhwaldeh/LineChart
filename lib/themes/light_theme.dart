@@ -166,6 +166,7 @@ class LightTheme {
 
     textTheme: _textTheme,
     tabBarTheme: const TabBarTheme(
+      
       labelColor: _whiteColor,
       labelStyle: TextStyle(color: _whiteColor), // color for text
       indicator: UnderlineTabIndicator(

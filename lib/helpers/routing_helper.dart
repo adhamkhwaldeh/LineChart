@@ -2,7 +2,7 @@ import 'package:get/get.dart';
 import 'package:enpal_assignment/components/home_component.dart';
 import 'package:enpal_assignment/components/sign_in_component.dart';
 import 'package:enpal_assignment/components/user_details_component.dart';
-import 'package:enpal_assignment/data/models/user.dart';
+import 'package:enpal_assignment/data/models/user_model.dart';
 
 class RoutingHelper {
   static void startHomeComponent() => Get.offAll(
@@ -13,7 +13,7 @@ class RoutingHelper {
         () => const SignInComponent(),
       );
 
-  static void startUserDetailsComponent(User user) => Get.to(
+  static void startUserDetailsComponent(UserModel user) => Get.to(
         () => UserDetailsComponent(user),
       );
 }

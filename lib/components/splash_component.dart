@@ -1,13 +1,11 @@
 import 'dart:async';
 
+import 'package:enpal_assignment/bloc/base_events/sign_in_event.dart';
 import 'package:flutter/material.dart'; // gegy checkin
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:get/get.dart';
 import 'package:hooked_bloc/hooked_bloc.dart';
 import 'package:enpal_assignment/helpers/routing_helper.dart';
-import 'package:enpal_assignment/bloc/base_event/base_event.dart';
-import 'package:enpal_assignment/bloc/base_state/base_state.dart';
-import 'package:enpal_assignment/bloc/helpers/base_state_helper.dart';
 import 'package:enpal_assignment/bloc/sign_in_bloc.dart';
 import 'package:enpal_assignment/data/responses/sign_in_response.dart';
 import 'package:enpal_assignment/di/di.dart';
@@ -16,7 +14,9 @@ import 'package:enpal_assignment/get_localization/l10S.dart';
 import 'package:enpal_assignment/repositories/account_repository.dart';
 import 'package:enpal_assignment/repositories/faked/faked_account_repository.dart';
 import 'package:enpal_assignment/repositories/general_repository.dart';
-import 'package:enpal_assignment/widgets/codefirst_progress_dialog.dart';
+import 'package:main_library/widgets/code_first_progress_dialog.dart';
+import 'package:main_library/bloc/base_state/base_state.dart';
+import 'package:main_library/bloc/helpers/base_state_helper.dart';
 
 class SplashComponent extends HookWidget {
   const SplashComponent({super.key});
@@ -33,7 +33,7 @@ class SplashComponent extends HookWidget {
       const Duration(seconds: 4),
       () {
         if (isLogged) {
-          bloc.add(BaseEventRefresh(user!.refresh_token));
+          bloc.add(SignInEventRefresh(user!.refresh_token));
         } else {
           RoutingHelper.startSignInComponent();
         }
@@ -46,7 +46,7 @@ class SplashComponent extends HookWidget {
     final generalRepo = useMemoized(() => getIt<GeneralRepository>());
     final bloc = useMemoized(
       () => SignInBloc(
-        Env.data.useFakeData
+        Env.data.useMockedApi
             ? getIt<FakedAccountRepository>()
             : getIt<AccountRepository>(),
         generalRepo,

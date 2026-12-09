@@ -1,6 +1,5 @@
-import 'package:enpal_assignment/api_services/api_user_service.dart';
+import 'package:enpal_assignment/api_services/api_client_services/api_user_service.dart';
 import 'package:injectable/injectable.dart';
-import 'package:enpal_assignment/api_services/api_service.dart';
 import 'package:enpal_assignment/data/posts/refresh_model.dart';
 import 'package:enpal_assignment/data/posts/sign_in_model.dart';
 import 'package:enpal_assignment/data/responses/sign_in_response.dart';

@@ -1,3 +1,4 @@
+import 'package:enpal_assignment/bloc/base_events/sign_in_event.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
@@ -5,10 +6,10 @@ import 'package:get/get.dart';
 import 'package:getwidget/getwidget.dart';
 import 'package:hooked_bloc/hooked_bloc.dart';
 import 'package:enpal_assignment/helpers/routing_helper.dart';
+import 'package:main_library/bloc/base_state/base_state.dart';
+import 'package:main_library/bloc/helpers/base_state_helper.dart';
+import 'package:main_library/get_localization/base_l10s.dart';
 import 'package:provider/provider.dart';
-import 'package:enpal_assignment/bloc/base_event/base_event.dart';
-import 'package:enpal_assignment/bloc/base_state/base_state.dart';
-import 'package:enpal_assignment/bloc/helpers/base_state_helper.dart';
 import 'package:enpal_assignment/bloc/sign_in_bloc.dart';
 import 'package:enpal_assignment/data/posts/sign_in_model.dart';
 import 'package:enpal_assignment/data/responses/sign_in_response.dart';
@@ -21,7 +22,7 @@ import 'package:enpal_assignment/helpers/snack_bar_helper.dart';
 import 'package:enpal_assignment/repositories/account_repository.dart';
 import 'package:enpal_assignment/repositories/faked/faked_account_repository.dart';
 import 'package:enpal_assignment/repositories/general_repository.dart';
-import 'package:enpal_assignment/widgets/codefirst_progress_dialog.dart';
+import 'package:main_library/widgets/code_first_progress_dialog.dart';
 import 'package:velocity_x/velocity_x.dart';
 
 class SignInComponent extends HookWidget {
@@ -32,7 +33,7 @@ class SignInComponent extends HookWidget {
     final generalRepo = useMemoized(() => getIt<GeneralRepository>());
     final bloc = useMemoized(
       () => SignInBloc(
-        Env.data.useFakeData
+        Env.data.useMockedApi
             ? getIt<FakedAccountRepository>()
             : getIt<AccountRepository>(),
         generalRepo,
@@ -41,7 +42,7 @@ class SignInComponent extends HookWidget {
 
     final pr = useMemoized(
       () => ProgressDialog(context, ProgressDialogType.Normal)
-        ..setMessage(L10S.Please_Wait.tr),
+        ..setMessage(BaseL10S.Please_Wait.tr),
     );
 
     useBlocListener<SignInBloc, BaseState<dynamic>>(
@@ -63,7 +64,7 @@ class SignInComponent extends HookWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(L10S.SignIn.tr),
+        title: Text(BaseL10S.SignIn.tr),
       ),
       body: ProxyProvider0<SignInModel>(
         create: (context) => memoModel,
@@ -171,7 +172,7 @@ class SignInComponent extends HookWidget {
                               onPressed: () {
                                 if (formKey.currentState?.validate() ?? false) {
                                   FocusScope.of(context).unfocus();
-                                  bloc.add(BaseEventAuth(model.email));
+                                  bloc.add(SignInEventAuth(model.email));
                                 }
                               },
                             ).p(DimensionsHelper.paddingMD),

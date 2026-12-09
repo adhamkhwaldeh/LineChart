@@ -3,7 +3,7 @@ import 'package:get/get.dart';
 import 'package:enpal_assignment/components/splash_component.dart';
 import 'package:sizer/sizer.dart';
 import 'package:enpal_assignment/di/env.dart';
-import 'package:enpal_assignment/get_localization/l10S.dart';
+import 'package:enpal_assignment/get_localization/base_l10s.dart';
 import 'package:enpal_assignment/get_localization/messages_translations.dart';
 import 'package:enpal_assignment/themes/light_theme.dart';
 
@@ -29,7 +29,7 @@ class AppComponent extends StatelessWidget {
         // darkTheme: DarkTheme.themeData,
         darkTheme: LightTheme.themeData,
         home: MaterialApp(
-          title: L10S.property_Man.tr,
+          title: BaseL10S.enpalApp.tr,
           debugShowCheckedModeBanner: Env.data.debugShowCheckedModeBanner,
           debugShowMaterialGrid: Env.data.debugShowMaterialGrid,
           // onGenerateRoute: Application.router.generator,

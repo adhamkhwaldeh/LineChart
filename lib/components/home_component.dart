@@ -9,16 +9,14 @@ import 'package:enpal_assignment/paging/shimmer_list_builder.dart';
 import 'package:enpal_assignment/paging/widget_paginate_exception/empty_list_indicator.dart';
 import 'package:enpal_assignment/paging/widget_paginate_exception/error_indicator.dart';
 import 'package:enpal_assignment/paging/widget_paginate_exception/no_more_data_widget.dart';
-import 'package:enpal_assignment/bloc/base_event/base_event.dart';
-import 'package:enpal_assignment/bloc/base_state/base_state.dart';
 import 'package:enpal_assignment/bloc/user_bloc.dart';
-import 'package:enpal_assignment/data/models/user.dart';
+import 'package:enpal_assignment/data/models/user_model.dart';
 import 'package:enpal_assignment/data/responses/user_list_response.dart';
 import 'package:enpal_assignment/di/di.dart';
 import 'package:enpal_assignment/di/env.dart';
-import 'package:enpal_assignment/get_localization/l10S.dart';
 import 'package:enpal_assignment/repositories/faked/faked_user_repository.dart';
 import 'package:enpal_assignment/repositories/user_repository.dart';
+import 'package:main_library/bloc/base_state/base_state.dart';
 
 class HomeComponent extends HookWidget {
   @override
@@ -31,8 +29,8 @@ class HomeComponent extends HookWidget {
       ),
     );
 
-    final PagingController<int, User> pagingController = useMemoized(
-      () => PagingController<int, User>(
+    final PagingController<int, UserModel> pagingController = useMemoized(
+      () => PagingController<int, UserModel>(
         firstPageKey: 1,
       ),
     );
@@ -43,14 +41,13 @@ class HomeComponent extends HookWidget {
         current.maybeMap(
           initial: (state) => {},
           progress: (state) => {},
-          dismissProgress: (state) => {},
           noDataFound: (state) => {},
           noInternetConnection: (state) => {},
           internalServerError: (state) => {},
           notAuthorize: (state) => {},
           failure: (state) => {},
           loadedSuccessfully: (state) {
-            final List<User> data = (state.data as UserListResponse).users;
+            final List<UserModel> data = (state.data as UserListResponse).users;
             if (data.isEmpty) {
               pagingController.appendLastPage(data);
             } else {
@@ -63,12 +60,12 @@ class HomeComponent extends HookWidget {
           listLoadedSuccessfully: (state) {
             if (state.lastPage) {
               pagingController.appendLastPage(
-                List<User>.from(state.data ),
+                List<UserModel>.from(state.data ),
                 // state.data as List<User>
                 );
             } else {
               pagingController.appendPage(
-               List<User>.from(state.data ),// state.data as List<User>,
+               List<UserModel>.from(state.data ),// state.data as List<User>,
                 PagingOptions.nextPage(pagingController.nextPageKey),
               );
             }
@@ -105,7 +102,7 @@ class HomeComponent extends HookWidget {
         ),
         child: PagedListView.separated(
           pagingController: pagingController,
-          builderDelegate: PagedChildBuilderDelegate<User>(
+          builderDelegate: PagedChildBuilderDelegate<UserModel>(
             itemBuilder: (context, model, index) => UserListItemBuilder(
               model: model,
             ),
@@ -120,7 +117,7 @@ class HomeComponent extends HookWidget {
             ),
             firstPageProgressIndicatorBuilder: (context) => ShimmerListBuilder(
               UserListItemBuilder(
-                model: User(),
+                model: UserModel(),
               ),
               PagingOptions.shimmerPlaceHolderSize,
             ),
