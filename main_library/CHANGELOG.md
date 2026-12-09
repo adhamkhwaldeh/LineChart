@@ -1,3 +1,9 @@
+## 0.0.2
+
+- Include generated Dart parts in the published package so dependent apps can
+  use the response models, filters, and location provider.
+- Handle additional Dio error types through the generic failure state.
+
 ## 0.0.1
 
 - Initial release with paging and UI state widgets, form and map components,

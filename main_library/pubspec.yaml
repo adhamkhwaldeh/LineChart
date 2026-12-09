@@ -1,6 +1,6 @@
 name: main_library
 description: Shared Flutter components for paging, loading and error states, forms, maps, networking, and app utilities.
-version: 0.0.1
+version: 0.0.2
 repository: https://github.com/adhamkhwaldeh/LineChart/tree/main/main_library
 issue_tracker: https://github.com/adhamkhwaldeh/LineChart/issues
 

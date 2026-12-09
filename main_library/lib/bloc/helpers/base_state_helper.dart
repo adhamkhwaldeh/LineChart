@@ -85,7 +85,7 @@ class BaseStateHelper {
           return BaseStateFailure(
             error: error.response?.statusMessage?.toString() ?? "",
           );
-        case DioExceptionType.unknown:
+        default:
           return BaseStateFailure(
             error: error.response?.statusMessage?.toString() ?? "",
           );

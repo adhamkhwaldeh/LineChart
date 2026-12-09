@@ -32,7 +32,7 @@ migrate_working_dir/
 /build/
 
 # Generated files
-#*.g.dart
+*.g.dart
 
 # Symbolication related
 app.*.symbols

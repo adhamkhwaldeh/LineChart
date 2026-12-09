@@ -9,14 +9,12 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="200c51af-1d30-4469-9385-8e32dfe6a801" name="Changes" comment="update localization and refactor home component">
-      <change afterPath="$PROJECT_DIR$/android/gradle/gradle-daemon-jvm.properties" afterDir="false" />
+    <list default="true" id="200c51af-1d30-4469-9385-8e32dfe6a801" name="Changes" comment="Here is a concise commit message for the given diffs:&#10;&#10;```text&#10;update build configuration, dependencies, and generated files&#10;&#10;- Update AGP and Kotlin Gradle plugin versions in android settings.&#10;- Add gradle-daemon-jvm properties setting toolchain to Java 17.&#10;- Change `main_library` from path dependency to hosted package version.&#10;- Stop ignoring `*.g.dart` files and commit generated code files.&#10;- Refactor `MyDialog` state management using `ValueNotifier` and `ListenableBuilder`.&#10;```">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/android/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/android/settings.gradle" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main_library/lib/bloc/extensions/response_extensions.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/bloc/extensions/response_extensions.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main_library/lib/widgets/code_first_progress_dialog.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/widgets/code_first_progress_dialog.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pubspec.lock" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/.pubignore" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/.pubignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/CHANGELOG.md" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/CHANGELOG.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/bloc/helpers/base_state_helper.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/bloc/helpers/base_state_helper.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/pubspec.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -47,6 +45,12 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="PUSH_TAGS">
+      <GitPushTagMode>
+        <option name="argument" value="--tags" />
+        <option name="title" value="All" />
+      </GitPushTagMode>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
@@ -151,7 +155,8 @@
     <MESSAGE value="update package imports and dependencies" />
     <MESSAGE value="extract main_library package and refactor base architecture" />
     <MESSAGE value="update localization and refactor home component" />
-    <option name="LAST_COMMIT_MESSAGE" value="update localization and refactor home component" />
+    <MESSAGE value="Here is a concise commit message for the given diffs:&#10;&#10;```text&#10;update build configuration, dependencies, and generated files&#10;&#10;- Update AGP and Kotlin Gradle plugin versions in android settings.&#10;- Add gradle-daemon-jvm properties setting toolchain to Java 17.&#10;- Change `main_library` from path dependency to hosted package version.&#10;- Stop ignoring `*.g.dart` files and commit generated code files.&#10;- Refactor `MyDialog` state management using `ValueNotifier` and `ListenableBuilder`.&#10;```" />
+    <option name="LAST_COMMIT_MESSAGE" value="Here is a concise commit message for the given diffs:&#10;&#10;```text&#10;update build configuration, dependencies, and generated files&#10;&#10;- Update AGP and Kotlin Gradle plugin versions in android settings.&#10;- Add gradle-daemon-jvm properties setting toolchain to Java 17.&#10;- Change `main_library` from path dependency to hosted package version.&#10;- Stop ignoring `*.g.dart` files and commit generated code files.&#10;- Refactor `MyDialog` state management using `ValueNotifier` and `ListenableBuilder`.&#10;```" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

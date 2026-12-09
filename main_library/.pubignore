@@ -1,7 +1,10 @@
-# Keep local files out of the release and include generated Dart parts.
+# Keep local files out of the release.
 *.iml
 *.lnk
 build/
 doc/api/
 pubspec.lock
 pubspec_overrides.yaml
+
+# Ship generated parts referenced by the package's Dart sources.
+!/lib/**/*.g.dart
