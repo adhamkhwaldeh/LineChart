@@ -1,3 +1,4 @@
+import 'package:enpal_assignment/themes/app_dark_theme.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:enpal_assignment/components/splash_component.dart';
@@ -5,7 +6,7 @@ import 'package:sizer/sizer.dart';
 import 'package:enpal_assignment/di/env.dart';
 import 'package:enpal_assignment/get_localization/base_l10s.dart';
 import 'package:enpal_assignment/get_localization/messages_translations.dart';
-import 'package:enpal_assignment/themes/light_theme.dart';
+import 'package:enpal_assignment/themes/app_light_theme.dart';
 
 class AppComponent extends StatelessWidget {
   const AppComponent({super.key});
@@ -25,9 +26,9 @@ class AppComponent extends StatelessWidget {
         fallbackLocale: const Locale('en'),
         debugShowCheckedModeBanner: false,
         // themeMode: ThemeMode.,
-        theme: LightTheme.themeData,
+        theme: AppLightTheme.themeData,
         // darkTheme: DarkTheme.themeData,
-        darkTheme: LightTheme.themeData,
+        darkTheme: AppDarkTheme.themeData,
         home: MaterialApp(
           title: BaseL10S.enpalApp.tr,
           debugShowCheckedModeBanner: Env.data.debugShowCheckedModeBanner,
@@ -35,8 +36,8 @@ class AppComponent extends StatelessWidget {
           // onGenerateRoute: Application.router.generator,
           home:  const SplashComponent(),
           navigatorObservers: [GetObserver()],
-          theme: LightTheme.themeData,
-          darkTheme: LightTheme.themeData,
+          theme: AppLightTheme.themeData,
+          darkTheme: AppDarkTheme.themeData,
           // darkTheme: DarkTheme.themeData,
           // theme: AppThemeDataFactory.prepareThemeData(),
 

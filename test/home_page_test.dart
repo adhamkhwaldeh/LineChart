@@ -1,11 +1,11 @@
-import 'package:main_library/bloc/base_events/base_event.dart';
+import 'package:enpal_assignment/bloc/base_events/monitoring_event.dart';
 import 'package:enpal_assignment/components/enpal_app.dart';
 import 'package:enpal_assignment/data/enums/monitoring_type_enum.dart';
 import 'package:enpal_assignment/data/models/monitoring_filter_model.dart';
 import 'package:enpal_assignment/data/models/monitoring_model.dart';
 import 'package:enpal_assignment/di/di.dart';
 import 'package:enpal_assignment/di/env.dart';
-import 'package:enpal_assignment/helpers/date_helper.dart';
+import 'package:main_library/helpers/date_helper.dart';
 import 'package:enpal_assignment/repositories/cache_repository.dart';
 import 'package:enpal_assignment/repositories/mocked/monitoring_mocked_repository.dart';
 import 'package:flutter/material.dart';
@@ -32,6 +32,9 @@ void main() {
         date: DateHelper.getDateOnly(DateTime.now())!,
         isKiloWall: false,
         forceUpdate: false,
+        0,
+        20,
+        "",
       );
 
       final mockedData = [
@@ -88,7 +91,7 @@ void main() {
             findsOneWidget,
           );
 
-          monitoringBloc.add(BaseEventLoadMonitoring(defaultFilter));
+          monitoringBloc.add(MonitoringEventLoadMonitoring(defaultFilter));
 
           // await tester.pump(); // Wait for a single frame update
           // await tester

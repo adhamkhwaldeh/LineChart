@@ -7,7 +7,7 @@ import 'package:enpal_assignment/data/models/monitoring_model.dart';
 import 'package:enpal_assignment/di/di.dart';
 import 'package:enpal_assignment/dialogs/change_language_dialog.dart';
 import 'package:enpal_assignment/get_localization/base_l10s.dart';
-import 'package:enpal_assignment/helpers/date_helper.dart';
+import 'package:main_library/helpers/date_helper.dart';
 import 'package:enpal_assignment/repositories/cache_repository.dart';
 import 'package:enpal_assignment/repositories/general_repository.dart';
 import 'package:enpal_assignment/repositories/monitoring_repository.dart';
@@ -50,6 +50,9 @@ class HomePage extends HookWidget {
     // For more complex scenarios I would love to user ChangeNotifier provider with HookConsumerWidget (rely on riverpod)
     var monitoringFilter = useState(
       MonitoringFilterModel(
+        0,
+        20,
+        "",
         date: DateHelper.getDateOnly(DateTime.now())!,
         type: MonitoringTypeEnum.solar,
         isKiloWall: false,

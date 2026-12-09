@@ -5,10 +5,10 @@ import 'package:hooked_bloc/hooked_bloc.dart';
 import 'package:infinite_scroll_pagination/infinite_scroll_pagination.dart';
 import 'package:enpal_assignment/paging/items/user_list_item_builder.dart';
 import 'package:enpal_assignment/paging/paging_options.dart';
-import 'package:enpal_assignment/paging/shimmer_list_builder.dart';
-import 'package:enpal_assignment/paging/widget_paginate_exception/empty_list_indicator.dart';
-import 'package:enpal_assignment/paging/widget_paginate_exception/error_indicator.dart';
-import 'package:enpal_assignment/paging/widget_paginate_exception/no_more_data_widget.dart';
+import 'package:main_library/paging/widget_paginate_exception/empty_list_indicator.dart';
+import 'package:main_library/list_builder/shimmer_list_builder.dart';
+import 'package:main_library/paging/widget_paginate_exception/error_indicator.dart';
+import 'package:main_library/paging/widget_paginate_exception/no_more_data_widget.dart';
 import 'package:enpal_assignment/bloc/user_bloc.dart';
 import 'package:enpal_assignment/data/models/user_model.dart';
 import 'package:enpal_assignment/data/responses/user_list_response.dart';
@@ -23,7 +23,7 @@ class HomeComponent extends HookWidget {
   Widget build(BuildContext context) {
     final bloc = useMemoized(
       () => UserBloc(
-        Env.data.useFakeData
+        Env.data.useMockedApi
             ? getIt<FakedUserRepository>()
             : getIt<UserRepository>(),
       ),

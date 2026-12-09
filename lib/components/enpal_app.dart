@@ -4,7 +4,7 @@ import 'package:enpal_assignment/get_localization/base_l10s.dart';
 import 'package:enpal_assignment/get_localization/messages_translations.dart';
 import 'package:enpal_assignment/repositories/general_repository.dart';
 import 'package:enpal_assignment/themes/app_dark_theme.dart';
-import 'package:enpal_assignment/themes/light_theme.dart';
+import 'package:enpal_assignment/themes/app_light_theme.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:sizer/sizer.dart';
@@ -36,8 +36,8 @@ class EnpalApp extends StatelessWidget {
         themeMode: (generalRepository.isDarkTheme() == null)
             ? ThemeMode.system
             : (isDarkMode ? ThemeMode.dark : ThemeMode.light),
-        theme: LightTheme.themeData,
-        darkTheme: DarkTheme.themeData,
+        theme: AppLightTheme.themeData,
+        darkTheme: AppDarkTheme.themeData,
 
         // themeMode: Get.isDarkMode ? ThemeMode.dark : ThemeMode.light,
         // theme: ThemeData.light(),
