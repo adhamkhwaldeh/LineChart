@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:owwn_coding_challenge/components/splash_component.dart';
+import 'package:enpal_assignment/components/splash_component.dart';
 import 'package:sizer/sizer.dart';
 import 'package:enpal_assignment/di/env.dart';
 import 'package:enpal_assignment/get_localization/l10S.dart';

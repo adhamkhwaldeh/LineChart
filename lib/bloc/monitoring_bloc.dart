@@ -66,6 +66,7 @@ class MonitoringBloc //<R extends IMonitoringRepository>
               case DioExceptionType.connectionTimeout:
               case DioExceptionType.sendTimeout:
               case DioExceptionType.receiveTimeout:
+              case DioExceptionType.transformTimeout:
               case DioExceptionType.connectionError:
               case DioExceptionType.cancel:
                 emit(const BaseStateNoInternetConnection());
@@ -90,6 +91,7 @@ class MonitoringBloc //<R extends IMonitoringRepository>
                   BaseStateFailure(
                       error: error.response?.statusMessage?.toString() ?? ""),
                 );
+
             }
           } else {
             emit(BaseStateFailure(error: error.toString()));

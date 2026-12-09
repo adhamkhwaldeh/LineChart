@@ -4,7 +4,7 @@ import 'package:flutter/material.dart'; // gegy checkin
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:get/get.dart';
 import 'package:hooked_bloc/hooked_bloc.dart';
-import 'package:owwn_coding_challenge/helpers/routing_helper.dart';
+import 'package:enpal_assignment/helpers/routing_helper.dart';
 import 'package:enpal_assignment/bloc/base_event/base_event.dart';
 import 'package:enpal_assignment/bloc/base_state/base_state.dart';
 import 'package:enpal_assignment/bloc/helpers/base_state_helper.dart';

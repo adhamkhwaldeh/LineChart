@@ -4,35 +4,47 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="200c51af-1d30-4469-9385-8e32dfe6a801" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Dart_SDK.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/Dart_SDK.xml" afterDir="false" />
+    <list default="true" id="200c51af-1d30-4469-9385-8e32dfe6a801" name="Changes" comment="-feat(add user list and authentication)">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/android/app/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/android/app/build.gradle" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java" beforeDir="false" afterPath="$PROJECT_DIR$/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/android/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" afterPath="$PROJECT_DIR$/android/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/android/local.properties" beforeDir="false" afterPath="$PROJECT_DIR$/android/local.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/android/settings.gradle" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/enpal_assignment.iml" beforeDir="false" afterPath="$PROJECT_DIR$/enpal_assignment.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ios/Runner/GeneratedPluginRegistrant.h" beforeDir="false" afterPath="$PROJECT_DIR$/ios/Runner/GeneratedPluginRegistrant.h" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ios/Runner/GeneratedPluginRegistrant.m" beforeDir="false" afterPath="$PROJECT_DIR$/ios/Runner/GeneratedPluginRegistrant.m" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/api_services/api_service.g.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/api_services/api_service.g.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/api_services/api_user_service.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/api_services/api_user_service.dart" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lib/bloc/base_events/base_event.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/bloc/base_events/base_event.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/bloc/base_states/base_state.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/bloc/base_states/base_state.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/di/network_di.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/di/network_di.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/get_localization/base_arabic.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/get_localization/base_arabic.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/get_localization/base_english.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/get_localization/base_english.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/bloc/base_events/base_event.freezed.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/bloc/base_events/base_event.freezed.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/bloc/base_states/base_state.freezed.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/bloc/base_states/base_state.freezed.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/bloc/monitoring_bloc.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/bloc/monitoring_bloc.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/components/app_component.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/app_component.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/components/home_component.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/home_component.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/components/sign_in_component.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/sign_in_component.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/components/splash_component.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/splash_component.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/models/monitoring_filter_model.freezed.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/models/monitoring_filter_model.freezed.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/models/monitoring_model.g.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/models/monitoring_model.g.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/models/user.g.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/models/user.g.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/posts/refresh_model.g.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/posts/refresh_model.g.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/posts/sign_in_model.g.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/posts/sign_in_model.g.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/responses/base_error_response.g.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/responses/base_error_response.g.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/responses/sign_in_response.g.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/responses/sign_in_response.g.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/responses/user_list_response.g.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/responses/user_list_response.g.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/di/di.config.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/di/di.config.dart" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lib/get_localization/base_l10s.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/get_localization/base_l10s.dart" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lib/helpers/dimensions_helper.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/helpers/dimensions_helper.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/helpers/routing_helper.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/helpers/routing_helper.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/paging/items/user_list_item_builder.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/paging/items/user_list_item_builder.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/paging/widget_paginate_exception/empty_list_indicator.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/paging/widget_paginate_exception/empty_list_indicator.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/paging/widget_paginate_exception/error_indicator.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/paging/widget_paginate_exception/error_indicator.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/paging/widget_paginate_exception/generic_error_indicator.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/paging/widget_paginate_exception/generic_error_indicator.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/paging/widget_paginate_exception/no_connection_indicator.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/paging/widget_paginate_exception/no_connection_indicator.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/paging/widget_paginate_exception/no_more_data_widget.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/paging/widget_paginate_exception/no_more_data_widget.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/repositories/account_repository.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/repositories/account_repository.dart" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lib/repositories/general_repository.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/repositories/general_repository.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/linux/flutter/ephemeral/.plugin_symlinks/path_provider_linux" beforeDir="false" afterPath="$PROJECT_DIR$/linux/flutter/ephemeral/.plugin_symlinks/path_provider_linux" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/linux/flutter/ephemeral/.plugin_symlinks/shared_preferences_linux" beforeDir="false" afterPath="$PROJECT_DIR$/linux/flutter/ephemeral/.plugin_symlinks/shared_preferences_linux" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/linux/flutter/generated_plugin_registrant.cc" beforeDir="false" afterPath="$PROJECT_DIR$/linux/flutter/generated_plugin_registrant.cc" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/linux/flutter/generated_plugin_registrant.h" beforeDir="false" afterPath="$PROJECT_DIR$/linux/flutter/generated_plugin_registrant.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/linux/flutter/generated_plugins.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/linux/flutter/generated_plugins.cmake" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/pubspec.lock" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/windows/flutter/ephemeral/.plugin_symlinks/path_provider_windows" beforeDir="false" afterPath="$PROJECT_DIR$/windows/flutter/ephemeral/.plugin_symlinks/path_provider_windows" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/windows/flutter/ephemeral/.plugin_symlinks/shared_preferences_windows" beforeDir="false" afterPath="$PROJECT_DIR$/windows/flutter/ephemeral/.plugin_symlinks/shared_preferences_windows" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/windows/flutter/generated_plugin_registrant.cc" beforeDir="false" afterPath="$PROJECT_DIR$/windows/flutter/generated_plugin_registrant.cc" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/windows/flutter/generated_plugin_registrant.h" beforeDir="false" afterPath="$PROJECT_DIR$/windows/flutter/generated_plugin_registrant.h" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/windows/flutter/generated_plugins.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/windows/flutter/generated_plugins.cmake" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -99,6 +111,7 @@
     "RunOnceActivity.readMode.enableVisualFormatting": "true",
     "cf.first.check.clang-format": "false",
     "cidr.known.project.marker": "true",
+    "com.google.services.firebase.aqiPopupShown": "true",
     "dart.analysis.tool.window.visible": "false",
     "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
@@ -124,5 +137,11 @@
     <layout>
       <window_info id="Project" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
     </layout>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
+    <option name="CHECK_NEW_TODO" value="false" />
+    <MESSAGE value="-feat(add user list and authentication)" />
+    <option name="LAST_COMMIT_MESSAGE" value="-feat(add user list and authentication)" />
   </component>
 </project>

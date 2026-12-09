@@ -1,10 +1,14 @@
+import 'dart:convert';
+
 import 'package:injectable/injectable.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+
+import 'package:enpal_assignment/data/responses/sign_in_response.dart';
 
 @lazySingleton
 class GeneralRepository {
   final SharedPreferences sharedPreferences;
-  
+
   static const String _userTag = "User_Tag";
 
   setLoggedUser(SignInResponse loggedUser) async {
@@ -23,7 +27,6 @@ class GeneralRepository {
   void clearLoggedUser() async {
     await sharedPreferences.remove(_userTag);
   }
-  
 
   static const String _appNotificationTag = "appNotificationTag";
 

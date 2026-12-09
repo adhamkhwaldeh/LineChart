@@ -4,7 +4,7 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:get/get.dart';
 import 'package:getwidget/getwidget.dart';
 import 'package:hooked_bloc/hooked_bloc.dart';
-import 'package:owwn_coding_challenge/helpers/routing_helper.dart';
+import 'package:enpal_assignment/helpers/routing_helper.dart';
 import 'package:provider/provider.dart';
 import 'package:enpal_assignment/bloc/base_event/base_event.dart';
 import 'package:enpal_assignment/bloc/base_state/base_state.dart';

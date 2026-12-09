@@ -4,7 +4,8 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'base_event.freezed.dart';
 
 @freezed
-sealed class BaseEvent with _$BaseEvent {
+sealed class BaseEvent<T,V> with _$BaseEvent {
+
   const factory BaseEvent.loadingList([@Default(null) dynamic payload]) =
       BaseEventLoadList;
 

@@ -33,7 +33,7 @@
  */
 
 import 'package:flutter/cupertino.dart';
-import 'package:owwn_coding_challenge/paging/widget_paginate_exception/exception_indicator.dart';
+import 'package:enpal_assignment/paging/widget_paginate_exception/exception_indicator.dart';
 
 /// Indicates that no items were found.
 class EmptyListIndicator extends StatelessWidget {

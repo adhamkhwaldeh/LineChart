@@ -44,13 +44,14 @@ dependencies:
   # Dependency injection library
   get_it: ^8.0.3
   injectable: ^2.1.2
+  connectivity_plus: ^6.1.0
 
   #I'm using it here for the states and events (almost as sealed class)
   freezed_annotation: ^3.0.0-0.0.dev
 
   # Networking library
   dio: ^5.2.1+1
-  retrofit: ^4.0.1
+  retrofit: 4.4.2
   flutter_pretty_dio_logger: ^3.0.0
   logger: ^2.0.2+1
 
@@ -125,7 +126,7 @@ dev_dependencies:
   freezed: ^3.0.0-0.0.dev
 
   #Networking generator
-  retrofit_generator: ^9.1.7
+  retrofit_generator: 9.1.7
 
   # Dependency injection generator
   injectable_generator: ^2.1.6

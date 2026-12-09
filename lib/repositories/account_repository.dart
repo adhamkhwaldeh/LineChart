@@ -1,3 +1,4 @@
+import 'package:enpal_assignment/api_services/api_user_service.dart';
 import 'package:injectable/injectable.dart';
 import 'package:enpal_assignment/api_services/api_service.dart';
 import 'package:enpal_assignment/data/posts/refresh_model.dart';
@@ -7,7 +8,7 @@ import 'package:enpal_assignment/repositories/implementations/iaccount_repositor
 
 @lazySingleton
 class AccountRepository implements IAccountRepository {
-  final ApiService apiService;
+  final ApiUserService apiService;
 
   AccountRepository(this.apiService);
 

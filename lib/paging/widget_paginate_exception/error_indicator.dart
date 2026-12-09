@@ -35,8 +35,8 @@
 import 'dart:io';
 
 import 'package:flutter/material.dart';
-import 'package:owwn_coding_challenge/paging/widget_paginate_exception/generic_error_indicator.dart';
-import 'package:owwn_coding_challenge/paging/widget_paginate_exception/no_connection_indicator.dart';
+import 'package:enpal_assignment/paging/widget_paginate_exception/generic_error_indicator.dart';
+import 'package:enpal_assignment/paging/widget_paginate_exception/no_connection_indicator.dart';
 
 /// Based on the received error, displays either a [NoConnectionIndicator] or
 /// a [GenericErrorIndicator].

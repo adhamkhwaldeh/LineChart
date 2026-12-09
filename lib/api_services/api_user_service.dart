@@ -8,7 +8,7 @@ import 'package:enpal_assignment/data/posts/sign_in_model.dart';
 import 'package:enpal_assignment/data/responses/sign_in_response.dart';
 import 'package:enpal_assignment/data/responses/user_list_response.dart';
 
-part 'api_service.g.dart';
+part 'api_user_service.g.dart';
 
 @RestApi(baseUrl: ApiConfiguration.baseUrl)
 @lazySingleton
@@ -23,7 +23,7 @@ abstract class ApiUserService {
     return retrofit;
   }
 
-  factory ApiUserService(Dio dio, {String baseUrl}) = _ApiService;
+  factory ApiUserService(Dio dio, {String baseUrl}) = _ApiUserService;
 
   @POST("auth")
   Future<SignInResponse> auth(@Body() SignInModel signInModel);
