@@ -908,10 +908,10 @@ packages:
     dependency: "direct main"
     description:
       name: main_library
-      sha256: d5a0b90a25209e87b9d2348bc064e9ade812f51a69301e02db2e1e720af2791c
+      sha256: "2cb24b6d259b949edf2bde3c7a25ccb0206b4db3a74a77397719fce2f9702622"
       url: "https://pub.dev"
     source: hosted
-    version: "0.0.1"
+    version: "0.0.2"
   matcher:
     dependency: transitive
     description:
