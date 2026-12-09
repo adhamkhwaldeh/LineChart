@@ -5,9 +5,33 @@ allprojects {
     }
 }
 
+ext.androidNdkVersion = '29.0.14206865'
+ext.androidBuildToolsVersion = '36.1.0'
+
 rootProject.buildDir = '../build'
 subprojects {
     project.buildDir = "${rootProject.buildDir}/${project.name}"
+
+    // Kotlin's incremental cache cannot store paths relative to another drive.
+    if (projectDir.canonicalFile.toPath().root != rootDir.canonicalFile.toPath().root) {
+        ext.set('kotlin.incremental', 'false')
+    }
+
+    plugins.withId('com.android.library') {
+        androidComponents.finalizeDsl { library ->
+            library.ndkVersion = rootProject.androidNdkVersion
+            library.buildToolsVersion = rootProject.androidBuildToolsVersion
+
+            library.compileOptions.sourceCompatibility = JavaVersion.VERSION_17
+            library.compileOptions.targetCompatibility = JavaVersion.VERSION_17
+        }
+    }
+
+    tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).configureEach {
+        compilerOptions {
+            jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
+        }
+    }
 }
 subprojects {
     project.evaluationDependsOn(':app')

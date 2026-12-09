@@ -10,7 +10,7 @@ part of 'fetch_location_provider.dart';
 // ignore_for_file: type=lint, type=warning
 
 @ProviderFor(fetchLocation)
-const fetchLocationProvider = FetchLocationProvider._();
+final fetchLocationProvider = FetchLocationProvider._();
 
 final class FetchLocationProvider
     extends
@@ -20,7 +20,7 @@ final class FetchLocationProvider
           FutureOr<LocationData?>
         >
     with $FutureModifier<LocationData?>, $FutureProvider<LocationData?> {
-  const FetchLocationProvider._()
+  FetchLocationProvider._()
     : super(
         from: null,
         argument: null,

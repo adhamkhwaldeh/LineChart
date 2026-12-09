@@ -1,6 +1,5 @@
 plugins {
     id "com.android.application"
-    id "kotlin-android"
     id "dev.flutter.flutter-gradle-plugin"
 }
 
@@ -25,8 +24,8 @@ if (flutterVersionName == null) {
 android {
     namespace "com.enpal.assignment.enpal_assignment"
      compileSdkVersion 36
-     buildToolsVersion "36.1.0"
-     ndkVersion = "29.0.14206865"
+     buildToolsVersion rootProject.androidBuildToolsVersion
+     ndkVersion = rootProject.androidNdkVersion
 
     compileOptions {
        // Flag to enable support for the new language APIs

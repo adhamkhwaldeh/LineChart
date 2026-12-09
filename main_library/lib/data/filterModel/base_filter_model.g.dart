@@ -15,19 +15,19 @@ BaseFilterModel _$BaseFilterModelFromJson(Map<String, dynamic> json) =>
           (json['dynamicSorting'] as List<dynamic>?)
               ?.map((e) => ColumnSortModel.fromJson(e as Map<String, dynamic>))
               .toList() ??
-          [],
+          const [],
       dynamicFilters:
           (json['dynamicFilters'] as List<dynamic>?)
               ?.map(
                 (e) => DynamicFilterModel.fromJson(e as Map<String, dynamic>),
               )
               .toList() ??
-          [],
+          const [],
       includeProperties:
           (json['includeProperties'] as List<dynamic>?)
               ?.map((e) => ColumnModel.fromJson(e as Map<String, dynamic>))
               .toList() ??
-          [],
+          const [],
     );
 
 Map<String, dynamic> _$BaseFilterModelToJson(BaseFilterModel instance) =>

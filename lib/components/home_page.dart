@@ -141,29 +141,32 @@ class HomePage extends HookWidget {
               Tab(text: BaseL10S.battery.tr),
             ],
           ).backgroundColor(Get.theme.primaryColor),
-          Row(
-            children: [
-              DateTimeFilter(
-                dateTime: monitoringFilter.value.date,
-                onChanged: (value) {
-                  monitoringFilter.value = monitoringFilter.value.copyWith(
-                    date: DateHelper.getDateOnly(value!)!,
-                  );
-                },
-              ).expand(),
-              SwitchListTile.adaptive(
-                title: Text(
-                  BaseL10S.kiloWatt.tr,
-                  style: Get.textTheme.labelMedium,
-                ),
-                value: monitoringFilter.value.isKiloWall,
-                onChanged: (value) {
-                  monitoringFilter.value =
-                      monitoringFilter.value.copyWith(isKiloWall: value);
-                },
-              ).flexible(),
-            ],
-          ).backgroundColor(Get.theme.cardColor),
+          Material(
+            color: Get.theme.cardColor,
+            child: Row(
+              children: [
+                DateTimeFilter(
+                  dateTime: monitoringFilter.value.date,
+                  onChanged: (value) {
+                    monitoringFilter.value = monitoringFilter.value.copyWith(
+                      date: DateHelper.getDateOnly(value!)!,
+                    );
+                  },
+                ).expand(),
+                SwitchListTile.adaptive(
+                  title: Text(
+                    BaseL10S.kiloWatt.tr,
+                    style: Get.textTheme.labelMedium,
+                  ),
+                  value: monitoringFilter.value.isKiloWall,
+                  onChanged: (value) {
+                    monitoringFilter.value =
+                        monitoringFilter.value.copyWith(isKiloWall: value);
+                  },
+                ).flexible(),
+              ],
+            ),
+          ),
           BlocBuilder<MonitoringBloc, BaseState<MonitoringModel>>(
             bloc: bloc,
             builder: (context, state) {

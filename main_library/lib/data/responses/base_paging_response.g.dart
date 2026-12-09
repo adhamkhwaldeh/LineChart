@@ -13,7 +13,7 @@ BasePagingResponse<T> _$BasePagingResponseFromJson<T>(
   (json['errors'] as Map<String, dynamic>?)?.map(
     (k, e) => MapEntry(k, e as String),
   ),
-  (json['data'] as List<dynamic>).map(fromJsonT).toList(),
+  (json['data'] as List<dynamic>?)?.map(fromJsonT).toList(),
   json['status'] as bool,
   (json['statusCode'] as num?)?.toInt(),
   (json['returnMessage'] as List<dynamic>?)?.map((e) => e as String).toList(),
@@ -28,7 +28,7 @@ Map<String, dynamic> _$BasePagingResponseToJson<T>(
   Object? Function(T value) toJsonT,
 ) => <String, dynamic>{
   'errors': instance.errors,
-  'data': instance.data!.map(toJsonT).toList(),
+  'data': instance.data?.map(toJsonT).toList(),
   'status': instance.status,
   'statusCode': instance.statusCode,
   'returnMessage': instance.returnMessage,

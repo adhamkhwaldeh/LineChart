@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'base_event_crud.dart';
@@ -9,6 +9,7 @@ part of 'base_event_crud.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,7 +21,7 @@ mixin _$BaseEventCRUD<T,V> {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseEventCRUD<T, V>);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseEventCRUD<T, V>);
 }
 
 
@@ -29,7 +30,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString() {
-  return 'BaseEventCRUD<$T, $V>()';
+    return 'BaseEventCRUD<$T, $V>()';
 }
 
 
@@ -238,16 +239,18 @@ $BaseEventCRUDInitiateCopyWith<T, V, BaseEventCRUDInitiate<T, V>> get copyWith =
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseEventCRUDInitiate<T, V>&&const DeepCollectionEquality().equals(other.payload, payload));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseEventCRUDInitiate<T, V>&&const DeepCollectionEquality().equals(other.payload, payload));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(payload));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(payload));
+}
 
 @override
 String toString() {
-  return 'BaseEventCRUD<$T, $V>.initiate(payload: $payload)';
+    return 'BaseEventCRUD<$T, $V>.initiate(payload: $payload)';
 }
 
 
@@ -304,16 +307,18 @@ $BaseEventCRUDLoadListCopyWith<T, V, BaseEventCRUDLoadList<T, V>> get copyWith =
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseEventCRUDLoadList<T, V>&&const DeepCollectionEquality().equals(other.payload, payload));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseEventCRUDLoadList<T, V>&&const DeepCollectionEquality().equals(other.payload, payload));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(payload));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(payload));
+}
 
 @override
 String toString() {
-  return 'BaseEventCRUD<$T, $V>.loadingList(payload: $payload)';
+    return 'BaseEventCRUD<$T, $V>.loadingList(payload: $payload)';
 }
 
 
@@ -370,16 +375,18 @@ $BaseEventCRUDLoadCountCopyWith<T, V, BaseEventCRUDLoadCount<T, V>> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseEventCRUDLoadCount<T, V>&&const DeepCollectionEquality().equals(other.payload, payload));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseEventCRUDLoadCount<T, V>&&const DeepCollectionEquality().equals(other.payload, payload));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(payload));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(payload));
+}
 
 @override
 String toString() {
-  return 'BaseEventCRUD<$T, $V>.loadingCount(payload: $payload)';
+    return 'BaseEventCRUD<$T, $V>.loadingCount(payload: $payload)';
 }
 
 
@@ -436,16 +443,18 @@ $BaseEventCRUDLoadCachedListCopyWith<T, V, BaseEventCRUDLoadCachedList<T, V>> ge
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseEventCRUDLoadCachedList<T, V>&&const DeepCollectionEquality().equals(other.payload, payload));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseEventCRUDLoadCachedList<T, V>&&const DeepCollectionEquality().equals(other.payload, payload));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(payload));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(payload));
+}
 
 @override
 String toString() {
-  return 'BaseEventCRUD<$T, $V>.loadingCachedList(payload: $payload)';
+    return 'BaseEventCRUD<$T, $V>.loadingCachedList(payload: $payload)';
 }
 
 
@@ -502,16 +511,18 @@ $BaseEventCRUDLoadDetailsCopyWith<T, V, BaseEventCRUDLoadDetails<T, V>> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseEventCRUDLoadDetails<T, V>&&(identical(other.id, id) || other.id == id));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseEventCRUDLoadDetails<T, V>&&(identical(other.id, id) || other.id == id));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,id);
+int get hashCode {
+    return Object.hash(runtimeType,id);
+}
 
 @override
 String toString() {
-  return 'BaseEventCRUD<$T, $V>.loadDetails(id: $id)';
+    return 'BaseEventCRUD<$T, $V>.loadDetails(id: $id)';
 }
 
 
@@ -568,16 +579,18 @@ $BaseEventCRUDAllForMapCopyWith<T, V, BaseEventCRUDAllForMap<T, V>> get copyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseEventCRUDAllForMap<T, V>&&const DeepCollectionEquality().equals(other.filter, filter));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseEventCRUDAllForMap<T, V>&&const DeepCollectionEquality().equals(other.filter, filter));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(filter));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(filter));
+}
 
 @override
 String toString() {
-  return 'BaseEventCRUD<$T, $V>.allForMap(filter: $filter)';
+    return 'BaseEventCRUD<$T, $V>.allForMap(filter: $filter)';
 }
 
 
@@ -634,16 +647,18 @@ $BaseEventCRUDLoadPagingListCopyWith<T, V, BaseEventCRUDLoadPagingList<T, V>> ge
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseEventCRUDLoadPagingList<T, V>&&const DeepCollectionEquality().equals(other.filter, filter));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseEventCRUDLoadPagingList<T, V>&&const DeepCollectionEquality().equals(other.filter, filter));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(filter));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(filter));
+}
 
 @override
 String toString() {
-  return 'BaseEventCRUD<$T, $V>.loadPagingList(filter: $filter)';
+    return 'BaseEventCRUD<$T, $V>.loadPagingList(filter: $filter)';
 }
 
 
@@ -700,16 +715,18 @@ $BaseEventCRUDManageCopyWith<T, V, BaseEventCRUDManage<T, V>> get copyWith => _$
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseEventCRUDManage<T, V>&&const DeepCollectionEquality().equals(other.model, model));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseEventCRUDManage<T, V>&&const DeepCollectionEquality().equals(other.model, model));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(model));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(model));
+}
 
 @override
 String toString() {
-  return 'BaseEventCRUD<$T, $V>.manage(model: $model)';
+    return 'BaseEventCRUD<$T, $V>.manage(model: $model)';
 }
 
 
@@ -766,16 +783,18 @@ $BaseEventCRUDManageForStringCopyWith<T, V, BaseEventCRUDManageForString<T, V>> 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseEventCRUDManageForString<T, V>&&const DeepCollectionEquality().equals(other.model, model));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseEventCRUDManageForString<T, V>&&const DeepCollectionEquality().equals(other.model, model));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(model));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(model));
+}
 
 @override
 String toString() {
-  return 'BaseEventCRUD<$T, $V>.manageForString(model: $model)';
+    return 'BaseEventCRUD<$T, $V>.manageForString(model: $model)';
 }
 
 
@@ -832,16 +851,18 @@ $BaseEventCRUDDeleteCopyWith<T, V, BaseEventCRUDDelete<T, V>> get copyWith => _$
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseEventCRUDDelete<T, V>&&const DeepCollectionEquality().equals(other.model, model));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseEventCRUDDelete<T, V>&&const DeepCollectionEquality().equals(other.model, model));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(model));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(model));
+}
 
 @override
 String toString() {
-  return 'BaseEventCRUD<$T, $V>.delete(model: $model)';
+    return 'BaseEventCRUD<$T, $V>.delete(model: $model)';
 }
 
 

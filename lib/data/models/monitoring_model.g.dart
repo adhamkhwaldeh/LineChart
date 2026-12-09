@@ -8,9 +8,9 @@ part of 'monitoring_model.dart';
 
 MonitoringModel _$MonitoringModelFromJson(Map<String, dynamic> json) =>
     MonitoringModel(
-      timestamp: json['timestamp'] as String,
-      value: json['value'] as num,
-    )
+        timestamp: json['timestamp'] as String,
+        value: json['value'] as num,
+      )
       ..id = (json['id'] as num?)?.toInt()
       ..createdOn = json['createdOn'] as String?
       ..createdBy = json['createdBy'] as String?

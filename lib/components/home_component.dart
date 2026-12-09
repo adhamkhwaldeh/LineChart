@@ -56,8 +56,8 @@ class HomeComponent extends HookWidget {
             :final lastPage
           ) =>
             loading.copyWith(
-              pages: [...?current.pages, data],
-              keys: [...?current.keys, pageKey],
+              pages: [...current.pages, data],
+              keys: [...current.keys, pageKey],
               hasNextPage: !lastPage && data.isNotEmpty,
               isLoading: false,
             ),

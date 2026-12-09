@@ -6,11 +6,8 @@ part of 'refresh_model.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-RefreshModel _$RefreshModelFromJson(Map<String, dynamic> json) => RefreshModel(
-      refresh_token: json['refresh_token'] as String,
-    );
+RefreshModel _$RefreshModelFromJson(Map<String, dynamic> json) =>
+    RefreshModel(refresh_token: json['refresh_token'] as String);
 
 Map<String, dynamic> _$RefreshModelToJson(RefreshModel instance) =>
-    <String, dynamic>{
-      'refresh_token': instance.refresh_token,
-    };
+    <String, dynamic>{'refresh_token': instance.refresh_token};

@@ -12,7 +12,4 @@ BaseErrorResponse _$BaseErrorResponseFromJson(Map<String, dynamic> json) =>
       ..message = json['message'] as String?;
 
 Map<String, dynamic> _$BaseErrorResponseToJson(BaseErrorResponse instance) =>
-    <String, dynamic>{
-      'status': instance.status,
-      'message': instance.message,
-    };
+    <String, dynamic>{'status': instance.status, 'message': instance.message};

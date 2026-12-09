@@ -19,7 +19,8 @@ publish_to: "none" # Remove this line if you wish to publish to pub.dev
 version: 1.0.0+1
 
 environment:
-  sdk: ">=3.3.0 <4.0.0"
+  sdk: ">=3.14.2 <4.0.0"
+  flutter: ">=3.50.2"
 
 # Dependencies specify other packages that your package needs in order to work.
 # To automatically upgrade your package dependencies to the latest versions
@@ -33,11 +34,10 @@ dependencies:
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
-  cupertino_icons: ^1.0.6
+  cupertino_icons: ^2.0.0
 
-  main_library: ^0.0.2
-#  main_library:
-#    path: ./main_library
+  main_library:
+    path: main_library
 
   # Great library for utilities, localization, themes, observation, navigation and dependencies
   # I'm using it here mainly for localization, navigation and themes
@@ -47,7 +47,7 @@ dependencies:
 
   # Dependency injection library
   get_it: ^9.1.0
-  injectable: ^2.1.2
+  injectable: ^3.0.0
   connectivity_plus: ^7.0.0
 
   #I'm using it here for the states and events (almost as sealed class)
@@ -55,12 +55,12 @@ dependencies:
 
   # Networking library
   dio: ^5.2.1+1
-  retrofit: 4.4.2
+  retrofit: ^4.10.0
   flutter_pretty_dio_logger: ^3.0.0
   logger: ^2.0.2+1
 
   # Json serialization
-  json_annotation: ^4.8.1
+  json_annotation: ^4.12.0
 
   # Bloc design pattern
   flutter_bloc: ^9.0.0
@@ -87,7 +87,7 @@ dependencies:
   sizer_pro: ^2.2.0
 
   #Chart
-  syncfusion_flutter_charts: ^28.2.3
+  syncfusion_flutter_charts: ^35.2.17
 
   # syncfusion_officechart: ^24.2.8
 
@@ -100,10 +100,14 @@ dependencies:
   getwidget: ^7.0.0
 
   #Shimmer library
-  shimmer: ^3.0.0
+  shimmer: ^4.0.0
 
   # Paging options
-  infinite_scroll_pagination: ^5.1.1
+  infinite_scroll_pagination: ^6.0.0
+
+dependency_overrides:
+  google_api_headers: ^5.4.5
+  package_info_plus: ^10.2.2
 
 dev_dependencies:
   flutter_test:
@@ -118,22 +122,22 @@ dev_dependencies:
   # activated in the `analysis_options.yaml` file located at the root of your
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
-  flutter_lints: ^5.0.0
+  flutter_lints: ^6.0.0
 
   # Build run for commands
-  build_runner:
+  build_runner: ^2.16.2
 
   # Json serialization
-  json_serializable: ^6.7.1
+  json_serializable: ^6.15.2
 
   #Freezed for unions/pattern-matching/copy.
-  freezed: ^3.0.3
+  freezed: ^4.0.3
 
   #Networking generator
-  retrofit_generator: 9.1.7
+  retrofit_generator: ^10.3.3
 
   # Dependency injection generator
-  injectable_generator: ^2.1.6
+  injectable_generator: ^3.1.4
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec

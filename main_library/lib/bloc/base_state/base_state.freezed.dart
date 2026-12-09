@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'base_state.dart';
@@ -9,6 +9,7 @@ part of 'base_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,7 +21,7 @@ mixin _$BaseState<T> {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseState<T>);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseState<T>);
 }
 
 
@@ -29,7 +30,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString() {
-  return 'BaseState<$T>()';
+    return 'BaseState<$T>()';
 }
 
 
@@ -161,7 +162,7 @@ return featured(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function()?  initial,TResult Function()?  loading,TResult Function( int progress)?  progress,TResult Function()?  dismissLoading,TResult Function()?  noDataFound,TResult Function()?  noInternetConnection,TResult Function( String error)?  internalServerError,TResult Function( String error)?  failure,TResult Function( String error)?  notAuthorize,TResult Function( T? data,  String? response)?  savedOrUpdatedSuccessfully,TResult Function( T data)?  loadedSuccessfully,TResult Function( List<LocationMapModel> data)?  listForMapLoadedSuccessfully,TResult Function( List<T> data,  int pageSize,  int page,  int total,  bool lastPage)?  listLoadedSuccessfully,TResult Function( int data)?  countLoadedSuccessfully,TResult Function( BaseStateResult baseStateResult)?  featured,required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function()?  initial,TResult Function()?  loading,TResult Function( int progress)?  progress,TResult Function()?  dismissLoading,TResult Function()?  noDataFound,TResult Function()?  noInternetConnection,TResult Function( String error)?  internalServerError,TResult Function( String error)?  failure,TResult Function( String error)?  notAuthorize,TResult Function( T? data,  String? response)?  savedOrUpdatedSuccessfully,TResult Function( T data)?  loadedSuccessfully,TResult Function( List<LocationMapModel<dynamic>> data)?  listForMapLoadedSuccessfully,TResult Function( List<T> data,  int pageSize,  int page,  int total,  bool lastPage)?  listLoadedSuccessfully,TResult Function( int data)?  countLoadedSuccessfully,TResult Function( BaseStateResult baseStateResult)?  featured,required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case BaseStateInitial() when initial != null:
 return initial();case BaseStateLoading() when loading != null:
@@ -196,7 +197,7 @@ return featured(_that.baseStateResult);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function()  initial,required TResult Function()  loading,required TResult Function( int progress)  progress,required TResult Function()  dismissLoading,required TResult Function()  noDataFound,required TResult Function()  noInternetConnection,required TResult Function( String error)  internalServerError,required TResult Function( String error)  failure,required TResult Function( String error)  notAuthorize,required TResult Function( T? data,  String? response)  savedOrUpdatedSuccessfully,required TResult Function( T data)  loadedSuccessfully,required TResult Function( List<LocationMapModel> data)  listForMapLoadedSuccessfully,required TResult Function( List<T> data,  int pageSize,  int page,  int total,  bool lastPage)  listLoadedSuccessfully,required TResult Function( int data)  countLoadedSuccessfully,required TResult Function( BaseStateResult baseStateResult)  featured,}) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function()  initial,required TResult Function()  loading,required TResult Function( int progress)  progress,required TResult Function()  dismissLoading,required TResult Function()  noDataFound,required TResult Function()  noInternetConnection,required TResult Function( String error)  internalServerError,required TResult Function( String error)  failure,required TResult Function( String error)  notAuthorize,required TResult Function( T? data,  String? response)  savedOrUpdatedSuccessfully,required TResult Function( T data)  loadedSuccessfully,required TResult Function( List<LocationMapModel<dynamic>> data)  listForMapLoadedSuccessfully,required TResult Function( List<T> data,  int pageSize,  int page,  int total,  bool lastPage)  listLoadedSuccessfully,required TResult Function( int data)  countLoadedSuccessfully,required TResult Function( BaseStateResult baseStateResult)  featured,}) {final _that = this;
 switch (_that) {
 case BaseStateInitial():
 return initial();case BaseStateLoading():
@@ -230,7 +231,7 @@ return featured(_that.baseStateResult);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function()?  initial,TResult? Function()?  loading,TResult? Function( int progress)?  progress,TResult? Function()?  dismissLoading,TResult? Function()?  noDataFound,TResult? Function()?  noInternetConnection,TResult? Function( String error)?  internalServerError,TResult? Function( String error)?  failure,TResult? Function( String error)?  notAuthorize,TResult? Function( T? data,  String? response)?  savedOrUpdatedSuccessfully,TResult? Function( T data)?  loadedSuccessfully,TResult? Function( List<LocationMapModel> data)?  listForMapLoadedSuccessfully,TResult? Function( List<T> data,  int pageSize,  int page,  int total,  bool lastPage)?  listLoadedSuccessfully,TResult? Function( int data)?  countLoadedSuccessfully,TResult? Function( BaseStateResult baseStateResult)?  featured,}) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function()?  initial,TResult? Function()?  loading,TResult? Function( int progress)?  progress,TResult? Function()?  dismissLoading,TResult? Function()?  noDataFound,TResult? Function()?  noInternetConnection,TResult? Function( String error)?  internalServerError,TResult? Function( String error)?  failure,TResult? Function( String error)?  notAuthorize,TResult? Function( T? data,  String? response)?  savedOrUpdatedSuccessfully,TResult? Function( T data)?  loadedSuccessfully,TResult? Function( List<LocationMapModel<dynamic>> data)?  listForMapLoadedSuccessfully,TResult? Function( List<T> data,  int pageSize,  int page,  int total,  bool lastPage)?  listLoadedSuccessfully,TResult? Function( int data)?  countLoadedSuccessfully,TResult? Function( BaseStateResult baseStateResult)?  featured,}) {final _that = this;
 switch (_that) {
 case BaseStateInitial() when initial != null:
 return initial();case BaseStateLoading() when loading != null:
@@ -269,7 +270,7 @@ class BaseStateInitial<T> implements BaseState<T> {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateInitial<T>);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateInitial<T>);
 }
 
 
@@ -278,7 +279,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString() {
-  return 'BaseState<$T>.initial()';
+    return 'BaseState<$T>.initial()';
 }
 
 
@@ -301,7 +302,7 @@ class BaseStateLoading<T> implements BaseState<T> {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateLoading<T>);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateLoading<T>);
 }
 
 
@@ -310,7 +311,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString() {
-  return 'BaseState<$T>.loading()';
+    return 'BaseState<$T>.loading()';
 }
 
 
@@ -338,16 +339,18 @@ $BaseStateProgressCopyWith<T, BaseStateProgress<T>> get copyWith => _$BaseStateP
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateProgress<T>&&(identical(other.progress, progress) || other.progress == progress));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateProgress<T>&&(identical(other.progress, progress) || other.progress == progress));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,progress);
+int get hashCode {
+    return Object.hash(runtimeType,progress);
+}
 
 @override
 String toString() {
-  return 'BaseState<$T>.progress(progress: $progress)';
+    return 'BaseState<$T>.progress(progress: $progress)';
 }
 
 
@@ -399,7 +402,7 @@ class BaseStateDismissLoading<T> implements BaseState<T> {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateDismissLoading<T>);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateDismissLoading<T>);
 }
 
 
@@ -408,7 +411,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString() {
-  return 'BaseState<$T>.dismissLoading()';
+    return 'BaseState<$T>.dismissLoading()';
 }
 
 
@@ -431,7 +434,7 @@ class BaseStateNoDataFound<T> implements BaseState<T> {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateNoDataFound<T>);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateNoDataFound<T>);
 }
 
 
@@ -440,7 +443,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString() {
-  return 'BaseState<$T>.noDataFound()';
+    return 'BaseState<$T>.noDataFound()';
 }
 
 
@@ -463,7 +466,7 @@ class BaseStateNoInternetConnection<T> implements BaseState<T> {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateNoInternetConnection<T>);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateNoInternetConnection<T>);
 }
 
 
@@ -472,7 +475,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString() {
-  return 'BaseState<$T>.noInternetConnection()';
+    return 'BaseState<$T>.noInternetConnection()';
 }
 
 
@@ -500,16 +503,18 @@ $BaseStateInternalServerErrorCopyWith<T, BaseStateInternalServerError<T>> get co
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateInternalServerError<T>&&(identical(other.error, error) || other.error == error));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateInternalServerError<T>&&(identical(other.error, error) || other.error == error));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,error);
+int get hashCode {
+    return Object.hash(runtimeType,error);
+}
 
 @override
 String toString() {
-  return 'BaseState<$T>.internalServerError(error: $error)';
+    return 'BaseState<$T>.internalServerError(error: $error)';
 }
 
 
@@ -566,16 +571,18 @@ $BaseStateFailureCopyWith<T, BaseStateFailure<T>> get copyWith => _$BaseStateFai
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateFailure<T>&&(identical(other.error, error) || other.error == error));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateFailure<T>&&(identical(other.error, error) || other.error == error));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,error);
+int get hashCode {
+    return Object.hash(runtimeType,error);
+}
 
 @override
 String toString() {
-  return 'BaseState<$T>.failure(error: $error)';
+    return 'BaseState<$T>.failure(error: $error)';
 }
 
 
@@ -632,16 +639,18 @@ $BaseStateNotAuthorizeCopyWith<T, BaseStateNotAuthorize<T>> get copyWith => _$Ba
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateNotAuthorize<T>&&(identical(other.error, error) || other.error == error));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateNotAuthorize<T>&&(identical(other.error, error) || other.error == error));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,error);
+int get hashCode {
+    return Object.hash(runtimeType,error);
+}
 
 @override
 String toString() {
-  return 'BaseState<$T>.notAuthorize(error: $error)';
+    return 'BaseState<$T>.notAuthorize(error: $error)';
 }
 
 
@@ -699,16 +708,18 @@ $BaseStateSavedOrUpdatedSuccessfullyCopyWith<T, BaseStateSavedOrUpdatedSuccessfu
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateSavedOrUpdatedSuccessfully<T>&&const DeepCollectionEquality().equals(other.data, data)&&(identical(other.response, response) || other.response == response));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateSavedOrUpdatedSuccessfully<T>&&const DeepCollectionEquality().equals(other.data, data)&&(identical(other.response, response) || other.response == response));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data),response);
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(data),response);
+}
 
 @override
 String toString() {
-  return 'BaseState<$T>.savedOrUpdatedSuccessfully(data: $data, response: $response)';
+    return 'BaseState<$T>.savedOrUpdatedSuccessfully(data: $data, response: $response)';
 }
 
 
@@ -766,16 +777,18 @@ $BaseStateLoadedSuccessfullyCopyWith<T, BaseStateLoadedSuccessfully<T>> get copy
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateLoadedSuccessfully<T>&&const DeepCollectionEquality().equals(other.data, data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateLoadedSuccessfully<T>&&const DeepCollectionEquality().equals(other.data, data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(data));
+}
 
 @override
 String toString() {
-  return 'BaseState<$T>.loadedSuccessfully(data: $data)';
+    return 'BaseState<$T>.loadedSuccessfully(data: $data)';
 }
 
 
@@ -817,11 +830,11 @@ as T,
 
 
 class BaseStateListForMapLoadedSuccessfully<T> implements BaseState<T> {
-  const BaseStateListForMapLoadedSuccessfully({required final  List<LocationMapModel> data}): _data = data;
+  const BaseStateListForMapLoadedSuccessfully({required  List<LocationMapModel<dynamic>> data}): _data = data;
   
 
- final  List<LocationMapModel> _data;
- List<LocationMapModel> get data {
+ final  List<LocationMapModel<dynamic>> _data;
+ List<LocationMapModel<dynamic>> get data {
   if (_data is EqualUnmodifiableListView) return _data;
   // ignore: implicit_dynamic_type
   return EqualUnmodifiableListView(_data);
@@ -838,16 +851,18 @@ $BaseStateListForMapLoadedSuccessfullyCopyWith<T, BaseStateListForMapLoadedSucce
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateListForMapLoadedSuccessfully<T>&&const DeepCollectionEquality().equals(other._data, _data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateListForMapLoadedSuccessfully<T>&&const DeepCollectionEquality().equals(other.data, _data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data));
+}
 
 @override
 String toString() {
-  return 'BaseState<$T>.listForMapLoadedSuccessfully(data: $data)';
+    return 'BaseState<$T>.listForMapLoadedSuccessfully(data: $data)';
 }
 
 
@@ -858,7 +873,7 @@ abstract mixin class $BaseStateListForMapLoadedSuccessfullyCopyWith<T,$Res> impl
   factory $BaseStateListForMapLoadedSuccessfullyCopyWith(BaseStateListForMapLoadedSuccessfully<T> value, $Res Function(BaseStateListForMapLoadedSuccessfully<T>) _then) = _$BaseStateListForMapLoadedSuccessfullyCopyWithImpl;
 @useResult
 $Res call({
- List<LocationMapModel> data
+ List<LocationMapModel<dynamic>> data
 });
 
 
@@ -878,7 +893,7 @@ class _$BaseStateListForMapLoadedSuccessfullyCopyWithImpl<T,$Res>
 @pragma('vm:prefer-inline') $Res call({Object? data = null,}) {
   return _then(BaseStateListForMapLoadedSuccessfully<T>(
 data: null == data ? _self._data : data // ignore: cast_nullable_to_non_nullable
-as List<LocationMapModel>,
+as List<LocationMapModel<dynamic>>,
   ));
 }
 
@@ -889,7 +904,7 @@ as List<LocationMapModel>,
 
 
 class BaseStateListLoadedSuccessfully<T> implements BaseState<T> {
-  const BaseStateListLoadedSuccessfully({required final  List<T> data, required this.pageSize, required this.page, required this.total, required this.lastPage}): _data = data;
+  const BaseStateListLoadedSuccessfully({required  List<T> data, required this.pageSize, required this.page, required this.total, required this.lastPage}): _data = data;
   
 
  final  List<T> _data;
@@ -914,16 +929,18 @@ $BaseStateListLoadedSuccessfullyCopyWith<T, BaseStateListLoadedSuccessfully<T>> 
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateListLoadedSuccessfully<T>&&const DeepCollectionEquality().equals(other._data, _data)&&(identical(other.pageSize, pageSize) || other.pageSize == pageSize)&&(identical(other.page, page) || other.page == page)&&(identical(other.total, total) || other.total == total)&&(identical(other.lastPage, lastPage) || other.lastPage == lastPage));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateListLoadedSuccessfully<T>&&const DeepCollectionEquality().equals(other.data, _data)&&(identical(other.pageSize, pageSize) || other.pageSize == pageSize)&&(identical(other.page, page) || other.page == page)&&(identical(other.total, total) || other.total == total)&&(identical(other.lastPage, lastPage) || other.lastPage == lastPage));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_data),pageSize,page,total,lastPage);
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_data),pageSize,page,total,lastPage);
+}
 
 @override
 String toString() {
-  return 'BaseState<$T>.listLoadedSuccessfully(data: $data, pageSize: $pageSize, page: $page, total: $total, lastPage: $lastPage)';
+    return 'BaseState<$T>.listLoadedSuccessfully(data: $data, pageSize: $pageSize, page: $page, total: $total, lastPage: $lastPage)';
 }
 
 
@@ -984,16 +1001,18 @@ $BaseStateCountLoadedSuccessfullyCopyWith<T, BaseStateCountLoadedSuccessfully<T>
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateCountLoadedSuccessfully<T>&&(identical(other.data, data) || other.data == data));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateCountLoadedSuccessfully<T>&&(identical(other.data, data) || other.data == data));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,data);
+int get hashCode {
+    return Object.hash(runtimeType,data);
+}
 
 @override
 String toString() {
-  return 'BaseState<$T>.countLoadedSuccessfully(data: $data)';
+    return 'BaseState<$T>.countLoadedSuccessfully(data: $data)';
 }
 
 
@@ -1050,16 +1069,18 @@ $BaseStateFeaturedCopyWith<T, BaseStateFeatured<T>> get copyWith => _$BaseStateF
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateFeatured<T>&&(identical(other.baseStateResult, baseStateResult) || other.baseStateResult == baseStateResult));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is BaseStateFeatured<T>&&(identical(other.baseStateResult, baseStateResult) || other.baseStateResult == baseStateResult));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,baseStateResult);
+int get hashCode {
+    return Object.hash(runtimeType,baseStateResult);
+}
 
 @override
 String toString() {
-  return 'BaseState<$T>.featured(baseStateResult: $baseStateResult)';
+    return 'BaseState<$T>.featured(baseStateResult: $baseStateResult)';
 }
 
 

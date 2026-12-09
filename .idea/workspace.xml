@@ -9,8 +9,57 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="200c51af-1d30-4469-9385-8e32dfe6a801" name="Changes" comment="Include generated Dart files in package release and handle default Dio error types">
+    <list default="true" id="200c51af-1d30-4469-9385-8e32dfe6a801" name="Changes" comment="update main_library to 0.0.2">
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Dart_SDK.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/Dart_SDK.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/analysis_options.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/analysis_options.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/app/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/android/app/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java" beforeDir="false" afterPath="$PROJECT_DIR$/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/android/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/gradle.properties" beforeDir="false" afterPath="$PROJECT_DIR$/android/gradle.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" afterPath="$PROJECT_DIR$/android/gradle/wrapper/gradle-wrapper.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" afterPath="$PROJECT_DIR$/android/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/gradlew" beforeDir="false" afterPath="$PROJECT_DIR$/android/gradlew" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/gradlew.bat" beforeDir="false" afterPath="$PROJECT_DIR$/android/gradlew.bat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/local.properties" beforeDir="false" afterPath="$PROJECT_DIR$/android/local.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/android/settings.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/enpal_assignment.iml" beforeDir="false" afterPath="$PROJECT_DIR$/enpal_assignment.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ios/Flutter/AppFrameworkInfo.plist" beforeDir="false" afterPath="$PROJECT_DIR$/ios/Flutter/AppFrameworkInfo.plist" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ios/Podfile" beforeDir="false" afterPath="$PROJECT_DIR$/ios/Podfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ios/Runner.xcodeproj/project.pbxproj" beforeDir="false" afterPath="$PROJECT_DIR$/ios/Runner.xcodeproj/project.pbxproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ios/Runner/GeneratedPluginRegistrant.m" beforeDir="false" afterPath="$PROJECT_DIR$/ios/Runner/GeneratedPluginRegistrant.m" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/api_services/api_client_services/api_service.g.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/api_services/api_client_services/api_service.g.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/api_services/api_client_services/api_user_service.g.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/api_services/api_client_services/api_user_service.g.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/bloc/base_events/monitoring_event.freezed.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/bloc/base_events/monitoring_event.freezed.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/bloc/base_events/sign_in_event.freezed.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/bloc/base_events/sign_in_event.freezed.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/components/home_component.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/home_component.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/components/home_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/home_page.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/models/monitoring_model.g.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/models/monitoring_model.g.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/models/user_model.g.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/models/user_model.g.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/posts/refresh_model.g.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/posts/refresh_model.g.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/posts/sign_in_model.g.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/posts/sign_in_model.g.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/responses/base_error_response.g.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/responses/base_error_response.g.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/responses/user_list_response.g.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/responses/user_list_response.g.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/di/di.config.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/di/di.config.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/linux/flutter/ephemeral/.plugin_symlinks/path_provider_linux" beforeDir="false" afterPath="$PROJECT_DIR$/linux/flutter/ephemeral/.plugin_symlinks/path_provider_linux" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/linux/flutter/generated_plugin_registrant.cc" beforeDir="false" afterPath="$PROJECT_DIR$/linux/flutter/generated_plugin_registrant.cc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/linux/flutter/generated_plugins.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/linux/flutter/generated_plugins.cmake" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/analysis_options.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/analysis_options.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/bloc/base_event/base_event_crud.freezed.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/bloc/base_event/base_event_crud.freezed.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/bloc/base_event/deep_link_event.freezed.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/bloc/base_event/deep_link_event.freezed.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/bloc/base_state/base_state.freezed.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/bloc/base_state/base_state.freezed.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/data/filterModel/base_filter_model.g.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/data/filterModel/base_filter_model.g.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/data/responses/base_paging_response.g.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/data/responses/base_paging_response.g.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/data/responses/base_response.g.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/data/responses/base_response.g.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/extensions/paging_extensions.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/extensions/paging_extensions.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/helpers/flutter_status_bar_color_helper.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/helpers/flutter_status_bar_color_helper.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/paging/base_paging_widget.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/paging/base_paging_widget.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/providers/fetch_location_provider.g.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/providers/fetch_location_provider.g.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/pubspec.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pubspec.lock" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/windows/flutter/generated_plugin_registrant.cc" beforeDir="false" afterPath="$PROJECT_DIR$/windows/flutter/generated_plugin_registrant.cc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/windows/flutter/generated_plugins.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/windows/flutter/generated_plugins.cmake" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -81,30 +130,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "CidrDebugProfileConversion": "true",
-    "Flutter.main.dart.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.cidr.known.project.marker": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.readMode.enableVisualFormatting": "true",
-    "cf.first.check.clang-format": "false",
-    "cidr.known.project.marker": "true",
-    "com.google.services.firebase.aqiPopupShown": "true",
-    "dart.analysis.tool.window.visible": "false",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "io.flutter.project.isFirstOpen": "true",
-    "io.flutter.reload.alreadyRun": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "F:/My_Application/112-FlutterBase/LineChart/android/gradle",
-    "run.code.analysis.last.selected.profile": "pProject Default",
-    "settings.editor.selected.configurable": "flutter.settings",
-    "show.migrate.to.gradle.popup": "false"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;CidrDebugProfileConversion&quot;: &quot;true&quot;,
+    &quot;Flutter.main.dart.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;com.google.services.firebase.aqiPopupShown&quot;: &quot;true&quot;,
+    &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;io.flutter.project.isFirstOpen&quot;: &quot;true&quot;,
+    &quot;io.flutter.reload.alreadyRun&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;F:/My_Application/112-FlutterBase/LineChart/android/gradle&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;flutter.settings&quot;,
+    &quot;show.migrate.to.gradle.popup&quot;: &quot;false&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="F:\My_Application\112-FlutterBase\LineChart\android\gradle" />
@@ -153,7 +202,8 @@
     <MESSAGE value="update localization and refactor home component" />
     <MESSAGE value="Here is a concise commit message for the given diffs:&#10;&#10;```text&#10;update build configuration, dependencies, and generated files&#10;&#10;- Update AGP and Kotlin Gradle plugin versions in android settings.&#10;- Add gradle-daemon-jvm properties setting toolchain to Java 17.&#10;- Change `main_library` from path dependency to hosted package version.&#10;- Stop ignoring `*.g.dart` files and commit generated code files.&#10;- Refactor `MyDialog` state management using `ValueNotifier` and `ListenableBuilder`.&#10;```" />
     <MESSAGE value="Include generated Dart files in package release and handle default Dio error types" />
-    <option name="LAST_COMMIT_MESSAGE" value="Include generated Dart files in package release and handle default Dio error types" />
+    <MESSAGE value="update main_library to 0.0.2" />
+    <option name="LAST_COMMIT_MESSAGE" value="update main_library to 0.0.2" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

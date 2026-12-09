@@ -15,7 +15,4 @@ UserListResponse _$UserListResponseFromJson(Map<String, dynamic> json) =>
     );
 
 Map<String, dynamic> _$UserListResponseToJson(UserListResponse instance) =>
-    <String, dynamic>{
-      'users': instance.users,
-      'total': instance.total,
-    };
+    <String, dynamic>{'users': instance.users, 'total': instance.total};

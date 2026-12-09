@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'deep_link_event.dart';
@@ -9,6 +9,7 @@ part of 'deep_link_event.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -20,7 +21,7 @@ mixin _$DeepLinkEvent {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is DeepLinkEvent);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is DeepLinkEvent);
 }
 
 
@@ -29,7 +30,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString() {
-  return 'DeepLinkEvent()';
+    return 'DeepLinkEvent()';
 }
 
 
@@ -191,7 +192,7 @@ class DeepLinkEventObserveStrings extends DeepLinkEvent {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is DeepLinkEventObserveStrings);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is DeepLinkEventObserveStrings);
 }
 
 
@@ -200,7 +201,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString() {
-  return 'DeepLinkEvent.observeStrings()';
+    return 'DeepLinkEvent.observeStrings()';
 }
 
 
@@ -223,7 +224,7 @@ class DeepLinkEventObserveUri extends DeepLinkEvent {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is DeepLinkEventObserveUri);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is DeepLinkEventObserveUri);
 }
 
 
@@ -232,7 +233,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString() {
-  return 'DeepLinkEvent.observeUri()';
+    return 'DeepLinkEvent.observeUri()';
 }
 
 

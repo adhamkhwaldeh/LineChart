@@ -59,10 +59,11 @@ class BasePagingWidget<
     final PagingController<int, T> pagingController = useMemoized(
       () => PagingController<int, T>(
         getNextPageKey: (state) {
-          if (state.keys?.isEmpty ?? true) return PagingOptions.offset;
-          if ((state.pages?.isNotEmpty ?? false) && (state.pages!.last.isEmpty))
+          if (state.keys.isEmpty) return PagingOptions.offset;
+          if (state.pages.isNotEmpty && state.pages.last.isEmpty) {
             return null;
-          return PagingOptions.nextPage(state.keys!.last);
+          }
+          return PagingOptions.nextPage(state.keys.last);
         },
         fetchPage: (pageKey) async {
           final future = bloc.stream.firstWhere((state) {
@@ -142,16 +143,14 @@ class BasePagingWidget<
                               return const EmptyListIndicator();
                             },
                             //Handle the exception
-                            firstPageErrorIndicatorBuilder: (context) {
-                              // var error = pagingController.error;
+                            firstPageErrorIndicatorBuilder: (context, error) {
                               return ErrorIndicator(
-                                error: pagingController.value.error,
+                                error: error,
                                 onTryAgain: () => pagingController.refresh(),
                               );
                             },
                             //Error
-                            newPageErrorIndicatorBuilder: (context) {
-                              // var error = pagingController.error;
+                            newPageErrorIndicatorBuilder: (context, _) {
                               return const Center(
                                 child: CircularProgressIndicator(),
                               );
@@ -188,16 +187,14 @@ class BasePagingWidget<
                               return const EmptyListIndicator();
                             },
                             //Handle the exception
-                            firstPageErrorIndicatorBuilder: (context) {
-                              // var error = pagingController.error;
+                            firstPageErrorIndicatorBuilder: (context, error) {
                               return ErrorIndicator(
-                                error: pagingController.value.error,
+                                error: error,
                                 onTryAgain: () => pagingController.refresh(),
                               );
                             },
                             //Error
-                            newPageErrorIndicatorBuilder: (context) {
-                              // var error = pagingController.error;
+                            newPageErrorIndicatorBuilder: (context, _) {
                               return const Center(
                                 child: CircularProgressIndicator(),
                               );
@@ -244,16 +241,14 @@ class BasePagingWidget<
                                 return const EmptyListIndicator();
                               },
                               //Handle the exception
-                              firstPageErrorIndicatorBuilder: (context) {
-                                // var error = pagingController.error;
+                              firstPageErrorIndicatorBuilder: (context, error) {
                                 return ErrorIndicator(
-                                  error: pagingController.value.error,
+                                  error: error,
                                   onTryAgain: () => pagingController.refresh(),
                                 );
                               },
                               //Error
-                              newPageErrorIndicatorBuilder: (context) {
-                                // var error = pagingController.error;
+                              newPageErrorIndicatorBuilder: (context, _) {
                                 return const Center(
                                   child: CircularProgressIndicator(),
                                 );
@@ -310,16 +305,16 @@ class BasePagingWidget<
 extension PagingControllerExtension<T> on PagingController<int, T> {
   void appendPage(List<T> newItems, int pageKey) {
     value = value.copyWith(
-      pages: [...?value.pages, newItems],
-      keys: [...?value.keys, pageKey],
+      pages: [...value.pages, newItems],
+      keys: [...value.keys, pageKey],
       hasNextPage: true,
     );
   }
 
   void appendLastPage(List<T> newItems, int pageKey) {
     value = value.copyWith(
-      pages: [...?value.pages, newItems],
-      keys: [...?value.keys, pageKey],
+      pages: [...value.pages, newItems],
+      keys: [...value.keys, pageKey],
       hasNextPage: false,
     );
   }
