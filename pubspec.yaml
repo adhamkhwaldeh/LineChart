@@ -35,8 +35,9 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.6
 
-  main_library:
-    path: ./main_library
+  main_library: ^0.0.1
+#  main_library:
+#    path: ./main_library
 
   # Great library for utilities, localization, themes, observation, navigation and dependencies
   # I'm using it here mainly for localization, navigation and themes

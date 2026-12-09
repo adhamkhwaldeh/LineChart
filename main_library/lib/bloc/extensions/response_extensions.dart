@@ -1,7 +1,6 @@
 import 'package:main_library/bloc/base_state/base_state.dart';
 import 'package:main_library/bloc/helpers/exceptions_extensions.dart';
 import 'package:main_library/data/responses/base_response.dart';
-import 'package:dio/dio.dart';
 import 'dart:io';
 
 extension ResponseExtensions<T> on Future<BaseResponse<T>> {
@@ -39,7 +38,7 @@ extension ResponseExtensions<T> on Future<BaseResponse<T>> {
       if (value.status && value.data != null) {
         return BaseStateLoadedSuccessfully<T>(data: value.data!);
       } else {
-        var errorJoint = value.errors?.values?.join('\n') ?? "";
+        var errorJoint = value.errors?.values.join('\n') ?? "";
         if (value.statusCode == HttpStatus.unauthorized) {
           return BaseStateNotAuthorize<T>(error: errorJoint);
         } else if (value.statusCode == HttpStatus.unprocessableEntity) {

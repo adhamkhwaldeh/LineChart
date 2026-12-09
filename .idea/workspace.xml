@@ -1,30 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AndroidLayouts">
+    <shared>
+      <config />
+    </shared>
+  </component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="200c51af-1d30-4469-9385-8e32dfe6a801" name="Changes" comment="extract main_library package and refactor base architecture">
+    <list default="true" id="200c51af-1d30-4469-9385-8e32dfe6a801" name="Changes" comment="update localization and refactor home component">
+      <change afterPath="$PROJECT_DIR$/android/gradle/gradle-daemon-jvm.properties" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java" beforeDir="false" afterPath="$PROJECT_DIR$/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/enpal_assignment.iml" beforeDir="false" afterPath="$PROJECT_DIR$/enpal_assignment.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ios/Runner/GeneratedPluginRegistrant.m" beforeDir="false" afterPath="$PROJECT_DIR$/ios/Runner/GeneratedPluginRegistrant.m" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/components/home_component.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/home_component.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/components/home_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/home_page.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/components/sign_in_component.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/sign_in_component.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/components/user_details_component.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/user_details_component.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/data/models/monitoring_filter_model.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/models/monitoring_filter_model.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/data/models/user_model.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/models/user_model.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/get_localization/base_arabic.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/get_localization/base_arabic.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/get_localization/base_english.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/get_localization/base_english.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/get_localization/base_german.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/get_localization/base_german.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/get_localization/base_l10s.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/get_localization/base_l10s.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/linux/flutter/generated_plugin_registrant.cc" beforeDir="false" afterPath="$PROJECT_DIR$/linux/flutter/generated_plugin_registrant.cc" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/linux/flutter/generated_plugins.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/linux/flutter/generated_plugins.cmake" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test/mocked/monitoring_mocked_bloc.dart" beforeDir="false" afterPath="$PROJECT_DIR$/test/mocked/monitoring_mocked_bloc.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test/monitoring_bloc_test.dart" beforeDir="false" afterPath="$PROJECT_DIR$/test/monitoring_bloc_test.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/windows/flutter/generated_plugin_registrant.cc" beforeDir="false" afterPath="$PROJECT_DIR$/windows/flutter/generated_plugin_registrant.cc" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/windows/flutter/generated_plugins.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/windows/flutter/generated_plugins.cmake" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/android/settings.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/bloc/extensions/response_extensions.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/bloc/extensions/response_extensions.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/widgets/code_first_progress_dialog.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/widgets/code_first_progress_dialog.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pubspec.lock" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -101,11 +93,13 @@
     "cf.first.check.clang-format": "false",
     "cidr.known.project.marker": "true",
     "com.google.services.firebase.aqiPopupShown": "true",
+    "dart.analysis.tool.window.visible": "false",
     "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
     "io.flutter.project.isFirstOpen": "true",
+    "io.flutter.reload.alreadyRun": "true",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "F:/My_Application/112-FlutterBase/LineChart",
+    "last_opened_file_path": "F:/My_Application/112-FlutterBase/LineChart/android/gradle",
     "run.code.analysis.last.selected.profile": "pProject Default",
     "settings.editor.selected.configurable": "flutter.settings",
     "show.migrate.to.gradle.popup": "false"
@@ -113,6 +107,7 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="F:\My_Application\112-FlutterBase\LineChart\android\gradle" />
       <recent name="F:\My_Application\112-FlutterBase\LineChart" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
@@ -155,7 +150,8 @@
     <MESSAGE value="-feat(add user list and authentication)" />
     <MESSAGE value="update package imports and dependencies" />
     <MESSAGE value="extract main_library package and refactor base architecture" />
-    <option name="LAST_COMMIT_MESSAGE" value="extract main_library package and refactor base architecture" />
+    <MESSAGE value="update localization and refactor home component" />
+    <option name="LAST_COMMIT_MESSAGE" value="update localization and refactor home component" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

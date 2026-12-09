@@ -41,7 +41,7 @@ class ProgressDialog {
     debugPrint("ProgressDialog message changed: $mess");
   }
 
-  void changeIcon(icon) {
+  void changeIcon(Image icon) {
     _icon = icon;
     debugPrint("Icon changed: $icon");
   }
@@ -101,24 +101,21 @@ class ProgressDialog {
   }
 }
 
-// ignore: must_be_immutable
 class MyDialog extends StatefulWidget {
-  final dialog = MyDialogState();
+  final ValueNotifier<int> _updates = ValueNotifier<int>(0);
 
   MyDialog({super.key});
 
-  update() {
-    dialog.changeState();
+  void update() {
+    _updates.value++;
   }
 
   @override
-  State<StatefulWidget> createState() {
-    return dialog;
-  }
+  MyDialogState createState() => MyDialogState();
 }
 
 class MyDialogState extends State<MyDialog> {
-  changeState() {
+  void changeState() {
     setState(() {});
   }
 
@@ -133,7 +130,12 @@ class MyDialogState extends State<MyDialog> {
   // WebViewPlusController _controller;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ListenableBuilder(
+    listenable: widget._updates,
+    builder: _buildContent,
+  );
+
+  Widget _buildContent(BuildContext context, Widget? child) {
     return SizedBox(
       height: 100.0,
       width: 100.0,
@@ -218,8 +220,8 @@ class MessageBox {
     _showDialog();
   }
 
-  _showDialog() {
-    showDialog(
+  void _showDialog() {
+    showDialog<void>(
       context: buildContext,
       barrierDismissible: false,
       builder: (BuildContext context) {
