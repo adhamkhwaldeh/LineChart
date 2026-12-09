@@ -36,8 +36,8 @@ class BaseL10S {
   static const String language = "Language";
 
   static const String changeLanguage = "ChangeLanguage";
-  
-    static const String pleaseCheckYourInternetConnection =
+
+  static const String pleaseCheckYourInternetConnection =
       "Please_Check_Your_Internet_Connection";
 
   static const String gallery = "Gallery";
@@ -52,4 +52,9 @@ class BaseL10S {
 
   static const String pickHere = "Pick here";
 
+  static const String home = "Home";
+
+  static const String inbox = "Inbox";
+
+  static const String messages = "Messages";
 }

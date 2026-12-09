@@ -226,8 +226,8 @@ class HomePage extends HookWidget {
             tabController.animateTo(index);
           },
           tabs: [
-            Tab(text: BaseL10S.Inbox.tr),
-            Tab(text: BaseL10S.Messages.tr),
+            Tab(text: BaseL10S.inbox.tr),
+            Tab(text: BaseL10S.messages.tr),
           ],
         ),
         body: TabBarView(

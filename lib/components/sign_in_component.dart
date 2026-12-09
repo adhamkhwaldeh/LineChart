@@ -8,7 +8,6 @@ import 'package:hooked_bloc/hooked_bloc.dart';
 import 'package:enpal_assignment/helpers/routing_helper.dart';
 import 'package:main_library/bloc/base_state/base_state.dart';
 import 'package:main_library/bloc/helpers/base_state_helper.dart';
-import 'package:main_library/get_localization/base_l10s.dart';
 import 'package:provider/provider.dart';
 import 'package:enpal_assignment/bloc/sign_in_bloc.dart';
 import 'package:enpal_assignment/data/posts/sign_in_model.dart';
@@ -42,7 +41,7 @@ class SignInComponent extends HookWidget {
 
     final pr = useMemoized(
       () => ProgressDialog(context, ProgressDialogType.Normal)
-        ..setMessage(BaseL10S.Please_Wait.tr),
+        ..setMessage(L10S.Please_Wait.tr),
     );
 
     useBlocListener<SignInBloc, BaseState<dynamic>>(
@@ -64,7 +63,7 @@ class SignInComponent extends HookWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(BaseL10S.SignIn.tr),
+        title: Text(L10S.SignIn.tr),
       ),
       body: ProxyProvider0<SignInModel>(
         create: (context) => memoModel,
@@ -104,7 +103,7 @@ class SignInComponent extends HookWidget {
                         shape: RoundedRectangleBorder(
                           borderRadius: BorderRadius.vertical(
                             top: Radius.circular(
-                              DimensionsHelper.cardRaduisMXLg,
+                              DimensionsHelper.cardRadiusMXLg,
                             ),
                           ),
                         ),
@@ -194,7 +193,7 @@ class SignInComponent extends HookWidget {
                                       ..onTap = () async {
                                         SnackBarHelper.errorSnackBar(
                                           L10S.SignUp.tr,
-                                          "Not implemented yet",
+                                          L10S.notImplementedYet.tr,
                                         );
                                       },
                                   ),

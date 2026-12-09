@@ -1,4 +1,5 @@
 import 'package:enpal_assignment/get_localization/base_l10s.dart';
+import 'package:enpal_assignment/get_localization/l10S.dart';
 
 class BaseEnglish {
   static Map<String, String> baseEnglish = {
@@ -10,6 +11,7 @@ class BaseEnglish {
     BaseL10S.arabic: "العربية",
     BaseL10S.english: "English",
     BaseL10S.kiloWatt: "Kilo watt",
+    BaseL10S.watts: "Watts",
     BaseL10S.kilo: "Kilo",
     BaseL10S.time: "Time",
     BaseL10S.unexpectedErrorHappened: "Unexpected error happened",
@@ -20,20 +22,27 @@ class BaseEnglish {
     BaseL10S.request: "Request",
     BaseL10S.language: "Language",
     BaseL10S.changeLanguage: "Change Language",
-	  BaseL10S.pleaseCheckYourInternetConnection:
+    BaseL10S.pleaseCheckYourInternetConnection:
         "Please check your internet connection",
-    BaseL10S.internetIssue: "Internet issue",
-    BaseL10S.unexpectedErrorHappened: "Unexpected error happened",
-    BaseL10S.notAuthorized: "Not authorized",
     BaseL10S.gallery: "Gallery",
     BaseL10S.camera: "Camera",
     BaseL10S.mapViewer: "Map viewer",
-    BaseL10S.arabic: "العربية",
-    BaseL10S.english: "English",
     BaseL10S.search: "Search",
-    BaseL10S.language: "Language",
-    BaseL10S.changeLangauge: "Change langauge",
+    BaseL10S.changeLangauge: "Change Language",
     BaseL10S.pickHere: "Pick here",
-    BaseL10S.noMoreData: "No more data",
+    BaseL10S.home: "Home",
+    BaseL10S.inbox: "Inbox",
+    BaseL10S.messages: "Messages",
+    L10S.Please_Wait: "Please wait",
+    L10S.Welcome_to_owwn_challenge: "Welcome to the owwn challenge",
+    L10S.Email: "Email",
+    L10S.Please_enter_email_address: "Please enter your email address",
+    L10S.Please_enter_valid_email_address: "Please enter a valid email address",
+    L10S.Forgot_your_password: "Forgot your password?",
+    L10S.SignIn: "Sign in",
+    L10S.DoNotHaveAnAccount: "Don't have an account?",
+    L10S.SignUp: "Sign up",
+    L10S.OrLoginWith: "Or log in with",
+    L10S.notImplementedYet: "Not implemented yet",
   };
 }

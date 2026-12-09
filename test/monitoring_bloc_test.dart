@@ -1,14 +1,14 @@
 import 'dart:io';
 
 import 'package:dio/dio.dart';
-import 'package:main_library/bloc/base_events/base_event.dart';
-import 'package:enpal_assignment/bloc/base_states/base_state.dart';
+import 'package:enpal_assignment/bloc/base_events/monitoring_event.dart';
+import 'package:main_library/bloc/base_state/base_state.dart';
 import 'package:enpal_assignment/data/enums/monitoring_type_enum.dart';
 import 'package:enpal_assignment/data/models/monitoring_filter_model.dart';
 import 'package:enpal_assignment/data/models/monitoring_model.dart';
 import 'package:enpal_assignment/di/di.dart';
 import 'package:enpal_assignment/di/env.dart';
-import 'package:enpal_assignment/helpers/date_helper.dart';
+import 'package:main_library/helpers/date_helper.dart';
 import 'package:enpal_assignment/repositories/cache_repository.dart';
 import 'package:enpal_assignment/repositories/mocked/monitoring_mocked_repository.dart';
 import 'package:flutter/material.dart';
@@ -28,6 +28,9 @@ void main() {
       late CacheRepository cacheRepository;
 
       MonitoringFilterModel defaultFilter = MonitoringFilterModel(
+        1,
+        20,
+        "",
         type: MonitoringTypeEnum.solar,
         date: DateHelper.getDateOnly(DateTime.now())!,
         isKiloWall: false,
@@ -113,10 +116,10 @@ void main() {
           );
           return monitoringBloc;
         },
-        act: (bloc) => bloc.add(BaseEventLoadMonitoring(defaultFilter)),
+        act: (bloc) => bloc.add(MonitoringEventLoadMonitoring(defaultFilter)),
         expect: () => [
-          const BaseStateProgress<MonitoringModel>(),
-          const BaseStateProgressDismiss<MonitoringModel>(),
+          const BaseStateLoading<MonitoringModel>(),
+          const BaseStateDismissLoading<MonitoringModel>(),
           const BaseStateNoInternetConnection<MonitoringModel>(),
         ],
         verify: (_) {
@@ -147,10 +150,10 @@ void main() {
           );
           return monitoringBloc;
         },
-        act: (bloc) => bloc.add(BaseEventLoadMonitoring(defaultFilter)),
+        act: (bloc) => bloc.add(MonitoringEventLoadMonitoring(defaultFilter)),
         expect: () => [
-          const BaseStateProgress<MonitoringModel>(),
-          const BaseStateProgressDismiss<MonitoringModel>(),
+          const BaseStateLoading<MonitoringModel>(),
+          const BaseStateDismissLoading<MonitoringModel>(),
           const BaseStateNotAuthorize<MonitoringModel>(error: ""),
         ],
         verify: (_) {
@@ -191,10 +194,10 @@ void main() {
           );
           return monitoringBloc;
         },
-        act: (bloc) => bloc.add(BaseEventLoadMonitoring(defaultFilter)),
+        act: (bloc) => bloc.add(MonitoringEventLoadMonitoring(defaultFilter)),
         expect: () => [
-          const BaseStateProgress<MonitoringModel>(),
-          const BaseStateProgressDismiss<MonitoringModel>(),
+          const BaseStateLoading<MonitoringModel>(),
+          const BaseStateDismissLoading<MonitoringModel>(),
           const BaseStateInternalServerError<MonitoringModel>(error: ""),
         ],
         verify: (_) {
@@ -224,11 +227,11 @@ void main() {
           return monitoringBloc;
         },
         act: (bloc) => bloc.add(
-          BaseEventLoadMonitoring(defaultFilter),
+          MonitoringEventLoadMonitoring(defaultFilter),
         ),
         expect: () => [
-          const BaseStateProgress<MonitoringModel>(),
-          const BaseStateProgressDismiss<MonitoringModel>(),
+          const BaseStateLoading<MonitoringModel>(),
+          const BaseStateDismissLoading<MonitoringModel>(),
           const BaseStateNoDataFound<MonitoringModel>(),
         ],
         verify: (_) {
@@ -258,12 +261,18 @@ void main() {
           return monitoringBloc;
         },
         act: (bloc) => bloc.add(
-          BaseEventLoadMonitoring(defaultFilter),
+          MonitoringEventLoadMonitoring(defaultFilter),
         ),
         expect: () => [
-          const BaseStateProgress<MonitoringModel>(),
-          const BaseStateProgressDismiss<MonitoringModel>(),
-          BaseStateListLoadedSuccessfully<MonitoringModel>(data: mockedData),
+          const BaseStateLoading<MonitoringModel>(),
+          const BaseStateDismissLoading<MonitoringModel>(),
+          BaseStateListLoadedSuccessfully<MonitoringModel>(
+            data: mockedData,
+            pageSize: 60,
+            page: 1,
+            total: 60,
+            lastPage: true,
+          ),
         ],
         verify: (_) {
           verify(
@@ -300,10 +309,16 @@ void main() {
           // );
           return monitoringBloc;
         },
-        act: (bloc) => bloc.add(BaseEventLoadMonitoring(defaultFilter)),
+        act: (bloc) => bloc.add(MonitoringEventLoadMonitoring(defaultFilter)),
         expect: () => [
-          const BaseStateProgress<MonitoringModel>(),
-          BaseStateListLoadedSuccessfully<MonitoringModel>(data: mockedData),
+          const BaseStateLoading<MonitoringModel>(),
+          BaseStateListLoadedSuccessfully<MonitoringModel>(
+            data: mockedData,
+            pageSize: 60,
+            page: 1,
+            total: 60,
+            lastPage: true,
+          ),
         ],
         verify: (_) {
           // verify(
@@ -336,11 +351,17 @@ void main() {
           return monitoringBloc;
         },
         act: (bloc) =>
-            bloc.add(BaseEventLoadMonitoring(defaultForceUpdateFilter)),
+            bloc.add(MonitoringEventLoadMonitoring(defaultForceUpdateFilter)),
         expect: () => [
-          const BaseStateProgress<MonitoringModel>(),
-          const BaseStateProgressDismiss<MonitoringModel>(),
-          BaseStateListLoadedSuccessfully<MonitoringModel>(data: mockedData),
+          const BaseStateLoading<MonitoringModel>(),
+          const BaseStateDismissLoading<MonitoringModel>(),
+          BaseStateListLoadedSuccessfully<MonitoringModel>(
+            data: mockedData,
+            pageSize: 60,
+            page: 1,
+            total: 60,
+            lastPage: true,
+          ),
         ],
         verify: (_) {
           // verify(
@@ -373,12 +394,18 @@ void main() {
           return monitoringBloc;
         },
         act: (bloc) => bloc.add(
-          BaseEventLoadMonitoring(defaultFilter2),
+          MonitoringEventLoadMonitoring(defaultFilter2),
         ),
         expect: () => [
-          const BaseStateProgress<MonitoringModel>(),
-          const BaseStateProgressDismiss<MonitoringModel>(),
-          BaseStateListLoadedSuccessfully<MonitoringModel>(data: mockedData),
+          const BaseStateLoading<MonitoringModel>(),
+          const BaseStateDismissLoading<MonitoringModel>(),
+          BaseStateListLoadedSuccessfully<MonitoringModel>(
+            data: mockedData,
+            pageSize: 60,
+            page: 1,
+            total: 60,
+            lastPage: true,
+          ),
         ],
         verify: (_) {
           verify(

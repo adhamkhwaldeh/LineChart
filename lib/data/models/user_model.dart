@@ -24,8 +24,10 @@ class UserModel extends BaseModel<String> {
   });
 
   // 7
-  factory UserModel.fromJson(Map<String, dynamic> json) => _$UserFromJson(json);
+  factory UserModel.fromJson(Map<String, dynamic> json) =>
+      _$UserModelFromJson(json);
 
   // 8
-  Map<String, dynamic> toJson() => _$UserToJson(this);
+  @override
+  Map<String, dynamic> toJson() => _$UserModelToJson(this);
 }

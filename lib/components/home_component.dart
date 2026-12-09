@@ -1,120 +1,96 @@
+import 'package:enpal_assignment/data/models/user_model.dart';
+import 'package:enpal_assignment/di/di.dart';
+import 'package:enpal_assignment/di/env.dart';
+import 'package:enpal_assignment/get_localization/base_l10s.dart';
+import 'package:enpal_assignment/paging/items/user_list_item_builder.dart';
+import 'package:enpal_assignment/paging/paging_options.dart';
+import 'package:enpal_assignment/repositories/faked/faked_user_repository.dart';
+import 'package:enpal_assignment/repositories/user_repository.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:get/get.dart';
-import 'package:hooked_bloc/hooked_bloc.dart';
 import 'package:infinite_scroll_pagination/infinite_scroll_pagination.dart';
-import 'package:enpal_assignment/paging/items/user_list_item_builder.dart';
-import 'package:enpal_assignment/paging/paging_options.dart';
-import 'package:main_library/paging/widget_paginate_exception/empty_list_indicator.dart';
-import 'package:main_library/list_builder/shimmer_list_builder.dart';
-import 'package:main_library/paging/widget_paginate_exception/error_indicator.dart';
-import 'package:main_library/paging/widget_paginate_exception/no_more_data_widget.dart';
-import 'package:enpal_assignment/bloc/user_bloc.dart';
-import 'package:enpal_assignment/data/models/user_model.dart';
-import 'package:enpal_assignment/data/responses/user_list_response.dart';
-import 'package:enpal_assignment/di/di.dart';
-import 'package:enpal_assignment/di/env.dart';
-import 'package:enpal_assignment/repositories/faked/faked_user_repository.dart';
-import 'package:enpal_assignment/repositories/user_repository.dart';
+import 'package:main_library/bloc/base_event/base_event_crud.dart';
 import 'package:main_library/bloc/base_state/base_state.dart';
+import 'package:main_library/data/filterModel/base_filter_model.dart';
+import 'package:main_library/list_builder/shimmer_list_builder.dart';
+import 'package:main_library/paging/widget_paginate_exception/empty_list_indicator.dart';
+import 'package:main_library/paging/widget_paginate_exception/no_more_data_widget.dart';
 
 class HomeComponent extends HookWidget {
+  const HomeComponent({super.key});
+
   @override
   Widget build(BuildContext context) {
-    final bloc = useMemoized(
-      () => UserBloc(
-        Env.data.useMockedApi
-            ? getIt<FakedUserRepository>()
-            : getIt<UserRepository>(),
-      ),
+    final repository = useMemoized(
+      () => Env.data.useMockedApi
+          ? getIt<FakedUserRepository>()
+          : getIt<UserRepository>(),
     );
+    final paging = useState(PagingState<int, UserModel>());
 
-    final PagingController<int, UserModel> pagingController = useMemoized(
-      () => PagingController<int, UserModel>(
-        firstPageKey: 1,
-      ),
-    );
+    Future<void> fetchNextPage() async {
+      final current = paging.value;
+      if (current.isLoading || !current.hasNextPage) return;
 
-    useBlocListener<UserBloc, BaseState<dynamic>>(
-      bloc,
-      (bloc, current, context) {
-        current.maybeMap(
-          initial: (state) => {},
-          progress: (state) => {},
-          noDataFound: (state) => {},
-          noInternetConnection: (state) => {},
-          internalServerError: (state) => {},
-          notAuthorize: (state) => {},
-          failure: (state) => {},
-          loadedSuccessfully: (state) {
-            final List<UserModel> data = (state.data as UserListResponse).users;
-            if (data.isEmpty) {
-              pagingController.appendLastPage(data);
-            } else {
-              pagingController.appendPage(
-                data,
-                PagingOptions.nextPage(pagingController.nextPageKey),
-              );
-            }
-          },
-          listLoadedSuccessfully: (state) {
-            if (state.lastPage) {
-              pagingController.appendLastPage(
-                List<UserModel>.from(state.data ),
-                // state.data as List<User>
-                );
-            } else {
-              pagingController.appendPage(
-               List<UserModel>.from(state.data ),// state.data as List<User>,
-                PagingOptions.nextPage(pagingController.nextPageKey),
-              );
-            }
-          },
-          orElse: () => {},
+      final pageKey = current.nextIntPageKey;
+      final loading = current.copyWith(isLoading: true, error: null);
+      paging.value = loading;
+
+      try {
+        final result = await repository.pageList(
+          BaseEventCRUDLoadPagingList<UserModel, BaseFilterModel>(
+            BaseFilterModel.initial(
+              page: pageKey,
+              pageSize: PagingOptions.pagingSizeSmall,
+            ),
+          ),
         );
-      },
-    );
 
-    useEffect(
-      () {
-        pagingController.addPageRequestListener(
-          (pageKey) {
-            bloc.add(
-              BaseEventLoadPagingList2(
-                pageKey,
-                PagingOptions.pagingSizeSmall,
-              ),
-            );
-          },
-        );
-        return () => {pagingController.dispose()};
-      },
-      const [],
-    );
+        // A refresh replaces the loading state and invalidates this result.
+        if (!context.mounted || !identical(paging.value, loading)) return;
+
+        paging.value = switch (result) {
+          BaseStateListLoadedSuccessfully<UserModel>(
+            :final data,
+            :final lastPage
+          ) =>
+            loading.copyWith(
+              pages: [...?current.pages, data],
+              keys: [...?current.keys, pageKey],
+              hasNextPage: !lastPage && data.isNotEmpty,
+              isLoading: false,
+            ),
+          BaseStateNoDataFound<UserModel>() =>
+            loading.copyWith(hasNextPage: false, isLoading: false),
+          _ => loading.copyWith(error: result, isLoading: false),
+        };
+      } catch (error) {
+        if (context.mounted && identical(paging.value, loading)) {
+          paging.value = loading.copyWith(error: error, isLoading: false);
+        }
+      }
+    }
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(L10S.Home.tr),
+        title: Text(BaseL10S.home.tr),
       ),
       body: RefreshIndicator(
-        onRefresh: () => Future(
-          () => pagingController.refresh(),
-        ),
-        child: PagedListView.separated(
-          pagingController: pagingController,
+        onRefresh: () {
+          paging.value = paging.value.reset();
+          return fetchNextPage();
+        },
+        child: PagedListView<int, UserModel>.separated(
+          state: paging.value,
+          fetchNextPage: fetchNextPage,
+          physics: const AlwaysScrollableScrollPhysics(),
           builderDelegate: PagedChildBuilderDelegate<UserModel>(
             itemBuilder: (context, model, index) => UserListItemBuilder(
               model: model,
             ),
-            firstPageErrorIndicatorBuilder: (context) => ErrorIndicator(
-              error: pagingController.error,
-              onTryAgain: () => pagingController.refresh(),
-            ),
             noItemsFoundIndicatorBuilder: (context) =>
                 const EmptyListIndicator(),
-            newPageErrorIndicatorBuilder: (context) => const Center(
-              child: CircularProgressIndicator(),
-            ),
             firstPageProgressIndicatorBuilder: (context) => ShimmerListBuilder(
               UserListItemBuilder(
                 model: UserModel(),
