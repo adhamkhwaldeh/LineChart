@@ -1,3 +1,6 @@
+## 0.0.3
+-Update the library to the latest flutter version
+
 ## 0.0.2
 
 - Include generated Dart parts in the published package so dependent apps can
