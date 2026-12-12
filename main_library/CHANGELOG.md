@@ -1,3 +1,6 @@
+## 0.0.5
+-Remove velocity_x
+
 ## 0.0.4
 -Migrate to material_ui and update GetX library 
 
