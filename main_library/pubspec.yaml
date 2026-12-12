@@ -98,8 +98,9 @@ dependencies:
   # Open url link
   url_launcher: ^6.0.3
 
-  material_ui: any
-  cupertino_ui: any
+  material_ui: ^1.13.0
+  cupertino_ui: ^1.1.8
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
