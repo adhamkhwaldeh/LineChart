@@ -7,7 +7,6 @@ import 'package:main_library/data/filterModel/dynamic_filter_model.dart';
 import 'package:main_library/data/model/location_model.dart';
 import 'package:main_library/paging/paging_options.dart';
 import 'package:main_library/data/enums/sort_by_enum.dart';
-import 'package:velocity_x/velocity_x.dart';
 import 'package:material_ui/material_ui.dart';
 
 part 'base_filter_model.g.dart';
@@ -111,11 +110,12 @@ class BaseFilterModel extends ChangeNotifier with FilterDataInterface {
 
   List<DynamicFilterModel> get calculatedDynamicFilters {
     var list = List<DynamicFilterModel>.empty(growable: true);
-    if (query.isNotEmptyAndNotNull) {
+    final searchQuery = query;
+    if (searchQuery != null && searchQuery.isNotEmpty) {
       list.add(
         DynamicFilterModel(
           dataName: "name",
-          value: query!,
+          value: searchQuery,
           operator: "and",
           logic: "contains",
           isItRealDynamic: false,
@@ -130,12 +130,13 @@ class BaseFilterModel extends ChangeNotifier with FilterDataInterface {
   @Deprecated('Use criteriaChipList(Color color) instead')
   List<DynamicFilterChipsModel> get criteriaChips {
     var list = List<DynamicFilterChipsModel>.empty(growable: true);
-    if (query.isNotEmptyAndNotNull) {
+    final searchQuery = query;
+    if (searchQuery != null && searchQuery.isNotEmpty) {
       list.add(
         DynamicFilterChipsModel(
           dataName: "name",
-          value: query!,
-          displayName: query!,
+          value: searchQuery,
+          displayName: searchQuery,
           deletable: true,
         ),
       );
@@ -145,12 +146,13 @@ class BaseFilterModel extends ChangeNotifier with FilterDataInterface {
 
   List<DynamicFilterChipsModel> criteriaChipList(Color color) {
     var list = List<DynamicFilterChipsModel>.empty(growable: true);
-    if (query.isNotEmptyAndNotNull) {
+    final searchQuery = query;
+    if (searchQuery != null && searchQuery.isNotEmpty) {
       list.add(
         DynamicFilterChipsModel(
           dataName: "name",
-          value: query!,
-          displayName: query!,
+          value: searchQuery,
+          displayName: searchQuery,
           deletable: true,
           color: color,
         ),

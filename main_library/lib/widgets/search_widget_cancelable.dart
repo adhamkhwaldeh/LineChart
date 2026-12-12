@@ -6,9 +6,9 @@ import 'package:main_library/base/use_debounced_action_params.dart';
 import 'package:main_library/get_localization/base_l10s.dart';
 import 'package:main_library/helpers/dimensions_helper.dart';
 import 'package:main_library/helpers/main_image_asset_helper.dart';
+
 // import 'package:property_man/helpers/image_assets_helper.dart';
 // import 'package:property_man_core/get_localization/l10S.dart';
-import 'package:velocity_x/velocity_x.dart';
 
 class SearchWidgetCancelable extends HookWidget {
   // final ValueChanged<String> onChanged;
@@ -54,42 +54,43 @@ class SearchWidgetCancelable extends HookWidget {
       //   right: DimensionsHelper.paddingXMD,
       //   top: DimensionsHelper.paddingMdLg,
       // ),
-      child: TextFormField(
-        textAlign: TextAlign.start,
-        textAlignVertical: TextAlignVertical.center,
-        controller: textEditingController,
-        textInputAction: TextInputAction.search,
-        style: Get.textTheme.titleMedium?.copyWith(color: Colors.black38),
-        decoration: InputDecoration(
-          hintText: BaseL10S.search.tr,
-          hintStyle: Get.textTheme.titleMedium?.copyWith(color: Colors.grey),
-          alignLabelWithHint: true,
-          // isDense: true,
-          // contentPadding: EdgeInsets.symmetric(horizontal: 0, vertical: 0),
-          contentPadding: const EdgeInsets.symmetric(
-            vertical: 0,
-            horizontal: 0,
-          ),
-          filled: true,
-          fillColor: const Color(0xFFEDEFF6),
-          prefixIcon: IconButton(
-            icon: ImageIcon(
-              AssetImage(
-                MainImageAssetsHelper.icSearch_24dp,
-                package: 'main_library',
-              ),
-              size: 15,
-              // color: Get.theme.primaryColor,
-              // Icons.arrow_back_ios,
-              // size: 20,
-              color: const Color(0xFFAAADC3), //Colors.grey,
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(10),
+        child: TextFormField(
+          textAlign: TextAlign.start,
+          textAlignVertical: TextAlignVertical.center,
+          controller: textEditingController,
+          textInputAction: TextInputAction.search,
+          style: Get.textTheme.titleMedium?.copyWith(color: Colors.black38),
+          decoration: InputDecoration(
+            hintText: BaseL10S.search.tr,
+            hintStyle: Get.textTheme.titleMedium?.copyWith(color: Colors.grey),
+            alignLabelWithHint: true,
+            // isDense: true,
+            // contentPadding: EdgeInsets.symmetric(horizontal: 0, vertical: 0),
+            contentPadding: const EdgeInsets.symmetric(
+              vertical: 0,
+              horizontal: 0,
             ),
-            onPressed: () {},
-          ),
-          suffixIcon:
-              (query.value.isBlank ?? true)
-                  ? null
-                  : IconButton(
+            filled: true,
+            fillColor: const Color(0xFFEDEFF6),
+            prefixIcon: IconButton(
+              icon: ImageIcon(
+                AssetImage(
+                  MainImageAssetsHelper.icSearch_24dp,
+                  package: 'main_library',
+                ),
+                size: 15,
+                // color: Get.theme.primaryColor,
+                // Icons.arrow_back_ios,
+                // size: 20,
+                color: const Color(0xFFAAADC3), //Colors.grey,
+              ),
+              onPressed: () {},
+            ),
+            suffixIcon: (query.value.isBlank ?? true)
+                ? null
+                : IconButton(
                     icon: const Icon(
                       Icons.close,
                       size: 15,
@@ -104,31 +105,32 @@ class SearchWidgetCancelable extends HookWidget {
                       // onChanged.call("");
                     },
                   ),
-          border: const OutlineInputBorder(
-            borderRadius: BorderRadius.all(Radius.circular(8)),
-            gapPadding: 0,
-            borderSide: BorderSide.none,
+            border: const OutlineInputBorder(
+              borderRadius: BorderRadius.all(Radius.circular(8)),
+              gapPadding: 0,
+              borderSide: BorderSide.none,
+            ),
+            enabledBorder: const OutlineInputBorder(
+              // borderRadius: BorderRadius.all(Radius.circular(12.0)),
+              borderSide: BorderSide.none,
+            ),
+            focusedBorder: const OutlineInputBorder(
+              // borderRadius: BorderRadius.all(
+              //   Radius.circular(4.0),
+              // ),
+              // borderSide: BorderSide(color: Colors.green, width: 2),
+              borderSide: BorderSide.none,
+            ),
           ),
-          enabledBorder: const OutlineInputBorder(
-            // borderRadius: BorderRadius.all(Radius.circular(12.0)),
-            borderSide: BorderSide.none,
-          ),
-          focusedBorder: const OutlineInputBorder(
-            // borderRadius: BorderRadius.all(
-            //   Radius.circular(4.0),
-            // ),
-            // borderSide: BorderSide(color: Colors.green, width: 2),
-            borderSide: BorderSide.none,
-          ),
+          onChanged: (value) {
+            // textEditingController.text = value;
+            searchDebounce(value); //?.call(value);
+            // query.value = value;
+            // onChanged.call(value);
+          },
         ),
-        onChanged: (value) {
-          // textEditingController.text = value;
-          searchDebounce(value); //?.call(value);
-          // query.value = value;
-          // onChanged.call(value);
-        },
-      ).cornerRadius(10),
-    ).pOnly(
+      ),
+    ).paddingOnly(
       left: DimensionsHelper.paddingXMD,
       right: DimensionsHelper.paddingXMD,
       top: DimensionsHelper.paddingXMD,

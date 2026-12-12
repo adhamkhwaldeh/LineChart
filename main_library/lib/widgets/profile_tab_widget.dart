@@ -1,7 +1,6 @@
 import 'package:get_x_master/get_x_master.dart';
 import 'package:main_library/helpers/main_image_asset_helper.dart';
 import 'package:main_library/helpers/main_library_constant_helper.dart';
-import 'package:velocity_x/velocity_x.dart';
 
 class ProfileTabWidget extends StatelessWidget {
   final String title;
@@ -54,7 +53,7 @@ class ProfileTabWidget extends StatelessWidget {
           ],
         ),
       ),
-    ).pOnly(
+    ).paddingOnly(
       left: cellPaddingLR,
       right: cellPaddingLR - 8,
       top: cellPadding,

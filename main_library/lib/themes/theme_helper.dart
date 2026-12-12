@@ -1,7 +1,6 @@
 import 'package:main_library/themes/dark_theme.dart';
 import 'package:main_library/themes/light_theme.dart';
 import 'package:get_x_master/get_x_master.dart';
-import 'package:velocity_x/velocity_x.dart';
 
 ThemeMode modeFor(bool? isDark) => switch (isDark) {
   true => ThemeMode.dark,
@@ -44,9 +43,10 @@ bool isDarkMode() {
   return Get.isPlatformDarkMode; //brightness == Brightness.dark;
 }
 
-/// Prefixes a hash sign if [leadingHashSign] is set to `true` (default is `true`).
-String colorToHex(Color color, {bool leadingHashSign = false}) {
-  return color.toHex();
+/// Returns the eight-digit ARGB value with an optional leading hash sign.
+String colorToHex(Color color, {bool leadingHashSign = true}) {
+  final hex = color.toARGB32().toRadixString(16).padLeft(8, '0');
+  return leadingHashSign ? '#$hex' : hex;
 }
 
 int colorToInt(String hexColor) {

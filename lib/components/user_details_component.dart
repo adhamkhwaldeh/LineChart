@@ -1,7 +1,6 @@
-import 'package:get_x_master/get_x_master.dart' hide WidgetResponsiveX;
+import 'package:get_x_master/get_x_master.dart';
 import 'package:enpal_assignment/data/models/user_model.dart';
 import 'package:main_library/helpers/dimensions_helper.dart';
-import 'package:velocity_x/velocity_x.dart';
 
 class UserDetailsComponent extends StatelessWidget {
   final UserModel user;
@@ -30,22 +29,22 @@ class UserDetailsComponent extends StatelessWidget {
                 ),
               ),
             ),
-          ).p(DimensionsHelper.paddingSM),
+          ).paddingAll(DimensionsHelper.paddingSM),
           Text(
             user.name,
             style: Get.textTheme.titleMedium
                 ?.copyWith(fontWeight: FontWeight.w600),
-          ).p(DimensionsHelper.paddingXSM),
+          ).paddingAll(DimensionsHelper.paddingXSM),
           Text(
             user.gender.name,
             style: Get.textTheme.titleMedium
                 ?.copyWith(fontWeight: FontWeight.w400),
-          ).p(DimensionsHelper.paddingXSM),
+          ).paddingAll(DimensionsHelper.paddingXSM),
           Text(
             user.status.name,
             style: Get.textTheme.titleMedium
                 ?.copyWith(fontWeight: FontWeight.w400),
-          ).p(DimensionsHelper.paddingXSM),
+          ).paddingAll(DimensionsHelper.paddingXSM),
         ],
       ).centered(),
     );

@@ -1,5 +1,4 @@
-import 'package:get_x_master/get_x_master.dart' hide WidgetResponsiveX;
-import 'package:velocity_x/velocity_x.dart';
+import 'package:get_x_master/get_x_master.dart';
 
 class StatesErrorWidget extends StatelessWidget {
   final String? errorInfo;

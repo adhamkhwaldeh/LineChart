@@ -1,6 +1,5 @@
 import 'package:get_x_master/get_x_master.dart';
 import 'package:main_library/helpers/dimensions_helper.dart';
-import 'package:velocity_x/velocity_x.dart';
 
 class TitleHeader extends StatelessWidget {
   final String title;
@@ -13,7 +12,7 @@ class TitleHeader extends StatelessWidget {
       title.tr,
       textAlign: TextAlign.start,
       style: Get.textTheme.titleLarge,
-    ).p(0).pOnly(
+    ).paddingOnly(
           bottom: DimensionsHelper.paddingSM,
           left: DimensionsHelper.paddingMD,
           right: DimensionsHelper.paddingMD,

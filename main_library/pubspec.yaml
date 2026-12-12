@@ -49,10 +49,6 @@ dependencies:
 
   google_maps_flutter: ^2.6.1
 
-  # VelocityX for UI Chain features as swift UI
-  # velocity_x: ^4.1.0
-  velocity_x: ^4.3.1
-
   dartz: ^0.10.0
 
   # Connectivity

@@ -1,8 +1,6 @@
-import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:shimmer/shimmer.dart';
-import 'package:velocity_x/velocity_x.dart';
 
 class ShimmerListBuilder extends HookWidget {
   final Widget cellWidget;
@@ -19,7 +17,7 @@ class ShimmerListBuilder extends HookWidget {
       child: SizedBox(
         height: 400.0,
         child: ListView.builder(
-          itemBuilder: (_, _) => cellWidget.card.make(),
+          itemBuilder: (_, _) => Card(child: cellWidget),
           itemCount: numberOfCells,
         ),
       ),
@@ -32,7 +30,7 @@ class ShimmerListBuilder extends HookWidget {
     //   child: SizedBox(
     //     height: 400.0,
     //     child: ListView.builder(
-    //       itemBuilder: (_, __) => widget.cellWidget.card.make(),
+    //       itemBuilder: (_, __) => widget.Card(child: cellWidget),
     //       itemCount: widget.numberOfCells,
     //     ),
     //   ),

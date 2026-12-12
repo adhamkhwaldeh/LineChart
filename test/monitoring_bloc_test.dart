@@ -268,10 +268,10 @@ void main() {
           const BaseStateDismissLoading<MonitoringModel>(),
           BaseStateListLoadedSuccessfully<MonitoringModel>(
             data: mockedData,
-            pageSize: 60,
-            page: 1,
-            total: 60,
-            lastPage: true,
+            pageSize: 20,
+            page: 0,
+            total: 0,
+            lastPage: false,
           ),
         ],
         verify: (_) {
@@ -314,10 +314,10 @@ void main() {
           const BaseStateLoading<MonitoringModel>(),
           BaseStateListLoadedSuccessfully<MonitoringModel>(
             data: mockedData,
-            pageSize: 60,
-            page: 1,
-            total: 60,
-            lastPage: true,
+            pageSize: 20,
+            page: 0,
+            total: 0,
+            lastPage: false,
           ),
         ],
         verify: (_) {
@@ -357,10 +357,10 @@ void main() {
           const BaseStateDismissLoading<MonitoringModel>(),
           BaseStateListLoadedSuccessfully<MonitoringModel>(
             data: mockedData,
-            pageSize: 60,
-            page: 1,
-            total: 60,
-            lastPage: true,
+            pageSize: 20,
+            page: 0,
+            total: 0,
+            lastPage: false,
           ),
         ],
         verify: (_) {
@@ -401,10 +401,10 @@ void main() {
           const BaseStateDismissLoading<MonitoringModel>(),
           BaseStateListLoadedSuccessfully<MonitoringModel>(
             data: mockedData,
-            pageSize: 60,
-            page: 1,
-            total: 60,
-            lastPage: true,
+            pageSize: 20,
+            page: 0,
+            total: 0,
+            lastPage: false,
           ),
         ],
         verify: (_) {

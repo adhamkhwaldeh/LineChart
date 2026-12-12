@@ -1,5 +1,4 @@
 import 'package:get_x_master/get_x_master.dart';
-import 'package:velocity_x/velocity_x.dart';
 
 class ImageErrorRectangleWidget extends StatelessWidget {
   const ImageErrorRectangleWidget({super.key});
@@ -22,7 +21,7 @@ class ImageErrorRectangleWidget extends StatelessWidget {
         ),
         color: Get.textTheme.bodySmall?.color,
       ),
-    ).p2();
+    ).paddingAll(2);
     // );
   }
 }

@@ -70,9 +70,6 @@ dependencies:
   material_hooks: ^0.1.0
   hooked_bloc: ^1.6.0
 
-  # VelocityX for UI Chain features as swift UI
-  velocity_x: ^4.3.0
-
   # Shared preferences
   shared_preferences: ^2.0.3 #for storing user credentials persistence
 

@@ -3,7 +3,6 @@ import 'package:enpal_assignment/data/models/monitoring_filter_model.dart';
 import 'package:enpal_assignment/data/models/monitoring_model.dart';
 import 'package:injectable/injectable.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:velocity_x/velocity_x.dart';
 
 @lazySingleton
 class CacheRepository {
@@ -38,8 +37,8 @@ class CacheRepository {
       generateCodeWithFilter(filterModel),
     );
 
-    if (monitoringList.isNotEmptyAndNotNull) {
-      List result = jsonDecode(monitoringList!);
+    if (monitoringList != null && monitoringList.isNotEmpty) {
+      List result = jsonDecode(monitoringList);
       return result.map((e) => MonitoringModel.fromJson(e)).toList();
     }
     return null;

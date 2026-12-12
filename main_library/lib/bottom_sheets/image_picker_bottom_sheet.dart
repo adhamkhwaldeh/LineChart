@@ -2,10 +2,9 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:main_library/helpers/dimensions_helper.dart';
 import 'package:getwidget/getwidget.dart';
 
-import 'package:get_x_master/get_x_master.dart' hide WidgetResponsiveX;
+import 'package:get_x_master/get_x_master.dart';
 import 'package:main_library/helpers/main_image_asset_helper.dart';
 import 'package:main_library/get_localization/base_l10s.dart';
-import 'package:velocity_x/velocity_x.dart';
 
 class ImagePickerBottomSheet extends HookWidget {
   final Function(bool isGallery) onImageSelect;
@@ -41,7 +40,7 @@ class ImagePickerBottomSheet extends HookWidget {
                     style: Get.textTheme.titleLarge?.copyWith(
                       color: Colors.grey,
                     ),
-                  ).centered().p(DimensionsHelper.paddingLg),
+                  ).centered().paddingAll(DimensionsHelper.paddingLg),
                   onTap: () {
                     onImageSelect.call(true);
                   },
@@ -53,7 +52,7 @@ class ImagePickerBottomSheet extends HookWidget {
                     style: Get.textTheme.titleLarge?.copyWith(
                       color: Colors.grey,
                     ),
-                  ).centered().p(DimensionsHelper.paddingLg),
+                  ).centered().paddingAll(DimensionsHelper.paddingLg),
                   onTap: () {
                     onImageSelect.call(false);
                   },

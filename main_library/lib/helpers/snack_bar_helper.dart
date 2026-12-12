@@ -1,6 +1,5 @@
 import 'package:get_x_master/get_x_master.dart';
 import 'package:main_library/helpers/dimensions_helper.dart';
-import 'package:velocity_x/velocity_x.dart';
 
 class SnackBarHelper {
   static void errorSnackBar(String title, String message) {
@@ -30,7 +29,7 @@ class SnackBarHelper {
           color: Colors.white,
           height: 0.8,
         ),
-      ).pOnly(
+      ).paddingOnly(
         bottom: 2,
       ),
       borderRadius: 10.0,

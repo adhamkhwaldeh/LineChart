@@ -8,7 +8,6 @@ import 'package:main_library/bloc/base_state/base_state.dart';
 import 'package:enpal_assignment/data/models/monitoring_model.dart';
 import 'package:enpal_assignment/repositories/cache_repository.dart';
 import 'package:enpal_assignment/repositories/imonitoring_repository.dart';
-import 'package:velocity_x/velocity_x.dart';
 import 'package:bloc_test/bloc_test.dart';
 
 class MonitoringBloc
@@ -30,7 +29,7 @@ class MonitoringBloc
         emit(const BaseStateLoading());
         try {
           //Skip the cache for forceUpdate
-          if (!event.filter.forceChange) {
+          if (!event.filter.forceUpdate) {
             List<MonitoringModel>? dt = await cacheRepository.getMonitoring(
               event.filter,
             );
@@ -38,9 +37,9 @@ class MonitoringBloc
             //I've used shared preference to cache the data but we can use any ORM library or hive for none structured data or none-sql
             //While we are doing bulk update I chose shared preference
             //But if we need to update the date on the item level (sync the data update particular record I would implement orm)
-            if (!dt.checkNullOrEmpty()) {
+            if (dt != null && dt.isNotEmpty) {
               emit(BaseStateListLoadedSuccessfully(
-                data: dt!,
+                data: dt,
                 lastPage: false,
                 page: 0,
                 pageSize: 20,

@@ -19,9 +19,8 @@ import 'package:enpal_assignment/widgets/state_widgets/not_authorized_layout.dar
 import 'package:material_hooks/material_hooks.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_hooks/flutter_hooks.dart' hide useTabController;
-import 'package:get_x_master/get_x_master.dart' hide WidgetExtensions, WidgetResponsiveX;
+import 'package:get_x_master/get_x_master.dart';
 import 'package:main_library/bloc/base_state/base_state.dart';
-import 'package:velocity_x/velocity_x.dart';
 
 class HomePage extends HookWidget {
   const HomePage({super.key});
@@ -70,13 +69,17 @@ class HomePage extends HookWidget {
       appBar: AppBar(
         backgroundColor: theme.appBarTheme.backgroundColor,
         leading: IconButton(
-          icon: Icon(theme.brightness == Brightness.dark
-              ? Icons.light_mode
-              : Icons.dark_mode),
+          icon: Icon(
+            theme.brightness == Brightness.dark
+                ? Icons.light_mode
+                : Icons.dark_mode,
+          ),
           onPressed: () {
             final useDarkTheme = theme.brightness == Brightness.light;
             generalRepository.setDarkTheme(useDarkTheme);
-            Get.changeThemeMode(useDarkTheme ? ThemeMode.dark : ThemeMode.light);
+            Get.changeThemeMode(
+              useDarkTheme ? ThemeMode.dark : ThemeMode.light,
+            );
           },
         ),
         title: Text(BaseL10S.enpalApp.tr),
@@ -112,26 +115,30 @@ class HomePage extends HookWidget {
       body: Column(
         mainAxisSize: MainAxisSize.max,
         children: [
-          TabBar(
-            controller: tabController,
-            // I've stopped the scroll here because the inner graph already has horizontal scroll
-            physics: const NeverScrollableScrollPhysics(),
-            // labelColor: Colors.black,
-            // unselectedLabelColor: Colors.black,
-            isScrollable: false,
-            indicatorColor: theme.colorScheme.secondary,
-            indicatorSize: TabBarIndicatorSize.label,
-            onTap: (index) {
-              tabController.animateTo(index);
-              monitoringFilter.value = monitoringFilter.value
-                  .copyWith(type: MonitoringTypeEnum.values[index]);
-            },
-            tabs: [
-              Tab(text: BaseL10S.solar.tr),
-              Tab(text: BaseL10S.house.tr),
-              Tab(text: BaseL10S.battery.tr),
-            ],
-          ).backgroundColor(theme.primaryColor),
+          ColoredBox(
+            color: theme.primaryColor,
+            child: TabBar(
+              controller: tabController,
+              // I've stopped the scroll here because the inner graph already has horizontal scroll
+              physics: const NeverScrollableScrollPhysics(),
+              // labelColor: Colors.black,
+              // unselectedLabelColor: Colors.black,
+              isScrollable: false,
+              indicatorColor: theme.colorScheme.secondary,
+              indicatorSize: TabBarIndicatorSize.label,
+              onTap: (index) {
+                tabController.animateTo(index);
+                monitoringFilter.value = monitoringFilter.value.copyWith(
+                  type: MonitoringTypeEnum.values[index],
+                );
+              },
+              tabs: [
+                Tab(text: BaseL10S.solar.tr),
+                Tab(text: BaseL10S.house.tr),
+                Tab(text: BaseL10S.battery.tr),
+              ],
+            ),
+          ),
           Material(
             color: theme.cardColor,
             child: Row(
@@ -144,66 +151,81 @@ class HomePage extends HookWidget {
                     );
                   },
                 ).expand(),
-                SwitchListTile.adaptive(
-                  title: Text(
-                    BaseL10S.kiloWatt.tr,
-                    style: theme.textTheme.labelMedium,
+                Flexible(
+                  child: SwitchListTile.adaptive(
+                    title: Text(
+                      BaseL10S.kiloWatt.tr,
+                      style: theme.textTheme.labelMedium,
+                    ),
+                    value: monitoringFilter.value.isKiloWall,
+                    onChanged: (value) {
+                      monitoringFilter.value = monitoringFilter.value.copyWith(
+                        isKiloWall: value,
+                      );
+                    },
                   ),
-                  value: monitoringFilter.value.isKiloWall,
-                  onChanged: (value) {
-                    monitoringFilter.value =
-                        monitoringFilter.value.copyWith(isKiloWall: value);
-                  },
-                ).flexible(),
+                ),
               ],
             ),
           ),
-          BlocBuilder<MonitoringBloc, BaseState<MonitoringModel>>(
-            bloc: bloc,
-            builder: (context, state) {
-              return state.maybeWhen(
-                loading: () {
-                  return const CircularProgressIndicator.adaptive().centered();
-                },
-                noDataFound: () {
-                  return const NoDataLayout().centered();
-                },
-                noInternetConnection: () {
-                  return NotInternetConnectionLayout(
-                    reTry: () {
-                      bloc.add(MonitoringEventLoadMonitoring(
-                          monitoringFilter.value));
+          Expanded(
+            child: ColoredBox(
+              color: theme.cardColor,
+              child: BlocBuilder<MonitoringBloc, BaseState<MonitoringModel>>(
+                bloc: bloc,
+                builder: (context, state) {
+                  return state.maybeWhen(
+                    loading: () {
+                      return const CircularProgressIndicator.adaptive()
+                          .centered();
                     },
-                  ).centered();
-                },
-                internalServerError: (String error) {
-                  return const InternalServerErrorLayout();
-                },
-                failure: (String error) {
-                  return const InternalServerErrorLayout();
-                },
-                notAuthorize: (String error) {
-                  return NotAuthorizedLayout(
-                    requestAuthorization: () {
-                      bloc.add(MonitoringEventLoadMonitoring(
-                          monitoringFilter.value));
+                    noDataFound: () {
+                      return const NoDataLayout().centered();
+                    },
+                    noInternetConnection: () {
+                      return NotInternetConnectionLayout(
+                        reTry: () {
+                          bloc.add(
+                            MonitoringEventLoadMonitoring(
+                              monitoringFilter.value,
+                            ),
+                          );
+                        },
+                      ).centered();
+                    },
+                    internalServerError: (String error) {
+                      return const InternalServerErrorLayout();
+                    },
+                    failure: (String error) {
+                      return const InternalServerErrorLayout();
+                    },
+                    notAuthorize: (String error) {
+                      return NotAuthorizedLayout(
+                        requestAuthorization: () {
+                          bloc.add(
+                            MonitoringEventLoadMonitoring(
+                              monitoringFilter.value,
+                            ),
+                          );
+                        },
+                      );
+                    },
+                    listLoadedSuccessfully:
+                        (data, pageSize, page, total, lastPage) {
+                          return LineGraphWidget(
+                            bloc: bloc,
+                            data: data,
+                            monitoringFilter: monitoringFilter.value,
+                          );
+                        },
+                    orElse: () {
+                      return Container();
                     },
                   );
                 },
-                listLoadedSuccessfully:
-                    (data, pageSize, page, total, lastPage) {
-                  return LineGraphWidget(
-                    bloc: bloc,
-                    data: data,
-                    monitoringFilter: monitoringFilter.value,
-                  );
-                },
-                orElse: () {
-                  return Container();
-                },
-              );
-            },
-          ).backgroundColor(theme.cardColor).expand(),
+              ),
+            ),
+          ),
         ],
       ),
       /*

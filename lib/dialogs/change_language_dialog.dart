@@ -2,7 +2,6 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:get_x_master/get_x_master.dart';
 import 'package:enpal_assignment/data/enums/app_language_enum.dart';
 import 'package:enpal_assignment/get_localization/base_l10s.dart';
-import 'package:velocity_x/velocity_x.dart';
 
 class ChangeLanguageDialog extends HookWidget {
   final Function(String localeCode)? onLocaleChange;
@@ -28,8 +27,10 @@ class ChangeLanguageDialog extends HookWidget {
           },
         ),
         RadioListTile<String>(
-          title: Text(BaseL10S.english.tr, style: Get.textTheme.titleMedium)
-              .objectTopLeft(),
+          title: Align(
+            alignment: Alignment.topLeft,
+            child: Text(BaseL10S.english.tr, style: Get.textTheme.titleMedium),
+          ),
           groupValue: Get.locale?.languageCode,
           value: AppLanguageEnum.english.langCode,
           onChanged: (value) {
@@ -49,6 +50,6 @@ class ChangeLanguageDialog extends HookWidget {
           },
         ),
       ],
-    );//.card.make();
+    );
   }
 }

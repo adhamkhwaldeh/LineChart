@@ -14,9 +14,8 @@ import 'package:main_library/paging/widget_paginate_exception/gradient_container
 import 'package:main_library/paging/widget_paginate_exception/no_more_data_widget.dart';
 import 'package:main_library/widgets/separator_widget.dart';
 import 'package:main_library/helpers/dimensions_helper.dart';
-import 'package:velocity_x/velocity_x.dart';
 import 'package:infinite_scroll_pagination/infinite_scroll_pagination.dart';
-import 'package:get_x_master/get_x_master.dart' hide WidgetResponsiveX;
+import 'package:get_x_master/get_x_master.dart';
 import 'dart:math';
 
 class BasePagingWidget<
@@ -106,7 +105,6 @@ class BasePagingWidget<
           color: Colors.white,
           child: Column(
             children: [
-              // VxDivider(type: VxDividerType.horizontal, color: Colors.black12),
               GradientContainer(
                 child: PagingListener(
                   controller: pagingController,
@@ -271,14 +269,23 @@ class BasePagingWidget<
                       ).expand(),
 
                       if (isHeaderExpanded != null)
-                        Icon(
-                          isHeaderExpanded!.value
-                              ? Icons.expand_more
-                              : Icons.expand_less,
-                          color: Get.theme.primaryColor,
-                        ).onTap(() {
-                          isHeaderExpanded?.value = !isHeaderExpanded!.value;
-                        }).expand(),
+                        Expanded(
+                          child: MouseRegion(
+                            cursor: SystemMouseCursors.click,
+                            child: GestureDetector(
+                              onTap: () {
+                                isHeaderExpanded!.value =
+                                    !isHeaderExpanded!.value;
+                              },
+                              child: Icon(
+                                isHeaderExpanded!.value
+                                    ? Icons.expand_more
+                                    : Icons.expand_less,
+                                color: Get.theme.primaryColor,
+                              ),
+                            ),
+                          ),
+                        ),
 
                       Text(
                         (state is BaseStateListLoadedSuccessfully<T>)
@@ -291,7 +298,7 @@ class BasePagingWidget<
                   ).paddingAll(DimensionsHelper.paddingSM);
                 },
               ),
-              VxDivider(type: VxDividerType.horizontal, color: Colors.black12),
+              const Divider(height: 1, thickness: 1, color: Colors.black12),
             ],
           ),
         ),

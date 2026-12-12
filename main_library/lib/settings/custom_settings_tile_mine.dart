@@ -1,8 +1,7 @@
 import 'package:cupertino_ui/cupertino_ui.dart';
-import 'package:get_x_master/get_x_master.dart' hide WidgetResponsiveX;
+import 'package:get_x_master/get_x_master.dart';
 import 'package:main_library/helpers/dimensions_helper.dart';
 import 'package:main_library/helpers/localization_helper.dart';
-import 'package:velocity_x/velocity_x.dart';
 
 enum _SettingsTileType { simple, switchTile }
 
@@ -136,7 +135,7 @@ class CustomSettingsTileMine extends StatelessWidget {
                 child: Text(
                   title,
                   style: titleTextStyle,
-                ).p12(),
+                ).paddingAll(12),
               ),
               Switch.adaptive(
                 value: switchValue ?? false,
@@ -192,7 +191,7 @@ class CustomSettingsTileMine extends StatelessWidget {
               Text(
                 title,
                 style: titleTextStyle,
-              ).p12().expand(),
+              ).paddingAll(12).expand(),
               trailing ?? Container(),
             ],
             // title: Text(title, style: titleTextStyle),
