@@ -1,13 +1,10 @@
 import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:get/get.dart';
 
 class DatePickerHelper {
   static Future<dynamic> selectDate(BuildContext context, DateTime selectedDate,
       Function Function(DateTime dateTime) onDatePicked) async {
-    final ThemeData theme = Get.theme;
-    // assert(theme.platform != null);
-    switch (theme.platform) {
+    switch (Theme.of(context).platform) {
       case TargetPlatform.android:
       case TargetPlatform.fuchsia:
       case TargetPlatform.linux:

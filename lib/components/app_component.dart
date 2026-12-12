@@ -1,4 +1,5 @@
 import 'package:enpal_assignment/themes/app_dark_theme.dart';
+import 'package:enpal_assignment/themes/get_app_theme.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:get/get.dart';
 import 'package:enpal_assignment/components/splash_component.dart';
@@ -26,9 +27,9 @@ class AppComponent extends StatelessWidget {
         fallbackLocale: const Locale('en'),
         debugShowCheckedModeBanner: false,
         // themeMode: ThemeMode.,
-        theme: AppLightTheme.themeData,
-        // darkTheme: DarkTheme.themeData,
-        darkTheme: AppDarkTheme.themeData,
+        darkTheme: GetAppTheme.darkTheme,
+        builder: GetAppTheme.builder,
+        localizationsDelegates: GlobalMaterialLocalizations.delegates,
         home: MaterialApp(
           title: BaseL10S.enpalApp.tr,
           debugShowCheckedModeBanner: Env.data.debugShowCheckedModeBanner,

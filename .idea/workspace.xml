@@ -11,11 +11,10 @@
   <component name="ChangeListManager">
     <list default="true" id="200c51af-1d30-4469-9385-8e32dfe6a801" name="Changes" comment="migrate to material_ui and cupertino_ui libraries">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/android/app/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/android/app/build.gradle" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/android/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/android/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/components/app_component.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/app_component.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/components/enpal_app.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/enpal_app.dart" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lib/components/home_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/home_page.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pubspec.lock" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/helpers/date_picker_helper.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/helpers/date_picker_helper.dart" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

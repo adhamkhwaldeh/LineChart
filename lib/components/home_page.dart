@@ -11,6 +11,7 @@ import 'package:main_library/helpers/date_helper.dart';
 import 'package:enpal_assignment/repositories/cache_repository.dart';
 import 'package:enpal_assignment/repositories/general_repository.dart';
 import 'package:enpal_assignment/repositories/monitoring_repository.dart';
+import 'package:enpal_assignment/themes/get_app_theme.dart';
 import 'package:main_library/widgets/date_time_filter.dart';
 import 'package:enpal_assignment/widgets/state_widgets/internal_server_error_layout.dart';
 import 'package:enpal_assignment/widgets/state_widgets/no_data_layout.dart';
@@ -30,6 +31,7 @@ class HomePage extends HookWidget {
 
   @override
   Widget build(BuildContext context) {
+    final theme = Theme.of(context);
     final tabController = useTabController(initialLength: 3);
 
     // To save current language and theme
@@ -69,7 +71,7 @@ class HomePage extends HookWidget {
 
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: Get.theme.appBarTheme.backgroundColor,
+        backgroundColor: theme.appBarTheme.backgroundColor,
         leading: IconButton(
           icon: Icon((generalRepository.isDarkTheme() ?? false)
               ? Icons.light_mode
@@ -77,9 +79,7 @@ class HomePage extends HookWidget {
           onPressed: () async {
             var currentTheme = (generalRepository.isDarkTheme() ?? false);
             generalRepository.setDarkTheme(!currentTheme);
-            Get.changeThemeMode(
-              currentTheme ? ThemeMode.light : ThemeMode.dark,
-            );
+            Get.changeThemeMode(GetAppTheme.modeFor(!currentTheme));
             Get.appUpdate();
             await Get.forceAppUpdate();
             Future.delayed(const Duration(milliseconds: 2000), () async {
@@ -103,7 +103,7 @@ class HomePage extends HookWidget {
                     // Phoenix.rebirth(context);
                   },
                 ),
-                backgroundColor: Get.theme.cardColor,
+                backgroundColor: theme.cardColor,
               );
             },
           ),
@@ -129,7 +129,7 @@ class HomePage extends HookWidget {
             // labelColor: Colors.black,
             // unselectedLabelColor: Colors.black,
             isScrollable: false,
-            indicatorColor: Get.theme.colorScheme.secondary,
+            indicatorColor: theme.colorScheme.secondary,
             indicatorSize: TabBarIndicatorSize.label,
             onTap: (index) {
               tabController.animateTo(index);
@@ -141,9 +141,9 @@ class HomePage extends HookWidget {
               Tab(text: BaseL10S.house.tr),
               Tab(text: BaseL10S.battery.tr),
             ],
-          ).backgroundColor(Get.theme.primaryColor),
+          ).backgroundColor(theme.primaryColor),
           Material(
-            color: Get.theme.cardColor,
+            color: theme.cardColor,
             child: Row(
               children: [
                 DateTimeFilter(
@@ -157,7 +157,7 @@ class HomePage extends HookWidget {
                 SwitchListTile.adaptive(
                   title: Text(
                     BaseL10S.kiloWatt.tr,
-                    style: Get.textTheme.labelMedium,
+                    style: theme.textTheme.labelMedium,
                   ),
                   value: monitoringFilter.value.isKiloWall,
                   onChanged: (value) {
@@ -213,7 +213,7 @@ class HomePage extends HookWidget {
                 },
               );
             },
-          ).backgroundColor(Get.theme.cardColor).expand(),
+          ).backgroundColor(theme.cardColor).expand(),
         ],
       ),
       /*
@@ -224,7 +224,7 @@ class HomePage extends HookWidget {
           labelColor: Colors.black,
           unselectedLabelColor: Colors.black,
           isScrollable: false,
-          indicatorColor: Get.theme.colorScheme.secondary,
+          indicatorColor: theme.colorScheme.secondary,
           indicatorSize: TabBarIndicatorSize.label,
           onTap: (index) {
             tabController.animateTo(index);
