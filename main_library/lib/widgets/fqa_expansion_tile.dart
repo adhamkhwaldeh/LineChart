@@ -1,6 +1,5 @@
-import 'package:material_ui/material_ui.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
-import 'package:get/get.dart';
+import 'package:get_x_master/get_x_master.dart';
 import 'package:main_library/helpers/dimensions_helper.dart';
 
 // ignore: must_be_immutable

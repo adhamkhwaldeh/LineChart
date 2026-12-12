@@ -1,6 +1,5 @@
 import 'package:animations/animations.dart';
-import 'package:material_ui/material_ui.dart';
-import 'package:get/get.dart';
+import 'package:get_x_master/get_x_master.dart';
 
 extension WidgetAnimationExtensions on Widget {
   Widget containerTransition({required Widget page}) => _OpenContainerWrapper(

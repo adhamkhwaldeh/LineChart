@@ -1,3 +1,6 @@
+## 0.0.4
+-Migrate to material_ui and update GetX library 
+
 ## 0.0.3
 -Update the library to the latest flutter version
 

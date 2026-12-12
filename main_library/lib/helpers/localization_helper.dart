@@ -1,4 +1,4 @@
-import 'package:get/get.dart';
+import 'package:get_x_master/get_x_master.dart';
 
 class LocalizationHelper {
   static bool get isLTR => Get.locale?.languageCode == "en";

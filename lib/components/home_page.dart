@@ -11,18 +11,15 @@ import 'package:main_library/helpers/date_helper.dart';
 import 'package:enpal_assignment/repositories/cache_repository.dart';
 import 'package:enpal_assignment/repositories/general_repository.dart';
 import 'package:enpal_assignment/repositories/monitoring_repository.dart';
-import 'package:enpal_assignment/themes/get_app_theme.dart';
 import 'package:main_library/widgets/date_time_filter.dart';
 import 'package:enpal_assignment/widgets/state_widgets/internal_server_error_layout.dart';
 import 'package:enpal_assignment/widgets/state_widgets/no_data_layout.dart';
 import 'package:enpal_assignment/widgets/state_widgets/no_internet_connection_layout.dart';
 import 'package:enpal_assignment/widgets/state_widgets/not_authorized_layout.dart';
 import 'package:material_hooks/material_hooks.dart';
-import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_hooks/flutter_hooks.dart' hide useTabController;
-import 'package:flutter_phoenix/flutter_phoenix.dart';
-import 'package:get/get.dart';
+import 'package:get_x_master/get_x_master.dart' hide WidgetExtensions, WidgetResponsiveX;
 import 'package:main_library/bloc/base_state/base_state.dart';
 import 'package:velocity_x/velocity_x.dart';
 
@@ -73,20 +70,13 @@ class HomePage extends HookWidget {
       appBar: AppBar(
         backgroundColor: theme.appBarTheme.backgroundColor,
         leading: IconButton(
-          icon: Icon((generalRepository.isDarkTheme() ?? false)
+          icon: Icon(theme.brightness == Brightness.dark
               ? Icons.light_mode
               : Icons.dark_mode),
-          onPressed: () async {
-            var currentTheme = (generalRepository.isDarkTheme() ?? false);
-            generalRepository.setDarkTheme(!currentTheme);
-            Get.changeThemeMode(GetAppTheme.modeFor(!currentTheme));
-            Get.appUpdate();
-            await Get.forceAppUpdate();
-            Future.delayed(const Duration(milliseconds: 2000), () async {
-              Get.back();
-              Phoenix.rebirth(Get.context!);
-              // Phoenix.rebirth(Get.context!);
-            });
+          onPressed: () {
+            final useDarkTheme = theme.brightness == Brightness.light;
+            generalRepository.setDarkTheme(useDarkTheme);
+            Get.changeThemeMode(useDarkTheme ? ThemeMode.dark : ThemeMode.light);
           },
         ),
         title: Text(BaseL10S.enpalApp.tr),

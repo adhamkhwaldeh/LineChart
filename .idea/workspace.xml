@@ -13,8 +13,54 @@
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lib/components/app_component.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/app_component.dart" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lib/components/enpal_app.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/enpal_app.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/components/home_component.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/home_component.dart" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lib/components/home_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/home_page.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main_library/lib/helpers/date_picker_helper.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/helpers/date_picker_helper.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/components/line_graph_widget.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/line_graph_widget.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/components/sign_in_component.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/sign_in_component.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/components/splash_component.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/splash_component.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/components/user_details_component.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/user_details_component.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/dialogs/change_language_dialog.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/dialogs/change_language_dialog.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/get_localization/messages_translations.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/get_localization/messages_translations.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/helpers/routing_helper.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/helpers/routing_helper.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/paging/items/user_list_item_builder.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/paging/items/user_list_item_builder.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/widgets/state_widgets/internal_server_error_layout.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/widgets/state_widgets/internal_server_error_layout.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/widgets/state_widgets/no_data_layout.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/widgets/state_widgets/no_data_layout.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/widgets/state_widgets/no_internet_connection_layout.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/widgets/state_widgets/no_internet_connection_layout.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/widgets/state_widgets/not_authorized_layout.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/widgets/state_widgets/not_authorized_layout.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/CHANGELOG.md" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/CHANGELOG.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/bloc/helpers/base_state_helper.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/bloc/helpers/base_state_helper.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/bottom_sheets/image_picker_bottom_sheet.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/bottom_sheets/image_picker_bottom_sheet.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/components/map/map_view_component.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/components/map/map_view_component.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/components/photo_view/photo_view_component.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/components/photo_view/photo_view_component.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/dialogs/change_language_dialog.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/dialogs/change_language_dialog.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/helpers/localization_helper.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/helpers/localization_helper.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/helpers/location_geo_locator_helper.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/helpers/location_geo_locator_helper.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/helpers/location_helper.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/helpers/location_helper.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/helpers/main_routing_helper.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/helpers/main_routing_helper.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/helpers/snack_bar_helper.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/helpers/snack_bar_helper.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/image_widgets/image_error_rectangle_widget.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/image_widgets/image_error_rectangle_widget.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/image_widgets/image_error_widget.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/image_widgets/image_error_widget.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/paging/base_paging_widget.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/paging/base_paging_widget.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/paging/widget_paginate_exception/exception_indicator.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/paging/widget_paginate_exception/exception_indicator.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/paging/widget_paginate_exception/no_more_data_widget.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/paging/widget_paginate_exception/no_more_data_widget.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/settings/custom_settings_tile_mine.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/settings/custom_settings_tile_mine.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/themes/theme_helper.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/themes/theme_helper.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/widget_3parties/floating_animation_widget/floating_animation_widget.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/widget_3parties/floating_animation_widget/floating_animation_widget.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/widget_3parties/states_layout/states_error_widget.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/widget_3parties/states_layout/states_error_widget.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/widget_extensions/widget_animation_extensions.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/widget_extensions/widget_animation_extensions.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/widgets/code_first_progress_dialog.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/widgets/code_first_progress_dialog.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/widgets/custom_app_bar.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/widgets/custom_app_bar.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/widgets/date_time_filter.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/widgets/date_time_filter.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/widgets/fqa_expansion_tile.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/widgets/fqa_expansion_tile.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/widgets/profile_tab_widget.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/widgets/profile_tab_widget.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/widgets/search_widget.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/widgets/search_widget.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/widgets/search_widget_cancelable.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/widgets/search_widget_cancelable.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/widgets/search_widget_change_cancelable.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/widgets/search_widget_change_cancelable.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/widgets/separator_widget.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/widgets/separator_widget.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/widgets/title_header.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/widgets/title_header.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/pubspec.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pubspec.lock" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

@@ -1,5 +1,4 @@
 import 'dart:async';
-import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:main_library/bloc/base/base_crud_bloc.dart';
@@ -17,7 +16,7 @@ import 'package:main_library/widgets/separator_widget.dart';
 import 'package:main_library/helpers/dimensions_helper.dart';
 import 'package:velocity_x/velocity_x.dart';
 import 'package:infinite_scroll_pagination/infinite_scroll_pagination.dart';
-import 'package:get/get.dart';
+import 'package:get_x_master/get_x_master.dart' hide WidgetResponsiveX;
 import 'dart:math';
 
 class BasePagingWidget<

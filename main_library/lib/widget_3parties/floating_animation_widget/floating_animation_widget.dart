@@ -1,7 +1,6 @@
 import 'package:animations/animations.dart';
-import 'package:material_ui/material_ui.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
-import 'package:get/get.dart';
+import 'package:get_x_master/get_x_master.dart';
 
 class FloatingAnimationWidget extends HookWidget {
   static final fabKey = UniqueKey();

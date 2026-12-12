@@ -1,8 +1,7 @@
 import 'dart:developer';
 import 'dart:io';
 
-import 'package:material_ui/material_ui.dart';
-import 'package:get/get.dart';
+import 'package:get_x_master/get_x_master.dart';
 import 'package:google_maps_flutter/google_maps_flutter.dart';
 import 'package:google_maps_location_picker/google_maps_location_picker.dart';
 // import 'package:google_maps_place_picker_mb/google_maps_place_picker.dart';

@@ -43,7 +43,7 @@ dependencies:
   # I'm using it here mainly for localization, navigation and themes
   # I'm not using it as state management either here or in other applications
   # Great library for utilities , observation , navigation and dependencies
-  get: ^4.1.1
+  get_x_master: ^1.1.0
 
   # Dependency injection library
   get_it: ^9.1.0

@@ -1,6 +1,5 @@
-import 'package:material_ui/material_ui.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
-import 'package:get/get.dart';
+import 'package:get_x_master/get_x_master.dart' hide WidgetExtensions;
 import 'package:main_library/data/enums/app_language_enum.dart';
 import 'package:main_library/get_localization/base_l10s.dart';
 import 'package:velocity_x/velocity_x.dart';

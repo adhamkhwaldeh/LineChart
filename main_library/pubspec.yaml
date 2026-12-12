@@ -1,6 +1,6 @@
 name: main_library
 description: Shared Flutter components for paging, loading and error states, forms, maps, networking, and app utilities.
-version: 0.0.3
+version: 0.0.4
 repository: https://github.com/adhamkhwaldeh/LineChart/tree/main/main_library
 issue_tracker: https://github.com/adhamkhwaldeh/LineChart/issues
 
@@ -26,7 +26,7 @@ dependencies:
   hooks_riverpod: ^3.0.3
   
   # Great library for utilities , observation , navigation and dependencies
-  get: ^4.1.1
+  get_x_master: ^1.1.0
 
   # Dependency injection
   get_it: ^9.1.0

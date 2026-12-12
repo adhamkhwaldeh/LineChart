@@ -3,9 +3,10 @@ import 'package:enpal_assignment/di/di.dart';
 import 'package:enpal_assignment/get_localization/base_l10s.dart';
 import 'package:enpal_assignment/get_localization/messages_translations.dart';
 import 'package:enpal_assignment/repositories/general_repository.dart';
-import 'package:enpal_assignment/themes/get_app_theme.dart';
-import 'package:material_ui/material_ui.dart';
-import 'package:get/get.dart';
+import 'package:enpal_assignment/themes/app_light_theme.dart';
+import 'package:enpal_assignment/themes/app_dark_theme.dart';
+import 'package:get_x_master/get_x_master.dart';
+import 'package:main_library/themes/theme_helper.dart' as ThemeHelper;
 import 'package:sizer/sizer.dart';
 
 class EnpalApp extends StatelessWidget {
@@ -18,7 +19,7 @@ class EnpalApp extends StatelessWidget {
     return Sizer(
       builder: (context, orientation, deviceType) => GetMaterialApp(
         translations: MessagesTranslations(), // your translations
-        // supportedLocales: const [Locale('en'), Locale('ar'), Locale('de')],
+        supportedLocales: const [Locale('en'), Locale('ar'), Locale('de')],
 
         // .map(
         //     (language) => Locale(language.languageCode, language.countryCode))
@@ -31,16 +32,15 @@ class EnpalApp extends StatelessWidget {
         fallbackLocale: const Locale('en'),
         debugShowCheckedModeBanner: false,
         enableLog: true,
-        themeMode: GetAppTheme.modeFor(generalRepository.isDarkTheme()),
-        darkTheme: GetAppTheme.darkTheme,
-        builder: GetAppTheme.builder,
+        themeMode: ThemeHelper.modeFor(generalRepository.isDarkTheme()),
+        theme: AppLightTheme.themeData,
+        darkTheme: AppDarkTheme.themeData,
         localizationsDelegates: GlobalMaterialLocalizations.delegates,
 
         // themeMode: Get.isDarkMode ? ThemeMode.dark : ThemeMode.light,
         // theme: ThemeData.light(),
         // darkTheme: ThemeData.dark(),
 
-        useInheritedMediaQuery: true,
         navigatorObservers: [
           GetObserver(),
           NavigatorObserver(),

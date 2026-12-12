@@ -1,6 +1,5 @@
-import 'package:material_ui/material_ui.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
-import 'package:get/get.dart';
+import 'package:get_x_master/get_x_master.dart';
 import 'package:main_library/get_localization/base_l10s.dart';
 import 'package:main_library/helpers/dimensions_helper.dart';
 import 'package:main_library/helpers/main_image_asset_helper.dart';

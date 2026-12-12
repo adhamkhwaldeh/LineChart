@@ -1,5 +1,4 @@
-import 'package:material_ui/material_ui.dart';
-import 'package:get/get.dart';
+import 'package:get_x_master/get_x_master.dart';
 import 'package:velocity_x/velocity_x.dart';
 
 class ImageErrorWidget extends StatelessWidget {

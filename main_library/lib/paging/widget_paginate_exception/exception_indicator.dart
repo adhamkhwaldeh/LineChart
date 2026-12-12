@@ -32,8 +32,7 @@
  * THE SOFTWARE.
  */
 
-import 'package:material_ui/material_ui.dart';
-import 'package:get/get.dart';
+import 'package:get_x_master/get_x_master.dart';
 
 /// Basic layout for indicating that an exception occurred.
 class ExceptionIndicator extends StatelessWidget {

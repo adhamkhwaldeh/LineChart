@@ -1,4 +1,4 @@
-import 'package:get/get.dart';
+import 'package:get_x_master/get_x_master.dart';
 import 'package:enpal_assignment/components/home_component.dart';
 import 'package:enpal_assignment/components/sign_in_component.dart';
 import 'package:enpal_assignment/components/user_details_component.dart';

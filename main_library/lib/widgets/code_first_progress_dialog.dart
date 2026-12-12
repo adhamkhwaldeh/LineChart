@@ -5,8 +5,7 @@
 import 'dart:developer';
 
 import 'package:cupertino_ui/cupertino_ui.dart';
-import 'package:material_ui/material_ui.dart';
-import 'package:get/get.dart';
+import 'package:get_x_master/get_x_master.dart';
 // import 'package:webview_flutter/webview_flutter.dart';
 // import 'package:webview_flutter_plus/webview_flutter_plus.dart';
 

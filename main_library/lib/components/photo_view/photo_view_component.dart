@@ -1,9 +1,8 @@
-import 'package:material_ui/material_ui.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:getwidget/getwidget.dart';
 import 'package:main_library/helpers/dimensions_helper.dart';
 import 'package:photo_view/photo_view.dart';
-import 'package:get/get.dart';
+import 'package:get_x_master/get_x_master.dart' hide WidgetResponsiveX;
 import 'package:main_library/image_widgets/image_error_widget.dart';
 import 'package:velocity_x/velocity_x.dart';
 
