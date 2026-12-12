@@ -16,9 +16,10 @@ import 'package:enpal_assignment/widgets/state_widgets/internal_server_error_lay
 import 'package:enpal_assignment/widgets/state_widgets/no_data_layout.dart';
 import 'package:enpal_assignment/widgets/state_widgets/no_internet_connection_layout.dart';
 import 'package:enpal_assignment/widgets/state_widgets/not_authorized_layout.dart';
+import 'package:material_hooks/material_hooks.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:flutter_hooks/flutter_hooks.dart';
+import 'package:flutter_hooks/flutter_hooks.dart' hide useTabController;
 import 'package:flutter_phoenix/flutter_phoenix.dart';
 import 'package:get/get.dart';
 import 'package:main_library/bloc/base_state/base_state.dart';

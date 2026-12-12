@@ -82,7 +82,7 @@ packages:
     source: hosted
     version: "9.2.3"
   bloc_test:
-    dependency: "direct dev"
+    dependency: "direct main"
     description:
       name: bloc_test
       sha256: "9e7cde1161b40601bd94ab89def28ad54cf3f37ef5268d42b54c69deb813bbd5"
@@ -955,7 +955,7 @@ packages:
       path: main_library
       relative: true
     source: path
-    version: "0.0.2"
+    version: "0.0.3"
   matcher:
     dependency: transitive
     description:
@@ -972,8 +972,16 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.13.0"
+  material_hooks:
+    dependency: "direct main"
+    description:
+      name: material_hooks
+      sha256: c10e0e33f80cab3081850dcdb257f82072baf8ecdf252f2c2f80e8d7c12c14c2
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.1.0"
   material_ui:
-    dependency: transitive
+    dependency: "direct main"
     description:
       name: material_ui
       sha256: a18af9f26adffed477925df0217e9a34e0ec932c5a67cc5588a7fa1e21e1cad7
@@ -1005,7 +1013,7 @@ packages:
     source: hosted
     version: "2.1.0"
   mocktail:
-    dependency: "direct dev"
+    dependency: "direct main"
     description:
       name: mocktail
       sha256: "5e1bf53cc7baa8062a33b84424deb61513858ea05c601b8509e683815b5914aa"

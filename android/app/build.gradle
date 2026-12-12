@@ -23,7 +23,7 @@ if (flutterVersionName == null) {
 
 android {
     namespace "com.enpal.assignment.enpal_assignment"
-     compileSdkVersion 36
+     compileSdkVersion rootProject.targetSdk
      buildToolsVersion rootProject.androidBuildToolsVersion
      ndkVersion = rootProject.androidNdkVersion
 
@@ -49,8 +49,8 @@ android {
         applicationId "com.enpal.assignment.enpal_assignment"
         // You can update the following values to match your application needs.
         // For more information, see: https://docs.flutter.dev/deployment/android#reviewing-the-gradle-build-configuration.
-        minSdkVersion 24
-        targetSdkVersion 36
+        minSdkVersion  rootProject.minSdk
+        targetSdkVersion  rootProject.targetSdk
         versionCode flutterVersionCode.toInteger()
         versionName flutterVersionName
     }

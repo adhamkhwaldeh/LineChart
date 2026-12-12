@@ -6,6 +6,8 @@ allprojects {
 }
 
 ext.androidNdkVersion = '29.0.14206865'
+ext.minSdk = 24
+ext.targetSdk = 36
 ext.androidBuildToolsVersion = '36.1.0'
 
 rootProject.buildDir = '../build'
@@ -21,6 +23,11 @@ subprojects {
         androidComponents.finalizeDsl { library ->
             library.ndkVersion = rootProject.androidNdkVersion
             library.buildToolsVersion = rootProject.androidBuildToolsVersion
+            library.compileSdkVersion rootProject.targetSdk
+
+            library.defaultConfig.minSdk = rootProject.minSdk
+            library.defaultConfig.multiDexEnabled = true
+            library.testOptions.targetSdk = rootProject.targetSdk
 
             library.compileOptions.sourceCompatibility = JavaVersion.VERSION_17
             library.compileOptions.targetCompatibility = JavaVersion.VERSION_17

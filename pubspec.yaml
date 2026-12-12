@@ -67,6 +67,7 @@ dependencies:
 
   # I'm using hooks instead of stateful widget
   flutter_hooks: ^0.21.3+1
+  material_hooks: ^0.1.0
   hooked_bloc: ^1.6.0
 
   # VelocityX for UI Chain features as swift UI
