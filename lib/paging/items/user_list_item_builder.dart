@@ -1,4 +1,3 @@
-import 'package:flutter/widgets.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:get_x_master/get_x_master.dart';
 import 'package:enpal_assignment/helpers/routing_helper.dart';

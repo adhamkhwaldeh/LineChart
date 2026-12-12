@@ -1,7 +1,6 @@
 import 'dart:io';
 
 import 'package:dio/dio.dart';
-import 'package:flutter/widgets.dart';
 import 'package:get_x_master/get_x_master.dart';
 import 'package:main_library/bloc/base_state/base_state.dart';
 import 'package:main_library/get_localization/base_l10s.dart';

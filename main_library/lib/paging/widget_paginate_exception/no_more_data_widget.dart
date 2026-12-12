@@ -1,7 +1,6 @@
 import 'dart:async';
 import 'dart:developer';
 
-import 'package:flutter/widgets.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:main_library/paging/paging_options.dart';
 import 'package:main_library/get_localization/base_l10s.dart';
