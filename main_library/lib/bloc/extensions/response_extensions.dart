@@ -12,7 +12,7 @@ extension ResponseExtensions<T> on Future<BaseResponse<T>> {
         (BaseResponse<T> value) async {
           if (value.status) {
             if (value.data != null) {
-              returnState = BaseStateLoadedSuccessfully<T>(data: value.data!);
+              returnState = BaseStateLoadedSuccessfully<T>(data: value.data as T);
             } else {
               returnState = const BaseStateInternalServerError(error: "");
             }
@@ -36,7 +36,7 @@ extension ResponseExtensions<T> on Future<BaseResponse<T>> {
     try {
       BaseResponse<T> value = await this;
       if (value.status && value.data != null) {
-        return BaseStateLoadedSuccessfully<T>(data: value.data!);
+        return BaseStateLoadedSuccessfully<T>(data: value.data as T);
       } else {
         var errorJoint = value.errors?.values.join('\n') ?? "";
         if (value.statusCode == HttpStatus.unauthorized) {

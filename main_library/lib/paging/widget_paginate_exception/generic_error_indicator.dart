@@ -32,7 +32,7 @@
  * THE SOFTWARE.
  */
 
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:main_library/paging/widget_paginate_exception/exception_indicator.dart';
 
 /// Indicates that an unknown error occurred.

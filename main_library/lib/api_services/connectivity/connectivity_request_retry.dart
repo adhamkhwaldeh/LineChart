@@ -9,7 +9,7 @@ class ConnectivityRequestRetry {
     required this.connectivity,
   });
 
-  scheduleRequestRetry1<T>(Function onConnect) async {
+  Future<void> scheduleRequestRetry1<T>(Function onConnect) async {
     late StreamSubscription streamSubscription;
     final responseCompleter = Completer<void>();
 

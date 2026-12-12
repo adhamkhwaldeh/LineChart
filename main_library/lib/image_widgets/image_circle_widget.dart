@@ -1,5 +1,5 @@
 import 'package:cached_network_image/cached_network_image.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:main_library/image_widgets/image_error_widget.dart';
 import 'package:main_library/image_widgets/image_place_holder_widget.dart';
 import 'package:velocity_x/velocity_x.dart';

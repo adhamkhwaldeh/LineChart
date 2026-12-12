@@ -102,6 +102,8 @@ dependencies:
   # Open url link
   url_launcher: ^6.0.3
 
+  material_ui: any
+  cupertino_ui: any
 dev_dependencies:
   flutter_test:
     sdk: flutter

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ColorsHelper {
   static const Color selectedRatingBarColor = Color(0xFFF5C445);

@@ -6,7 +6,7 @@ import 'package:enpal_assignment/paging/items/user_list_item_builder.dart';
 import 'package:enpal_assignment/paging/paging_options.dart';
 import 'package:enpal_assignment/repositories/faked/faked_user_repository.dart';
 import 'package:enpal_assignment/repositories/user_repository.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:get/get.dart';
 import 'package:infinite_scroll_pagination/infinite_scroll_pagination.dart';

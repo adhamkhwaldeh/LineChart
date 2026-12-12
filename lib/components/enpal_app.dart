@@ -5,7 +5,7 @@ import 'package:enpal_assignment/get_localization/messages_translations.dart';
 import 'package:enpal_assignment/repositories/general_repository.dart';
 import 'package:enpal_assignment/themes/app_dark_theme.dart';
 import 'package:enpal_assignment/themes/app_light_theme.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:get/get.dart';
 import 'package:sizer/sizer.dart';
 

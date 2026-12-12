@@ -51,6 +51,7 @@ class MonitoringModel extends BaseModel<int?> {
 
   // 8
   // @override
+  @override
   Map<String, dynamic> toJson() => _$MonitoringModelToJson(this);
 
   // Override the equality operator

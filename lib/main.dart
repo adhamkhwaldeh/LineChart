@@ -1,6 +1,6 @@
 import 'package:enpal_assignment/components/enpal_app.dart';
 import 'package:enpal_assignment/di/env.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:enpal_assignment/di/di.dart' as di;
 import 'package:flutter/services.dart';
 import 'package:flutter_phoenix/flutter_phoenix.dart';

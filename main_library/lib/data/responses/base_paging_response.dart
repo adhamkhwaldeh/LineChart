@@ -1,5 +1,4 @@
 import 'package:json_annotation/json_annotation.dart';
-import 'package:main_library/data/responses/base_error_response.dart';
 import 'package:main_library/data/responses/base_response.dart';
 
 part 'base_paging_response.g.dart';

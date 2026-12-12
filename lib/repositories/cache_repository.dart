@@ -21,7 +21,7 @@ class CacheRepository {
     return monitoringTag + filterModel.type.name + filterModel.date;
   }
 
-  setMonitoring(
+  Future<void> setMonitoring(
     MonitoringFilterModel filterModel,
     List<MonitoringModel> monitoringList,
   ) async {

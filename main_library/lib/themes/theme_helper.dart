@@ -1,6 +1,6 @@
 import 'package:main_library/themes/dark_theme.dart';
 import 'package:main_library/themes/light_theme.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:get/get.dart';
 import 'package:velocity_x/velocity_x.dart';
 

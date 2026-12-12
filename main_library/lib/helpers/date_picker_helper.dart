@@ -1,9 +1,9 @@
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:get/get.dart';
 
 class DatePickerHelper {
-  static selectDate(BuildContext context, DateTime selectedDate,
+  static Future<dynamic> selectDate(BuildContext context, DateTime selectedDate,
       Function Function(DateTime dateTime) onDatePicked) async {
     final ThemeData theme = Get.theme;
     // assert(theme.platform != null);
@@ -20,7 +20,7 @@ class DatePickerHelper {
   }
 
   /// This builds material date picker in Android
-  static _buildMaterialDatePicker(BuildContext context, DateTime selectedDate,
+  static Future<void> _buildMaterialDatePicker(BuildContext context, DateTime selectedDate,
       Function Function(DateTime dateTime) onDatePicked) async {
     final DateTime? picked = await showDatePicker(
       context: context,
@@ -38,7 +38,7 @@ class DatePickerHelper {
   }
 
   /// This builds cupertion date picker in iOS
-  static _buildCupertinoDatePicker(BuildContext context, DateTime selectedDate,
+  static void _buildCupertinoDatePicker(BuildContext context, DateTime selectedDate,
       Function Function(DateTime dateTime) onDatePicked) {
     showModalBottomSheet(
       context: context,

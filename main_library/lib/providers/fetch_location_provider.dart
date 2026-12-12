@@ -1,6 +1,5 @@
 import 'dart:async';
 
-import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:location/location.dart';
 import 'package:main_library/helpers/location_helper.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';

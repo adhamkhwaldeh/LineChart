@@ -8,8 +8,7 @@ import 'package:main_library/data/model/location_model.dart';
 import 'package:main_library/paging/paging_options.dart';
 import 'package:main_library/data/enums/sort_by_enum.dart';
 import 'package:velocity_x/velocity_x.dart';
-import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 part 'base_filter_model.g.dart';
 

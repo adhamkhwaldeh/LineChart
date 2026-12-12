@@ -1,5 +1,5 @@
 import 'package:main_library/widgets/separator_widget.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:settings_ui/settings_ui.dart';
 
 // ignore: must_be_immutable

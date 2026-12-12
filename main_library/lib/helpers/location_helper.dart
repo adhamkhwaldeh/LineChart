@@ -1,7 +1,7 @@
 import 'dart:developer';
 import 'dart:io';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:get/get.dart';
 import 'package:getwidget/getwidget.dart';
 import 'package:google_maps_flutter/google_maps_flutter.dart';
@@ -56,7 +56,7 @@ class LocationHelper {
   ) async {
     if (location == null) {
       var innerLocation = await requestCurrentLocation();
-      location = LatLng(innerLocation!.latitude!, innerLocation.longitude!);
+      location = LatLng(innerLocation!.latitude, innerLocation.longitude);
     }
 
     late GoogleMapController mapController;

@@ -9,7 +9,7 @@ Licensing: More information can be found here: https://github.com/akshathjain/sl
 */
 
 import 'package:flutter/gestures.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'dart:math';
 
 import 'package:flutter/physics.dart';
@@ -258,8 +258,7 @@ class _SlidingUpPanelState extends State<SlidingUpPanel>
           : Alignment.topCenter,
       children: <Widget>[
         //make the back widget take up the entire back side
-        widget.body != null
-            ? AnimatedBuilder(
+        AnimatedBuilder(
                 animation: _ac,
                 builder: (context, child) {
                   return Positioned(
@@ -272,8 +271,7 @@ class _SlidingUpPanelState extends State<SlidingUpPanel>
                   width: MediaQuery.of(context).size.width,
                   child: widget.body,
                 ),
-              )
-            : Container(),
+              ),
 
         //the backdrop to overlay on the body
         !widget.backdropEnabled
@@ -345,20 +343,15 @@ class _SlidingUpPanelState extends State<SlidingUpPanel>
                               ? 0.0
                               : null,
                           width: MediaQuery.of(context).size.width -
-                              (widget.margin != null
-                                  ? widget.margin.horizontal
-                                  : 0) -
-                              (widget.padding != null
-                                  ? widget.padding.horizontal
-                                  : 0),
+                              (widget.margin.horizontal) -
+                              (widget.padding.horizontal),
                           child: SizedBox(
                             height: widget.maxHeight,
                             child: widget.panel ?? widget.panelBuilder(_sc),
                           )),
 
                       // header
-                      widget.header != null
-                          ? Positioned(
+                      Positioned(
                               top: widget.slideDirection == SlideDirection.UP
                                   ? 0.0
                                   : null,
@@ -367,12 +360,10 @@ class _SlidingUpPanelState extends State<SlidingUpPanel>
                                       ? 0.0
                                       : null,
                               child: widget.header,
-                            )
-                          : Container(),
+                            ),
 
                       // footer
-                      widget.footer != null
-                          ? Positioned(
+                      Positioned(
                               top: widget.slideDirection == SlideDirection.UP
                                   ? null
                                   : 0.0,
@@ -380,8 +371,7 @@ class _SlidingUpPanelState extends State<SlidingUpPanel>
                                   widget.slideDirection == SlideDirection.DOWN
                                       ? null
                                       : 0.0,
-                              child: widget.footer)
-                          : Container(),
+                              child: widget.footer),
 
                       // collapsed panel
                       Positioned(
@@ -392,17 +382,11 @@ class _SlidingUpPanelState extends State<SlidingUpPanel>
                             ? 0.0
                             : null,
                         width: MediaQuery.of(context).size.width -
-                            (widget.margin != null
-                                ? widget.margin.horizontal
-                                : 0) -
-                            (widget.padding != null
-                                ? widget.padding.horizontal
-                                : 0),
+                            (widget.margin.horizontal) -
+                            (widget.padding.horizontal),
                         child: SizedBox(
                           height: widget.minHeight,
-                          child: widget.collapsed == null
-                              ? Container()
-                              : FadeTransition(
+                          child: FadeTransition(
                                   opacity:
                                       Tween(begin: 1.0, end: 0.0).animate(_ac),
 

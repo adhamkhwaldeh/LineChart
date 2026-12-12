@@ -1,7 +1,6 @@
-import 'package:flutter/services.dart';
 import 'package:main_library/themes/dark_theme.dart';
 import 'package:main_library/themes/theme_helper.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AppDarkTheme {
   static final MaterialColor _primarySwatch =

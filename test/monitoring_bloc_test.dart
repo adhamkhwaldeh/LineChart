@@ -11,7 +11,7 @@ import 'package:enpal_assignment/di/env.dart';
 import 'package:main_library/helpers/date_helper.dart';
 import 'package:enpal_assignment/repositories/cache_repository.dart';
 import 'package:enpal_assignment/repositories/mocked/monitoring_mocked_repository.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:bloc_test/bloc_test.dart';
 import 'package:enpal_assignment/bloc/monitoring_bloc.dart';

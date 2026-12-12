@@ -1,12 +1,11 @@
 import 'dart:async';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:main_library/bloc/base/base_crud_bloc.dart';
 import 'package:main_library/bloc/base_state/base_state.dart';
 import 'package:main_library/data/filterModel/base_filter_model.dart';
 import 'package:main_library/data/model/base_model.dart';
-import 'package:main_library/extensions/paging_extensions.dart';
 import 'package:main_library/list_builder/shimmer_list_builder.dart';
 import 'package:main_library/paging/paging_layout_type_enum.dart';
 import 'package:main_library/paging/paging_options.dart';
@@ -50,7 +49,7 @@ class BasePagingWidget<
     required this.loadPage,
     this.pagingLayoutType = PagingLayoutTypeEnum.listing,
     this.delegatedPagingController,
-    this.isHeaderExpanded = null,
+    this.isHeaderExpanded,
     super.key,
   });
 

@@ -1,14 +1,14 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:get/get.dart';
 import 'package:main_library/helpers/dimensions_helper.dart';
 import 'package:velocity_x/velocity_x.dart';
 
 class SnackBarHelper {
-  static errorSnackBar(String title, String message) {
+  static void errorSnackBar(String title, String message) {
     _snackBar(title, message, Colors.red);
   }
 
-  static _snackBar(String title, String message, Color color) {
+  static void _snackBar(String title, String message, Color color) {
     FocusManager.instance.primaryFocus?.unfocus();
     Get.snackbar(
       title ,

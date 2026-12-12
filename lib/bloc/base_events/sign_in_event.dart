@@ -1,4 +1,3 @@
-import 'package:enpal_assignment/data/models/monitoring_filter_model.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 import 'package:main_library/bloc/base_event/base_event.dart';
 

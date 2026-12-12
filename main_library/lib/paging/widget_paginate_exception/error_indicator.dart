@@ -34,7 +34,7 @@
 
 import 'dart:io';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:main_library/paging/widget_paginate_exception/generic_error_indicator.dart';
 import 'package:main_library/paging/widget_paginate_exception/no_connection_indicator.dart';
 

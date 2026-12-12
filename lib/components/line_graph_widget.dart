@@ -3,7 +3,7 @@ import 'package:enpal_assignment/bloc/monitoring_bloc.dart';
 import 'package:enpal_assignment/data/models/monitoring_filter_model.dart';
 import 'package:enpal_assignment/data/models/monitoring_model.dart';
 import 'package:enpal_assignment/get_localization/base_l10s.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:get/get.dart';
 import 'package:syncfusion_flutter_charts/charts.dart';

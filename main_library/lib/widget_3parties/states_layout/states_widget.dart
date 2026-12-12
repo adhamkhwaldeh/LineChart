@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:main_library/widget_3parties/states_layout/states_empty_widget.dart';
 import 'package:main_library/widget_3parties/states_layout/states_error_widget.dart';
 import 'package:main_library/widget_3parties/states_layout/states_loading_widget.dart';
@@ -43,7 +43,7 @@ class _StateLayoutState<T> extends State<StatesWidget<T>> {
     }
   }
 
-  _refresh() {
+  void _refresh() {
     setState(() {
       _future = widget.future();
     });

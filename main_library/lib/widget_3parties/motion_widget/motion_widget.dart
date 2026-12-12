@@ -1,6 +1,6 @@
 // ignore_for_file: constant_identifier_names
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 
 // class Motion<T extends Flex> extends StatefulWidget {
@@ -300,7 +300,7 @@ class Motion<T extends Flex> extends HookWidget {
           opacity: getOpacAnim(child, animCont, isExit),
           child: AnimatedBuilder(
               animation: transAnim,
-              builder: (_, __) {
+              builder: (_, _) {
                 return Transform.translate(
                   offset: getTransOffset(
                       child.orientation, transAnim.value, isExit),
@@ -319,7 +319,7 @@ class Motion<T extends Flex> extends HookWidget {
         transAnim = getTransAnim(child, animCont, isExit);
         builder = AnimatedBuilder(
             animation: transAnim,
-            builder: (_, __) {
+            builder: (_, _) {
               return Transform.translate(
                 offset:
                     getTransOffset(child.orientation, transAnim.value, isExit),

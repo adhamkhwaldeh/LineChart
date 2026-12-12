@@ -1,7 +1,7 @@
 import 'dart:collection';
 
 import 'package:google_maps_flutter/google_maps_flutter.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:get/get.dart';
 import 'package:main_library/widgets/custom_app_bar.dart';
 import 'package:main_library/get_localization/base_l10s.dart';

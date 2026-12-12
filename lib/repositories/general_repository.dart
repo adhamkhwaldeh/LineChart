@@ -11,7 +11,7 @@ class GeneralRepository {
 
   static const String _userTag = "User_Tag";
 
-  setLoggedUser(SignInResponse loggedUser) async {
+  Future<void> setLoggedUser(SignInResponse loggedUser) async {
     await sharedPreferences.setString(_userTag, json.encode(loggedUser));
   }
 

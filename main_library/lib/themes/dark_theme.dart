@@ -1,6 +1,6 @@
 import 'package:flutter/services.dart';
 import 'package:main_library/themes/theme_helper.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class DarkTheme {
   static final MaterialColor _primarySwatch =
@@ -107,7 +107,7 @@ class DarkTheme {
   );
 
   static final AppBarTheme _appBarTheme = AppBarTheme(
-    color: _blackColor,
+    backgroundColor: _blackColor,
     elevation: 2,
     // backgroundColor: _blackColor,
     systemOverlayStyle: const SystemUiOverlayStyle(
