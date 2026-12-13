@@ -75,3 +75,4 @@ doc/api/
 .flutter-plugins-dependencies
 
 /demos/
+/devtools_options.yaml

@@ -1,3 +1,6 @@
+## 0.0.8
+-Remove unused hook functions
+
 ## 0.0.7
 -add utility extensions for widgets, colors, strings, and iterables
 

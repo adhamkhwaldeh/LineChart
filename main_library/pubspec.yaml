@@ -1,13 +1,12 @@
 name: main_library
 description: Shared Flutter components for paging, loading and error states, forms, maps, networking, and app utilities.
-version: 0.0.7
+version: 0.0.8
 repository: https://github.com/adhamkhwaldeh/LineChart/tree/main/main_library
 issue_tracker: https://github.com/adhamkhwaldeh/LineChart/issues
 
 environment:
   sdk: ">=3.14.2 <4.0.0"
   flutter: ">=3.50.2"
-
 
 dependencies:
   flutter:
@@ -37,9 +36,6 @@ dependencies:
 
   flutter_hooks: ^0.21.3+1
 
-  #Focus started
-  #focus_detector: ^2.0.0
-
   # Animation
   animations: ^3.0.0
 
@@ -52,7 +48,6 @@ dependencies:
   dartz: ^0.10.0
 
   # Connectivity
-  # connectivity: ^3.0.3
   connectivity_plus: ^7.0.0
 
   # Networking library
@@ -65,6 +60,7 @@ dependencies:
 
   # UI Widget
   getwidget: ^7.0.0
+
   #Shimmer library
   shimmer: ^4.0.0
 
@@ -75,7 +71,6 @@ dependencies:
   flutter_map_animations: ^0.11.0
 
   photo_view: ^0.15.0
-
 
   location: ^10.2.0
   geolocator: ^13.0.4

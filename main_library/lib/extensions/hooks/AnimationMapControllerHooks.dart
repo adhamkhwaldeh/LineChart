@@ -1,10 +1,8 @@
-// part of  'package:flutter_hooks/src/hooks.dart';
 import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:flutter_map_animations/flutter_map_animations.dart';
 import 'package:main_library/extensions/hooks/UseTickerProvider.dart';
-// import 'package:flutter_hooks/src/hooks.dart';
 
 AnimatedMapController useAnimationMapController({
   Duration? duration,

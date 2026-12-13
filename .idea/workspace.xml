@@ -9,14 +9,13 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="200c51af-1d30-4469-9385-8e32dfe6a801" name="Changes" comment="-refactor(theme): make theme builder dynamic and configurable">
-      <change afterPath="$PROJECT_DIR$/main_library/lib/extensions/color_extensions.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main_library/lib/extensions/iterable_extensions.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main_library/lib/widget_extensions/motion_extensions.dart" afterDir="false" />
+    <list default="true" id="200c51af-1d30-4469-9385-8e32dfe6a801" name="Changes" comment="-feat(add utility extensions)">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main_library/CHANGELOG.md" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/CHANGELOG.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main_library/lib/extensions/string_extensions.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/extensions/string_extensions.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main_library/lib/widget_extensions/widget_extensions.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/widget_extensions/widget_extensions.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/extensions/hooks/AnimationMapControllerHooks.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/extensions/hooks/AnimationMapControllerHooks.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/extensions/hooks/SuperclusterMutableControllerHooks.dart" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/pubspec.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pubspec.lock" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.lock" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -169,7 +168,8 @@
     <MESSAGE value="bump version to 0.0.5" />
     <MESSAGE value="update material_ui and cupertino_ui dependencies" />
     <MESSAGE value="-refactor(theme): make theme builder dynamic and configurable" />
-    <option name="LAST_COMMIT_MESSAGE" value="-refactor(theme): make theme builder dynamic and configurable" />
+    <MESSAGE value="-feat(add utility extensions)" />
+    <option name="LAST_COMMIT_MESSAGE" value="-feat(add utility extensions)" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
