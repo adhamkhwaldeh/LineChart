@@ -1,3 +1,6 @@
+## 0.0.7
+-add utility extensions for widgets, colors, strings, and iterables
+
 ## 0.0.6
 -Update themes builder, making theme builder dynamic and configurable
 
