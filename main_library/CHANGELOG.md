@@ -1,3 +1,6 @@
+## 0.0.6
+-Update themes builder, making theme builder dynamic and configurable
+
 ## 0.0.5
 -Remove velocity_x
 

@@ -57,9 +57,7 @@ AppBar customAppBar({
     systemOverlayStyle: statusBarColor != null
         ? SystemUiOverlayStyle(
             // Status bar color
-            statusBarColor:
-                statusBarColor ??
-                (Get.isDarkMode ? Colors.black : Colors.white),
+            statusBarColor: statusBarColor,
 
             // Status bar brightness (optional)
             statusBarIconBrightness: isDarkMode == true

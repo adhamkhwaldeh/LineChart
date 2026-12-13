@@ -13,9 +13,7 @@ extension TAppThemeExtension on AppLanguageEnum {
         return 'ENGLISH';
       case AppLanguageEnum.defaultLanguage:
         return 'DEFAULT';
-      default:
-        return "";
-    }
+      }
   }
 
   String get langCode {
@@ -26,8 +24,6 @@ extension TAppThemeExtension on AppLanguageEnum {
         return 'en';
       case AppLanguageEnum.defaultLanguage:
         return 'en';
-      default:
-        return "";
-    }
+      }
   }
 }

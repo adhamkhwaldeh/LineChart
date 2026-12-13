@@ -10,14 +10,12 @@ Licensing: More information can be found here: https://github.com/akshathjain/sl
 
 import 'package:flutter/gestures.dart';
 import 'package:material_ui/material_ui.dart';
+
 import 'dart:math';
 
 import 'package:flutter/physics.dart';
 
-enum SlideDirection {
-  UP,
-  DOWN,
-}
+enum SlideDirection { UP, DOWN }
 
 enum PanelState { OPEN, CLOSED }
 
@@ -173,10 +171,7 @@ class SlidingUpPanel extends StatefulWidget {
     required this.border,
     required this.borderRadius,
     this.boxShadow = const <BoxShadow>[
-      BoxShadow(
-        blurRadius: 8.0,
-        color: Color.fromRGBO(0, 0, 0, 0.25),
-      )
+      BoxShadow(blurRadius: 8.0, color: Color.fromRGBO(0, 0, 0, 0.25)),
     ],
     this.color = Colors.white,
     required this.padding,
@@ -198,9 +193,8 @@ class SlidingUpPanel extends StatefulWidget {
     this.defaultPanelState = PanelState.CLOSED,
     required this.header,
     required this.footer,
-  })  : assert(panel != null || panelBuilder != null),
-        assert(0 <= backdropOpacity && backdropOpacity <= 1.0),
-        assert(0 < snapPoint && snapPoint < 1.0);
+  }) : assert(0 <= backdropOpacity && backdropOpacity <= 1.0),
+       assert(0 < snapPoint && snapPoint < 1.0);
 
   @override
   _SlidingUpPanelState createState() => _SlidingUpPanelState();
@@ -212,8 +206,6 @@ class _SlidingUpPanelState extends State<SlidingUpPanel>
 
   late ScrollController _sc;
   bool _scrollingEnabled = false;
-  final VelocityTracker _vt =
-      VelocityTracker.withKind(PointerDeviceKind.touch); // VelocityTracker();
 
   bool _isPanelVisible = true;
 
@@ -221,24 +213,22 @@ class _SlidingUpPanelState extends State<SlidingUpPanel>
   void initState() {
     super.initState();
 
-    _ac = AnimationController(
-        vsync: this,
-        duration: const Duration(milliseconds: 300),
-        value: widget.defaultPanelState == PanelState.CLOSED
-            ? 0.0
-            : 1.0 //set the default panel state (i.e. set initial value of _ac)
-        )
-      ..addListener(() {
- widget.onPanelSlide(_ac.value);
+    _ac =
+        AnimationController(
+          vsync: this,
+          duration: const Duration(milliseconds: 300),
+          value: widget.defaultPanelState == PanelState.CLOSED ? 0.0 : 1.0, //set the default panel state (i.e. set initial value of _ac)
+        )..addListener(() {
+          widget.onPanelSlide(_ac.value);
 
-        if (_ac.value == 1.0) {
-          widget.onPanelOpened();
-        }
+          if (_ac.value == 1.0) {
+            widget.onPanelOpened();
+          }
 
-        if (_ac.value == 0.0) {
-          widget.onPanelClosed();
-        }
-      });
+          if (_ac.value == 0.0) {
+            widget.onPanelClosed();
+          }
+        });
 
     // prevent the panel content from being scrolled only if the widget is
     // draggable and panel scrolling is enabled
@@ -259,19 +249,19 @@ class _SlidingUpPanelState extends State<SlidingUpPanel>
       children: <Widget>[
         //make the back widget take up the entire back side
         AnimatedBuilder(
-                animation: _ac,
-                builder: (context, child) {
-                  return Positioned(
-                    top: widget.parallaxEnabled ? _getParallax() : 0.0,
-                    child: child ?? Container(),
-                  );
-                },
-                child: SizedBox(
-                  height: MediaQuery.of(context).size.height,
-                  width: MediaQuery.of(context).size.width,
-                  child: widget.body,
-                ),
-              ),
+          animation: _ac,
+          builder: (context, child) {
+            return Positioned(
+              top: widget.parallaxEnabled ? _getParallax() : 0.0,
+              child: child ?? Container(),
+            );
+          },
+          child: SizedBox(
+            height: MediaQuery.of(context).size.height,
+            width: MediaQuery.of(context).size.width,
+            child: widget.body,
+          ),
+        ),
 
         //the backdrop to overlay on the body
         !widget.backdropEnabled
@@ -291,21 +281,23 @@ class _SlidingUpPanelState extends State<SlidingUpPanel>
                     : null,
                 onTap: widget.backdropTapClosesPanel ? () => _close() : null,
                 child: AnimatedBuilder(
-                    animation: _ac,
-                    builder: (context, _) {
-                      return Container(
-                        height: MediaQuery.of(context).size.height,
-                        width: MediaQuery.of(context).size.width,
+                  animation: _ac,
+                  builder: (context, _) {
+                    return Container(
+                      height: MediaQuery.of(context).size.height,
+                      width: MediaQuery.of(context).size.width,
 
-                        //set color to null so that touch events pass through
-                        //to the body when the panel is closed, otherwise,
-                        //if a color exists, then touch events won't go through
-                        color: _ac.value == 0.0
-                            ? null
-                            : widget.backdropColor.withValues(alpha: 
-                                widget.backdropOpacity * _ac.value),
-                      );
-                    }),
+                      //set color to null so that touch events pass through
+                      //to the body when the panel is closed, otherwise,
+                      //if a color exists, then touch events won't go through
+                      color: _ac.value == 0.0
+                          ? null
+                          : widget.backdropColor.withValues(
+                              alpha: widget.backdropOpacity * _ac.value,
+                            ),
+                    );
+                  },
+                ),
               ),
 
         //the actual sliding part
@@ -318,7 +310,7 @@ class _SlidingUpPanelState extends State<SlidingUpPanel>
                     return Container(
                       height:
                           _ac.value * (widget.maxHeight - widget.minHeight) +
-                              widget.minHeight,
+                          widget.minHeight,
                       margin: widget.margin,
                       padding: widget.padding,
                       decoration: widget.renderPanelSheet
@@ -336,42 +328,43 @@ class _SlidingUpPanelState extends State<SlidingUpPanel>
                     children: <Widget>[
                       //open panel
                       Positioned(
-                          top: widget.slideDirection == SlideDirection.UP
-                              ? 0.0
-                              : null,
-                          bottom: widget.slideDirection == SlideDirection.DOWN
-                              ? 0.0
-                              : null,
-                          width: MediaQuery.of(context).size.width -
-                              (widget.margin.horizontal) -
-                              (widget.padding.horizontal),
-                          child: SizedBox(
-                            height: widget.maxHeight,
-                            child: widget.panel ?? widget.panelBuilder(_sc),
-                          )),
+                        top: widget.slideDirection == SlideDirection.UP
+                            ? 0.0
+                            : null,
+                        bottom: widget.slideDirection == SlideDirection.DOWN
+                            ? 0.0
+                            : null,
+                        width:
+                            MediaQuery.of(context).size.width -
+                            (widget.margin.horizontal) -
+                            (widget.padding.horizontal),
+                        child: SizedBox(
+                          height: widget.maxHeight,
+                          child: widget.panel,
+                        ),
+                      ),
 
                       // header
                       Positioned(
-                              top: widget.slideDirection == SlideDirection.UP
-                                  ? 0.0
-                                  : null,
-                              bottom:
-                                  widget.slideDirection == SlideDirection.DOWN
-                                      ? 0.0
-                                      : null,
-                              child: widget.header,
-                            ),
+                        top: widget.slideDirection == SlideDirection.UP
+                            ? 0.0
+                            : null,
+                        bottom: widget.slideDirection == SlideDirection.DOWN
+                            ? 0.0
+                            : null,
+                        child: widget.header,
+                      ),
 
                       // footer
                       Positioned(
-                              top: widget.slideDirection == SlideDirection.UP
-                                  ? null
-                                  : 0.0,
-                              bottom:
-                                  widget.slideDirection == SlideDirection.DOWN
-                                      ? null
-                                      : 0.0,
-                              child: widget.footer),
+                        top: widget.slideDirection == SlideDirection.UP
+                            ? null
+                            : 0.0,
+                        bottom: widget.slideDirection == SlideDirection.DOWN
+                            ? null
+                            : 0.0,
+                        child: widget.footer,
+                      ),
 
                       // collapsed panel
                       Positioned(
@@ -381,21 +374,22 @@ class _SlidingUpPanelState extends State<SlidingUpPanel>
                         bottom: widget.slideDirection == SlideDirection.DOWN
                             ? 0.0
                             : null,
-                        width: MediaQuery.of(context).size.width -
+                        width:
+                            MediaQuery.of(context).size.width -
                             (widget.margin.horizontal) -
                             (widget.padding.horizontal),
                         child: SizedBox(
                           height: widget.minHeight,
                           child: FadeTransition(
-                                  opacity:
-                                      Tween(begin: 1.0, end: 0.0).animate(_ac),
+                            opacity: Tween(begin: 1.0, end: 0.0).animate(_ac),
 
-                                  // if the panel is open ignore pointers (touch events) on the collapsed
-                                  // child so that way touch events go through to whatever is underneath
-                                  child: IgnorePointer(
-                                      ignoring: _isPanelOpen,
-                                      child: widget.collapsed),
-                                ),
+                            // if the panel is open ignore pointers (touch events) on the collapsed
+                            // child so that way touch events go through to whatever is underneath
+                            child: IgnorePointer(
+                              ignoring: _isPanelOpen,
+                              child: widget.collapsed,
+                            ),
+                          ),
                         ),
                       ),
                     ],
@@ -434,22 +428,21 @@ class _SlidingUpPanelState extends State<SlidingUpPanel>
     return GestureDetector(
       onVerticalDragUpdate: (DragUpdateDetails dets) =>
           _onGestureSlide(dets.delta.dy),
-      onVerticalDragEnd: (DragEndDetails dets) =>
-          _onGestureEnd(dets.velocity),
+      onVerticalDragEnd: (DragEndDetails dets) => _onGestureEnd(dets.velocity),
       child: child,
     );
 
-    return Listener(
-      onPointerDown: (PointerDownEvent p) =>
-          _vt.addPosition(p.timeStamp, p.position),
-      onPointerMove: (PointerMoveEvent p) {
-        _vt.addPosition(p.timeStamp,
-            p.position); // add current position for velocity tracking
-        _onGestureSlide(p.delta.dy);
-      },
-      onPointerUp: (PointerUpEvent p) => _onGestureEnd(_vt.getVelocity()),
-      child: child,
-    );
+    // return Listener(
+    //   onPointerDown: (PointerDownEvent p) =>
+    //       _vt.addPosition(p.timeStamp, p.position),
+    //   onPointerMove: (PointerMoveEvent p) {
+    //     _vt.addPosition(p.timeStamp,
+    //         p.position); // add current position for velocity tracking
+    //     _onGestureSlide(p.delta.dy);
+    //   },
+    //   onPointerUp: (PointerUpEvent p) => _onGestureEnd(_vt.getVelocity()),
+    //   child: child,
+    // );
   }
 
   // handles the sliding gesture
@@ -548,14 +541,15 @@ class _SlidingUpPanelState extends State<SlidingUpPanel>
 
   void _flingPanelToPosition(double targetPos, double velocity) {
     final Simulation simulation = SpringSimulation(
-        SpringDescription.withDampingRatio(
-          mass: 1.0,
-          stiffness: 500.0,
-          ratio: 1.0,
-        ),
-        _ac.value,
-        targetPos,
-        velocity);
+      SpringDescription.withDampingRatio(
+        mass: 1.0,
+        stiffness: 500.0,
+        ratio: 1.0,
+      ),
+      _ac.value,
+      targetPos,
+      velocity,
+    );
 
     _ac.animateWith(simulation);
   }
@@ -594,16 +588,21 @@ class _SlidingUpPanelState extends State<SlidingUpPanel>
 
   //animate the panel position to value - must
   //be between 0.0 and 1.0
-  Future<void> _animatePanelToPosition(double value,
-      {Duration? duration, Curve curve = Curves.linear}) {
+  Future<void> _animatePanelToPosition(
+    double value, {
+    Duration? duration,
+    Curve curve = Curves.linear,
+  }) {
     assert(0.0 <= value && value <= 1.0);
     return _ac.animateTo(value, duration: duration, curve: curve);
   }
 
   //animate the panel position to the snap point
   //REQUIRES that widget.snapPoint != null
-  Future<void> _animatePanelToSnapPoint(
-      {Duration? duration, Curve curve = Curves.linear}) {
+  Future<void> _animatePanelToSnapPoint({
+    Duration? duration,
+    Curve curve = Curves.linear,
+  }) {
     // assert(widget.snapPoint != null);
     return _ac.animateTo(widget.snapPoint, duration: duration, curve: curve);
   }
@@ -680,25 +679,35 @@ class PanelController {
   /// where 0.0 is fully collapsed and 1.0 is completely open.
   /// (optional) duration specifies the time for the animation to complete
   /// (optional) curve specifies the easing behavior of the animation.
-  Future<void> animatePanelToPosition(double value,
-      {Duration? duration, Curve curve = Curves.linear}) {
+  Future<void> animatePanelToPosition(
+    double value, {
+    Duration? duration,
+    Curve curve = Curves.linear,
+  }) {
     assert(isAttached, "PanelController must be attached to a SlidingUpPanel");
     assert(0.0 <= value && value <= 1.0);
-    return _panelState._animatePanelToPosition(value,
-        duration: duration, curve: curve);
+    return _panelState._animatePanelToPosition(
+      value,
+      duration: duration,
+      curve: curve,
+    );
   }
 
   /// Animates the panel position to the snap point
   /// Requires that the SlidingUpPanel snapPoint property is not null
   /// (optional) duration specifies the time for the animation to complete
   /// (optional) curve specifies the easing behavior of the animation.
-  Future<void> animatePanelToSnapPoint(
-      {Duration? duration, Curve curve = Curves.linear}) {
+  Future<void> animatePanelToSnapPoint({
+    Duration? duration,
+    Curve curve = Curves.linear,
+  }) {
     assert(isAttached, "PanelController must be attached to a SlidingUpPanel");
     // assert(_panelState.widget.snapPoint != null,
     //     "SlidingUpPanel snapPoint property must not be null");
     return _panelState._animatePanelToSnapPoint(
-        duration: duration, curve: curve);
+      duration: duration,
+      curve: curve,
+    );
   }
 
   /// Sets the panel position (without animation).

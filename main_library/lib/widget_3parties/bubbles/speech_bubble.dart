@@ -16,7 +16,6 @@ enum NipLocation {
 }
 
 const defaultNipHeight = 10.0;
-var rotatedNip;
 
 class SpeechBubble extends StatelessWidget {
   /// Creates a widget that emulates a speech bubble.
@@ -44,7 +43,7 @@ class SpeechBubble extends StatelessWidget {
   final NipLocation nipLocation;
 
   /// The color of the body of the [SpeechBubble] and nip.
-  /// Defaultly red.
+  /// Default red.
   final Color color;
 
   /// The [borderRadius] of the [SpeechBubble].
@@ -52,11 +51,11 @@ class SpeechBubble extends StatelessWidget {
   final double borderRadius;
 
   /// The explicitly defined height of the [SpeechBubble].
-  /// The [SpeechBubble] will defaultly enclose its [child].
+  /// The [SpeechBubble] will default enclose its [child].
   final double? height;
 
   /// The explicitly defined width of the [SpeechBubble].
-  /// The [SpeechBubble] will defaultly enclose its [child].
+  /// The [SpeechBubble] will default enclose its [child].
   final double? width;
 
   /// The padding between the child and the edges of the [SpeechBubble].
@@ -114,14 +113,13 @@ class SpeechBubble extends StatelessWidget {
                 -offset + rotatedNipHalfHeight, -offset + rotatedNipHalfHeight);
         alignment = Alignment.topRight;
         break;
-      default:
-    }
+      }
 
     return Stack(
-      alignment: alignment!,
+      alignment: alignment,
       children: <Widget>[
         speechBubble(),
-        nip(nipOffset!),
+        nip(nipOffset),
       ],
     );
   }
