@@ -1,6 +1,6 @@
 name: main_library
 description: Shared Flutter components for paging, loading and error states, forms, maps, networking, and app utilities.
-version: 0.0.9
+version: 0.0.10
 repository: https://github.com/adhamkhwaldeh/LineChart/tree/main/main_library
 issue_tracker: https://github.com/adhamkhwaldeh/LineChart/issues
 
@@ -45,7 +45,7 @@ dependencies:
 
   google_maps_flutter: ^2.6.1
 
-  dartz: ^0.10.0
+#  dartz: ^0.10.0
 
   # Connectivity
   connectivity_plus: ^7.0.0
@@ -59,7 +59,7 @@ dependencies:
   logger: ^2.0.2+1
 
   # UI Widget
-  getwidget: ^7.0.0
+#  getwidget: ^7.0.0
 
   #Shimmer library
   shimmer: ^4.0.0
@@ -88,7 +88,7 @@ dependencies:
   freezed_annotation: ^3.1.0
 
   # Event bus
-  event_bus: ^2.0.0
+#  event_bus: ^2.0.0
 
   # Open url link
   url_launcher: ^6.0.3

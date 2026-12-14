@@ -1,3 +1,6 @@
+## 0.0.10
+-Replace GetWidget by material_UI and remove unused packages
+
 ## 0.0.9
 -update android config and dependencies
 

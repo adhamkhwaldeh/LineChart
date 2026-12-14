@@ -9,18 +9,16 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="200c51af-1d30-4469-9385-8e32dfe6a801" name="Changes" comment="remove unused test and imports">
+    <list default="true" id="200c51af-1d30-4469-9385-8e32dfe6a801" name="Changes" comment="refactor app component and routing">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/components/app_component.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/app_component.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/components/enpal_app.dart" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/components/home_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/home_page.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/get_localization/base_arabic.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/get_localization/base_arabic.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/get_localization/base_english.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/get_localization/base_english.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/get_localization/base_german.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/get_localization/base_german.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/get_localization/base_l10s.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/get_localization/base_l10s.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/helpers/routing_helper.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/helpers/routing_helper.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/main.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/main.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test/home_page_test.dart" beforeDir="false" afterPath="$PROJECT_DIR$/test/home_page_test.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/components/sign_in_component.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/sign_in_component.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/CHANGELOG.md" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/CHANGELOG.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/bottom_sheets/image_picker_bottom_sheet.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/bottom_sheets/image_picker_bottom_sheet.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/components/photo_view/photo_view_component.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/components/photo_view/photo_view_component.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/helpers/location_helper.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/helpers/location_helper.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/pubspec.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pubspec.lock" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -177,7 +175,8 @@
     <MESSAGE value="remove unused hook functions" />
     <MESSAGE value="update android config and dependencies" />
     <MESSAGE value="remove unused test and imports" />
-    <option name="LAST_COMMIT_MESSAGE" value="remove unused test and imports" />
+    <MESSAGE value="refactor app component and routing" />
+    <option name="LAST_COMMIT_MESSAGE" value="refactor app component and routing" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -191,11 +190,6 @@
           <url>file://$PROJECT_DIR$/lib/components/home_page.dart</url>
           <line>22</line>
           <option name="timeStamp" value="2" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="Dart">
-          <url>file://$PROJECT_DIR$/lib/main.dart</url>
-          <line>11</line>
-          <option name="timeStamp" value="3" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

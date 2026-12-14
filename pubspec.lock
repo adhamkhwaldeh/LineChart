@@ -605,14 +605,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.1.0"
-  getwidget:
-    dependency: "direct main"
-    description:
-      name: getwidget
-      sha256: "8824741c1ec45d54f8cfba00ffd63da7527767447dafbe4e922d8ba14834407c"
-      url: "https://pub.dev"
-    source: hosted
-    version: "7.0.2"
   getxm_rx:
     dependency: transitive
     description:
@@ -947,7 +939,7 @@ packages:
       path: main_library
       relative: true
     source: path
-    version: "0.0.9"
+    version: "0.0.10"
   matcher:
     dependency: transitive
     description:

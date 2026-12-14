@@ -1,9 +1,8 @@
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:main_library/helpers/dimensions_helper.dart';
-import 'package:getwidget/getwidget.dart';
+import 'package:material_ui/material_ui.dart' as material_ui;
 
 import 'package:get_x_master/get_x_master.dart';
-import 'package:main_library/helpers/main_image_asset_helper.dart';
 import 'package:main_library/get_localization/base_l10s.dart';
 
 class ImagePickerBottomSheet extends HookWidget {
@@ -15,23 +14,15 @@ class ImagePickerBottomSheet extends HookWidget {
       children: [
         Container(
           color: Colors.transparent,
-          child: GFCard(
-            // height: 2 * MediaQuery.of(context).size.height / 10,
-            boxFit: BoxFit.fitWidth,
+          child: material_ui.Card(
             margin: EdgeInsets.zero,
-            // backgroundColor: Colors.transparent,
-            // color: Colors.transparent,
-            showOverlayImage: false,
-            imageOverlay: AssetImage(
-              MainImageAssetsHelper.icArrowBack24dp,
-            ),
             shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.vertical(
                 bottom: Radius.zero,
                 top: Radius.circular(DimensionsHelper.cardRadiusXLg),
               ),
             ),
-            content: Column(
+            child: Column(
               children: [
                 GestureDetector(
                   child: Text(

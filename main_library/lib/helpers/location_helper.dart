@@ -2,7 +2,7 @@ import 'dart:developer';
 import 'dart:io';
 
 import 'package:get_x_master/get_x_master.dart';
-import 'package:getwidget/getwidget.dart';
+import 'package:material_ui/material_ui.dart' as material_ui;
 import 'package:google_maps_flutter/google_maps_flutter.dart';
 // import 'package:google_maps_place_picker_mb/google_maps_place_picker.dart';
 import 'package:google_maps_location_picker/google_maps_location_picker.dart';
@@ -117,10 +117,7 @@ class LocationHelper {
             //  state == SearchingState.Searching
             //     ? Center(child: CircularProgressIndicator())
             //     :
-            GFButton(
-              type: GFButtonType.solid,
-              shape: GFButtonShape.standard,
-              color: GFColors.PRIMARY,
+            material_ui.FilledButton(
               // text: ChatL10S.add.tr,
               child: Text(
                 BaseL10S.pickHere.tr,

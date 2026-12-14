@@ -2,7 +2,7 @@ import 'package:enpal_assignment/bloc/base_events/sign_in_event.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:get_x_master/get_x_master.dart';
-import 'package:getwidget/getwidget.dart';
+import 'package:material_ui/material_ui.dart' as material_ui;
 import 'package:hooked_bloc/hooked_bloc.dart';
 import 'package:enpal_assignment/helpers/routing_helper.dart';
 import 'package:main_library/bloc/base_state/base_state.dart';
@@ -91,13 +91,10 @@ class SignInComponent extends HookWidget {
                       key: formKey,
                       autovalidateMode: AutovalidateMode.disabled,
                       // child: FittedBox(
-                      child: GFCard(
+                      child: material_ui.Card(
                         // height: 5.7 * Get.height / 10,
 
-                        boxFit: BoxFit.fitWidth,
                         margin: EdgeInsets.zero,
-                        // imageOverlay:
-                        //     AssetImage(MainImageAssetsHelper.icArrowBack24dp),
                         shape: RoundedRectangleBorder(
                           borderRadius: BorderRadius.vertical(
                             top: Radius.circular(
@@ -105,7 +102,7 @@ class SignInComponent extends HookWidget {
                             ),
                           ),
                         ),
-                        content: Column(
+                        child: Column(
                           mainAxisAlignment: MainAxisAlignment.center,
                           children: [
                             Text(
@@ -174,8 +171,8 @@ class SignInComponent extends HookWidget {
                               left: DimensionsHelper.paddingMD,
                               right: DimensionsHelper.paddingMD,
                             ),
-                            GFButton(
-                              text: L10S.SignIn.tr,
+                            material_ui.FilledButton(
+                              child: Text(L10S.SignIn.tr),
                               onPressed: () {
                                 if (formKey.currentState?.validate() ?? false) {
                                   FocusScope.of(context).unfocus();
