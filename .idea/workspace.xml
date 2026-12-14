@@ -9,13 +9,14 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="200c51af-1d30-4469-9385-8e32dfe6a801" name="Changes" comment="-feat(add utility extensions)">
+    <list default="true" id="200c51af-1d30-4469-9385-8e32dfe6a801" name="Changes" comment="remove unused hook functions">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/app/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/android/app/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/android/build.gradle" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main_library/CHANGELOG.md" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/CHANGELOG.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main_library/lib/extensions/hooks/AnimationMapControllerHooks.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/extensions/hooks/AnimationMapControllerHooks.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main_library/lib/extensions/hooks/SuperclusterMutableControllerHooks.dart" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/main_library/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/pubspec.yaml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/pubspec.lock" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -169,7 +170,8 @@
     <MESSAGE value="update material_ui and cupertino_ui dependencies" />
     <MESSAGE value="-refactor(theme): make theme builder dynamic and configurable" />
     <MESSAGE value="-feat(add utility extensions)" />
-    <option name="LAST_COMMIT_MESSAGE" value="-feat(add utility extensions)" />
+    <MESSAGE value="remove unused hook functions" />
+    <option name="LAST_COMMIT_MESSAGE" value="remove unused hook functions" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

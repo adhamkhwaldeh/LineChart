@@ -1,3 +1,6 @@
+## 0.0.9
+-update android config and dependencies
+
 ## 0.0.8
 -Remove unused hook functions
 

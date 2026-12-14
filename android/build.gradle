@@ -7,6 +7,7 @@ allprojects {
 
 ext.androidNdkVersion = '29.0.14206865'
 ext.minSdk = 24
+ext.compileSdk = 37
 ext.targetSdk = 36
 ext.androidBuildToolsVersion = '36.1.0'
 
@@ -20,10 +21,16 @@ subprojects {
     }
 
     plugins.withId('com.android.library') {
+        // These plugin versions can skip Kotlin compilation on AGP 9 in legacy mode.
+        if (project.name in ['emoji_picker_flutter', 'file_picker'] &&
+                rootProject.findProperty('android.builtInKotlin') == 'false') {
+            project.pluginManager.apply('org.jetbrains.kotlin.android')
+        }
+
         androidComponents.finalizeDsl { library ->
             library.ndkVersion = rootProject.androidNdkVersion
             library.buildToolsVersion = rootProject.androidBuildToolsVersion
-            library.compileSdkVersion rootProject.targetSdk
+            library.compileSdkVersion rootProject.compileSdk
 
             library.defaultConfig.minSdk = rootProject.minSdk
             library.defaultConfig.multiDexEnabled = true

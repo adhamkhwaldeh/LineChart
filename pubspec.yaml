@@ -73,21 +73,12 @@ dependencies:
   # Shared preferences
   shared_preferences: ^2.0.3 #for storing user credentials persistence
 
-  #riverpod I'm using it for data binding before that I was using provider which is built upon inherited widget and inherited model
-  # but riverpod use different technique and approach where riverpod is not a widget
-  # riverpod: ^2.4.9
-  # flutter_riverpod: ^2.4.9
-  # riverpod_annotation: ^2.4.9
-  # hooks_riverpod: ^2.4.9
-
   # Web responsive
   sizer: ^3.0.5
   sizer_pro: ^2.2.0
 
   #Chart
   syncfusion_flutter_charts: ^35.2.17
-
-  # syncfusion_officechart: ^24.2.8
 
   #To relaunch the application after changing the language or the theme
   flutter_phoenix: ^1.0.0
@@ -103,12 +94,9 @@ dependencies:
   # Paging options
   infinite_scroll_pagination: ^6.0.0
 
-  bloc_test: any
-  material_ui: any
-  mocktail: any
-dependency_overrides:
-  google_api_headers: ^5.4.5
-  package_info_plus: ^10.2.2
+  bloc_test: ^10.0.2
+  material_ui: ^1.13.0
+  mocktail: ^1.0.5
 
 dev_dependencies:
   flutter_test:

@@ -76,3 +76,7 @@ doc/api/
 
 /demos/
 /devtools_options.yaml
+/android/.kotlin/
+.idea
+
+

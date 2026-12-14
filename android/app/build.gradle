@@ -23,7 +23,7 @@ if (flutterVersionName == null) {
 
 android {
     namespace "com.enpal.assignment.enpal_assignment"
-     compileSdkVersion rootProject.targetSdk
+     compileSdkVersion rootProject.compileSdk
      buildToolsVersion rootProject.androidBuildToolsVersion
      ndkVersion = rootProject.androidNdkVersion
 
