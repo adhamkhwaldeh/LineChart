@@ -1,103 +1,46 @@
-import 'package:enpal_assignment/themes/app_dark_theme.dart';
-import 'package:get_x_master/get_x_master.dart';
-import 'package:enpal_assignment/components/splash_component.dart';
-import 'package:sizer/sizer.dart';
+import 'package:enpal_assignment/components/home_page.dart';
+import 'package:enpal_assignment/di/di.dart';
 import 'package:enpal_assignment/di/env.dart';
 import 'package:enpal_assignment/get_localization/base_l10s.dart';
 import 'package:enpal_assignment/get_localization/messages_translations.dart';
+import 'package:enpal_assignment/repositories/general_repository.dart';
 import 'package:enpal_assignment/themes/app_light_theme.dart';
+import 'package:enpal_assignment/themes/app_dark_theme.dart';
+import 'package:get_x_master/get_x_master.dart';
+import 'package:main_library/themes/theme_helper.dart' as ThemeHelper;
+import 'package:sizer/sizer.dart';
 
 class AppComponent extends StatelessWidget {
   const AppComponent({super.key});
 
+  // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
+    var generalRepository = getIt<GeneralRepository>();
     return Sizer(
       builder: (context, orientation, deviceType) => GetMaterialApp(
         translations: MessagesTranslations(), // your translations
-        // supportedLocales: [Locale('en'), Locale('ar')],
+        supportedLocales: const [Locale('en'), Locale('ar'), Locale('de')],
 
-        // .map(
-        //     (language) => Locale(language.languageCode, language.countryCode))
-        // .toList(),
-        locale:
-            const Locale('en'), // translations will be displayed in that locale
+        locale: Get.deviceLocale,
+
         fallbackLocale: const Locale('en'),
-        debugShowCheckedModeBanner: false,
-        // themeMode: ThemeMode.,
+        enableLog: true,
+        themeMode: ThemeHelper.modeFor(generalRepository.isDarkTheme()),
         theme: AppLightTheme.themeData,
         darkTheme: AppDarkTheme.themeData,
         localizationsDelegates: GlobalMaterialLocalizations.delegates,
-        home: MaterialApp(
-          title: BaseL10S.enpalApp.tr,
-          debugShowCheckedModeBanner: Env.data.debugShowCheckedModeBanner,
-          debugShowMaterialGrid: Env.data.debugShowMaterialGrid,
-          // onGenerateRoute: Application.router.generator,
-          home:  const SplashComponent(),
-          navigatorObservers: [GetObserver()],
-          theme: AppLightTheme.themeData,
-          darkTheme: AppDarkTheme.themeData,
-          // darkTheme: DarkTheme.themeData,
-          // theme: AppThemeDataFactory.prepareThemeData(),
+        debugShowCheckedModeBanner: Env.data.debugShowCheckedModeBanner,
+        debugShowMaterialGrid: Env.data.debugShowMaterialGrid,
+        navigatorObservers: [
+          GetObserver(),
+          NavigatorObserver(),
+          RouteObserver(),
+        ],
+        title: BaseL10S.testApp.tr,
 
-          // localizationsDelegates: [
-          //   GlobalMaterialLocalizations.delegate,
-          //   GlobalWidgetsLocalizations.delegate,
-          //   GlobalCupertinoLocalizations.delegate,
-          // ],
-          // builder: (BuildContext c, Widget w) {
-          //   ScreenHelper.init(width: 750, height: 1334, allowFontScaling: true);
-          //   // ScreenUtil.instance =
-          //   //     ScreenUtil(width: 750, height: 1334, allowFontScaling: true)
-          //   //       ..init(c);
-          //   if (!kIsWeb) {
-          //     final MediaQueryData data = MediaQuery.of(c);
-          //     return MediaQuery(
-          //       data: data.copyWith(textScaleFactor: 1.0),
-          //       child: w,
-          //     );
-          //   }
-          //   return w;
-          // },
-
-          // ThemeData(
-          //   primarySwatch: Colors.green,
-          // ),
-          // locale: Locale(
-          //   _appStore.language.locale,
-          //   _appStore.language.countryCode,
-          // ),
-          // supportedLocales: [Locale('en'), Locale('ar')]
-          // .map((language) =>
-          //     Locale(language.locale, language.countryCode))
-          // .toList()
-          // localizationsDelegates: [
-          //   L10n.delegate,
-          //   GlobalMaterialLocalizations.delegate,
-          //   GlobalWidgetsLocalizations.delegate,
-          //   GlobalCupertinoLocalizations.delegate,
-          // ],
-          // localeResolutionCallback: (locale, supportedLocales) {
-          //   if (locale == null) {
-          //     return supportedLocales.first;
-          //   }
-
-          //   // Check if the current device locale is supported
-          //   return supportedLocales.firstWhere(
-          //     (supportedLocale) =>
-          //         supportedLocale.languageCode == locale.languageCode,
-          //     orElse: () => supportedLocales.first,
-          //   );
-          // },
-        ),
+        home: const HomePage(),
       ),
     );
-
-    // MaterialApp(
-    //   title: 'Flutter Coding Challenge',
-    //   darkTheme: ThemeData.dark(),
-    //   themeMode: ThemeMode.dark,
-    //   home: const SplashComponent(),
-    // );
   }
 }

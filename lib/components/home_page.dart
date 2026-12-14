@@ -7,6 +7,7 @@ import 'package:enpal_assignment/data/models/monitoring_model.dart';
 import 'package:enpal_assignment/di/di.dart';
 import 'package:enpal_assignment/dialogs/change_language_dialog.dart';
 import 'package:enpal_assignment/get_localization/base_l10s.dart';
+import 'package:enpal_assignment/helpers/routing_helper.dart';
 import 'package:main_library/helpers/date_helper.dart';
 import 'package:enpal_assignment/repositories/cache_repository.dart';
 import 'package:enpal_assignment/repositories/general_repository.dart';
@@ -82,8 +83,14 @@ class HomePage extends HookWidget {
             );
           },
         ),
-        title: Text(BaseL10S.enpalApp.tr),
+        title: Text(BaseL10S.testApp.tr),
         actions: [
+          IconButton(
+            icon: const Icon(Icons.person),
+            onPressed: () {
+              RoutingHelper.startSplashComponent();
+            },
+          ),
           IconButton(
             icon: const Icon(Icons.language),
             onPressed: () {

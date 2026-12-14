@@ -1,5 +1,5 @@
 class BaseL10S {
-  static const String enpalApp = "Enpal App";
+  static const String testApp = "Test App";
 
   static const String solar = "solar";
 

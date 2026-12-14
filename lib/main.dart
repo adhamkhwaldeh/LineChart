@@ -1,4 +1,4 @@
-import 'package:enpal_assignment/components/enpal_app.dart';
+import 'package:enpal_assignment/components/app_component.dart';
 import 'package:enpal_assignment/di/env.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:enpal_assignment/di/di.dart' as di;
@@ -34,7 +34,7 @@ Future<void> main() async {
   runApp(
     // To relaunch
     Phoenix(
-      child: const EnpalApp(),
+      child: const AppComponent(),
     ),
   );
 }

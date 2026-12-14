@@ -1,5 +1,5 @@
 import 'package:enpal_assignment/bloc/base_events/monitoring_event.dart';
-import 'package:enpal_assignment/components/enpal_app.dart';
+import 'package:enpal_assignment/components/app_component.dart';
 import 'package:enpal_assignment/data/enums/monitoring_type_enum.dart';
 import 'package:enpal_assignment/data/models/monitoring_filter_model.dart';
 import 'package:enpal_assignment/data/models/monitoring_model.dart';
@@ -83,7 +83,7 @@ void main() {
           //         .getMonitoring(defaultFilter.copyWith(forceUpdate: true)))
           //     .thenAnswer((_) async => mockedData);
 
-          await tester.pumpWidget(const EnpalApp());
+          await tester.pumpWidget(const AppComponent());
 
           // Verify the initial state
           expect(

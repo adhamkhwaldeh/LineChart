@@ -3,7 +3,7 @@ import 'package:enpal_assignment/get_localization/l10S.dart';
 
 class BaseEnglish {
   static Map<String, String> baseEnglish = {
-    BaseL10S.enpalApp: "Enpal App",
+    BaseL10S.testApp: "Enpal App",
     BaseL10S.solar: "Solar",
     BaseL10S.house: "House",
     BaseL10S.battery: "Battery",
