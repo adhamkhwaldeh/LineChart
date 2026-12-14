@@ -8,7 +8,6 @@ Copyright: © 2020, Akshath Jain. All rights reserved.
 Licensing: More information can be found here: https://github.com/akshathjain/sliding_up_panel/blob/master/LICENSE
 */
 
-import 'package:flutter/gestures.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'dart:math';
