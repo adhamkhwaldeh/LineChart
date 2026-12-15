@@ -9,19 +9,7 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="200c51af-1d30-4469-9385-8e32dfe6a801" name="Changes" comment="refactor location picker and migrate to riverpod">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java" beforeDir="false" afterPath="$PROJECT_DIR$/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/android/app/src/main/res/values/styles.xml" beforeDir="false" afterPath="$PROJECT_DIR$/android/app/src/main/res/values/styles.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ios/Runner/GeneratedPluginRegistrant.m" beforeDir="false" afterPath="$PROJECT_DIR$/ios/Runner/GeneratedPluginRegistrant.m" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/components/app_component.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/app_component.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/components/home_component.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/home_component.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/components/home_page.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/home_page.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main_library/CHANGELOG.md" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/CHANGELOG.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main_library/lib/helpers/flutter_status_bar_color_helper.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/helpers/flutter_status_bar_color_helper.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main_library/lib/widget_extensions/widget_extensions.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/widget_extensions/widget_extensions.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main_library/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/pubspec.yaml" afterDir="false" />
-    </list>
+    <list default="true" id="200c51af-1d30-4469-9385-8e32dfe6a801" name="Changes" comment="add status bar control and safe area extension" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -180,7 +168,8 @@
     <MESSAGE value="refactor app component and routing" />
     <MESSAGE value="replace getwidget with material_ui" />
     <MESSAGE value="refactor location picker and migrate to riverpod" />
-    <option name="LAST_COMMIT_MESSAGE" value="refactor location picker and migrate to riverpod" />
+    <MESSAGE value="add status bar control and safe area extension" />
+    <option name="LAST_COMMIT_MESSAGE" value="add status bar control and safe area extension" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

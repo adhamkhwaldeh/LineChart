@@ -1,3 +1,6 @@
+## 0.0.13
+-Refactor `LocalizationHelper.isLTR` to use `Bidi.isRtlLanguage` and add unit tests for LTR and RTL locales.
+
 ## 0.0.12
 -add status bar control and safe area extension
 
