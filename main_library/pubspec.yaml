@@ -1,6 +1,6 @@
 name: main_library
 description: Shared Flutter components for paging, loading and error states, forms, maps, networking, and app utilities.
-version: 0.0.11
+version: 0.0.12
 repository: https://github.com/adhamkhwaldeh/LineChart/tree/main/main_library
 issue_tracker: https://github.com/adhamkhwaldeh/LineChart/issues
 
@@ -84,6 +84,7 @@ dependencies:
 
   material_ui: ^1.13.0
   cupertino_ui: ^1.1.8
+  status_bar_control: ^4.0.0
 
 dev_dependencies:
   flutter_test:

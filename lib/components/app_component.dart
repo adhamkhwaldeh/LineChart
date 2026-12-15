@@ -7,6 +7,7 @@ import 'package:enpal_assignment/repositories/general_repository.dart';
 import 'package:enpal_assignment/themes/app_light_theme.dart';
 import 'package:enpal_assignment/themes/app_dark_theme.dart';
 import 'package:get_x_master/get_x_master.dart';
+import 'package:main_library/base/status_bar_hook.dart';
 import 'package:main_library/themes/theme_helper.dart' as ThemeHelper;
 import 'package:sizer/sizer.dart';
 
@@ -16,6 +17,7 @@ class AppComponent extends StatelessWidget {
   // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
+
     var generalRepository = getIt<GeneralRepository>();
     return Sizer(
       builder: (context, orientation, deviceType) => GetMaterialApp(

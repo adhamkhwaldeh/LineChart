@@ -1,3 +1,6 @@
+## 0.0.12
+-add status bar control and safe area extension
+
 ## 0.0.11
 -refactor location picker
 

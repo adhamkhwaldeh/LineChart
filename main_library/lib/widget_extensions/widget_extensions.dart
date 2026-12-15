@@ -6,18 +6,15 @@ import 'package:material_ui/material_ui.dart' show Theme, kThemeChangeDuration;
 
 extension WidgetsExtension on Widget {
   /// Controls visibility and optionally preserves layout space.
-  Widget hide({
-    Key? key,
-    bool isVisible = false,
-    bool maintainSize = false,
-  }) => Visibility(
-    key: key,
-    visible: isVisible,
-    maintainSize: maintainSize,
-    maintainAnimation: maintainSize,
-    maintainState: maintainSize,
-    child: this,
-  );
+  Widget hide({Key? key, bool isVisible = false, bool maintainSize = false}) =>
+      Visibility(
+        key: key,
+        visible: isVisible,
+        maintainSize: maintainSize,
+        maintainAnimation: maintainSize,
+        maintainState: maintainSize,
+        child: this,
+      );
 
   /// Constrains this widget to the given width.
   Widget w(double width, {Key? key}) =>
@@ -71,24 +68,30 @@ extension WidgetsExtension on Widget {
       );
 
   /// Aligns this widget to the center of the left edge.
-  Align objectCenterLeft({Key? key, double? heightFactor, double? widthFactor}) =>
-      Align(
-        key: key,
-        alignment: Alignment.centerLeft,
-        heightFactor: heightFactor,
-        widthFactor: widthFactor,
-        child: this,
-      );
+  Align objectCenterLeft({
+    Key? key,
+    double? heightFactor,
+    double? widthFactor,
+  }) => Align(
+    key: key,
+    alignment: Alignment.centerLeft,
+    heightFactor: heightFactor,
+    widthFactor: widthFactor,
+    child: this,
+  );
 
   /// Aligns this widget to the center of the top edge.
-  Align objectTopCenter({Key? key, double? heightFactor, double? widthFactor}) =>
-      Align(
-        key: key,
-        alignment: Alignment.topCenter,
-        heightFactor: heightFactor,
-        widthFactor: widthFactor,
-        child: this,
-      );
+  Align objectTopCenter({
+    Key? key,
+    double? heightFactor,
+    double? widthFactor,
+  }) => Align(
+    key: key,
+    alignment: Alignment.topCenter,
+    heightFactor: heightFactor,
+    widthFactor: widthFactor,
+    child: this,
+  );
 
   /// Sets the width to the current media size.
   Widget wFull(BuildContext context, {Key? key}) =>
@@ -127,9 +130,11 @@ extension WidgetsExtension on Widget {
         width: width ?? shortestSide,
         height: height ?? shortestSide / 4,
         duration: kThemeChangeDuration,
-        decoration: customDecoration ??
+        decoration:
+            customDecoration ??
             BoxDecoration(
-              color: backgroundColor ??
+              color:
+                  backgroundColor ??
                   (theme.brightness == Brightness.dark
                       ? theme.primaryColorLight
                       : theme.primaryColorDark),
@@ -163,16 +168,31 @@ extension WidgetsExtension on Widget {
 
   /// Makes any widget clickable with tap handling and a click cursor on pointer devices.
   Widget onTap(
-      VoidCallback? onTap, {
-        HitTestBehavior behavior = HitTestBehavior.deferToChild,
-      }) =>
-      MouseRegion(
-        cursor: SystemMouseCursors.click,
-        child: GestureDetector(
-          behavior: behavior,
-          onTap: onTap,
-          child: this,
-        ),
-      );
+    VoidCallback? onTap, {
+    HitTestBehavior behavior = HitTestBehavior.deferToChild,
+  }) => MouseRegion(
+    cursor: SystemMouseCursors.click,
+    child: GestureDetector(behavior: behavior, onTap: onTap, child: this),
+  );
 
+  Widget safeArea({
+    Key? key,
+    bool left = true,
+    bool top = true,
+    bool right = true,
+    bool bottom = true,
+    EdgeInsets minimum = EdgeInsets.zero,
+    bool maintainBottomViewPadding = false,
+  }) {
+    return SafeArea(
+      key: key,
+      left: left,
+      top: top,
+      right: right,
+      bottom: bottom,
+      minimum: minimum,
+      maintainBottomViewPadding: maintainBottomViewPadding,
+      child: this,
+    );
+  }
 }

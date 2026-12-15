@@ -48,6 +48,12 @@
 @import sqflite_darwin;
 #endif
 
+#if __has_include(<status_bar_control/StatusBarControlPlugin.h>)
+#import <status_bar_control/StatusBarControlPlugin.h>
+#else
+@import status_bar_control;
+#endif
+
 #if __has_include(<url_launcher_ios/URLLauncherPlugin.h>)
 #import <url_launcher_ios/URLLauncherPlugin.h>
 #else
@@ -64,6 +70,7 @@
   [PointerInterceptorIosPlugin registerWithRegistrar:[registry registrarForPlugin:@"PointerInterceptorIosPlugin"]];
   [SharedPreferencesPlugin registerWithRegistrar:[registry registrarForPlugin:@"SharedPreferencesPlugin"]];
   [SqflitePlugin registerWithRegistrar:[registry registrarForPlugin:@"SqflitePlugin"]];
+  [StatusBarControlPlugin registerWithRegistrar:[registry registrarForPlugin:@"StatusBarControlPlugin"]];
   [URLLauncherPlugin registerWithRegistrar:[registry registrarForPlugin:@"URLLauncherPlugin"]];
 }
 

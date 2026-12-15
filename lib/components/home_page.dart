@@ -8,6 +8,7 @@ import 'package:enpal_assignment/di/di.dart';
 import 'package:enpal_assignment/dialogs/change_language_dialog.dart';
 import 'package:enpal_assignment/get_localization/base_l10s.dart';
 import 'package:enpal_assignment/helpers/routing_helper.dart';
+import 'package:main_library/base/status_bar_hook.dart';
 import 'package:main_library/helpers/date_helper.dart';
 import 'package:enpal_assignment/repositories/cache_repository.dart';
 import 'package:enpal_assignment/repositories/general_repository.dart';
@@ -22,12 +23,14 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_hooks/flutter_hooks.dart' hide useTabController;
 import 'package:get_x_master/get_x_master.dart';
 import 'package:main_library/bloc/base_state/base_state.dart';
+import 'package:main_library/widget_extensions/widget_extensions.dart';
 
 class HomePage extends HookWidget {
   const HomePage({super.key});
 
   @override
   Widget build(BuildContext context) {
+    useStatusBarColor(Get.theme.primaryColor);
     final theme = Theme.of(context);
     final tabController = useTabController(initialLength: 3);
 
@@ -234,7 +237,8 @@ class HomePage extends HookWidget {
             ),
           ),
         ],
-      ),
+      ).safeArea(top: false),
+
       /*
       body: Scaffold(
         appBar: TabBar(

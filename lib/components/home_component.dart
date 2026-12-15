@@ -15,6 +15,7 @@ import 'package:main_library/data/filterModel/base_filter_model.dart';
 import 'package:main_library/list_builder/shimmer_list_builder.dart';
 import 'package:main_library/paging/widget_paginate_exception/empty_list_indicator.dart';
 import 'package:main_library/paging/widget_paginate_exception/no_more_data_widget.dart';
+import 'package:main_library/widget_extensions/widget_extensions.dart';
 
 class HomeComponent extends HookWidget {
   const HomeComponent({super.key});
@@ -110,7 +111,7 @@ class HomeComponent extends HookWidget {
                 Get.theme.inputDecorationTheme.enabledBorder?.borderSide.color,
           ),
         ),
-      ),
+      ).safeArea(top: false),
     );
   }
 }
