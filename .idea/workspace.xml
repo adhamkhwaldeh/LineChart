@@ -9,15 +9,16 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="200c51af-1d30-4469-9385-8e32dfe6a801" name="Changes" comment="refactor app component and routing">
+    <list default="true" id="200c51af-1d30-4469-9385-8e32dfe6a801" name="Changes" comment="replace getwidget with material_ui">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java" beforeDir="false" afterPath="$PROJECT_DIR$/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ios/Runner/GeneratedPluginRegistrant.m" beforeDir="false" afterPath="$PROJECT_DIR$/ios/Runner/GeneratedPluginRegistrant.m" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/lib/components/sign_in_component.dart" beforeDir="false" afterPath="$PROJECT_DIR$/lib/components/sign_in_component.dart" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main_library/CHANGELOG.md" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/CHANGELOG.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main_library/lib/bottom_sheets/image_picker_bottom_sheet.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/bottom_sheets/image_picker_bottom_sheet.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main_library/lib/components/photo_view/photo_view_component.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/components/photo_view/photo_view_component.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/lib/helpers/location_geo_locator_helper.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/helpers/location_geo_locator_helper.dart" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main_library/lib/helpers/location_helper.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/lib/helpers/location_helper.dart" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main_library/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/pubspec.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pubspec.lock" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pubspec.lock" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/pubspec.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -176,7 +177,8 @@
     <MESSAGE value="update android config and dependencies" />
     <MESSAGE value="remove unused test and imports" />
     <MESSAGE value="refactor app component and routing" />
-    <option name="LAST_COMMIT_MESSAGE" value="refactor app component and routing" />
+    <MESSAGE value="replace getwidget with material_ui" />
+    <option name="LAST_COMMIT_MESSAGE" value="replace getwidget with material_ui" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

@@ -7,7 +7,7 @@ import 'package:hooked_bloc/hooked_bloc.dart';
 import 'package:enpal_assignment/helpers/routing_helper.dart';
 import 'package:main_library/bloc/base_state/base_state.dart';
 import 'package:main_library/bloc/helpers/base_state_helper.dart';
-import 'package:provider/provider.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart' as riverpod;
 import 'package:enpal_assignment/bloc/sign_in_bloc.dart';
 import 'package:enpal_assignment/data/posts/sign_in_model.dart';
 import 'package:enpal_assignment/data/responses/sign_in_response.dart';
@@ -21,6 +21,16 @@ import 'package:enpal_assignment/repositories/account_repository.dart';
 import 'package:enpal_assignment/repositories/faked/faked_account_repository.dart';
 import 'package:enpal_assignment/repositories/general_repository.dart';
 import 'package:main_library/widgets/code_first_progress_dialog.dart';
+
+class _SignInForm extends riverpod.Notifier<SignInModel> {
+  @override
+  SignInModel build() => SignInModel(email: 'xyz@gmail.com');
+
+  void setEmail(String email) => state = SignInModel(email: email);
+}
+
+final _signInFormProvider = riverpod
+    .NotifierProvider.autoDispose<_SignInForm, SignInModel>(_SignInForm.new);
 
 class SignInComponent extends HookWidget {
   const SignInComponent({super.key});
@@ -57,17 +67,15 @@ class SignInComponent extends HookWidget {
       );
     });
 
-    final memoModel = useMemoized(() => SignInModel(email: "xyz@gmail.com"));
-
     final formKey = useMemoized(() => GlobalKey<FormState>());
 
     return Scaffold(
       appBar: AppBar(title: Text(L10S.SignIn.tr)),
-      body: ProxyProvider0<SignInModel>(
-        create: (context) => memoModel,
-        update: (context, value) => value ?? memoModel,
-        child: Consumer<SignInModel>(
-          builder: (context, model, child) {
+      body: riverpod.ProviderScope(
+        overrides: [_signInFormProvider.overrideWith(_SignInForm.new)],
+        child: riverpod.Consumer(
+          builder: (context, ref, child) {
+            final model = ref.watch(_signInFormProvider);
             return SingleChildScrollView(
               child: Stack(
                 children: [
@@ -132,10 +140,10 @@ class SignInComponent extends HookWidget {
                                   16,
                                 ),
                               ),
-                              controller: TextEditingController(
-                                text: model.email,
-                              ),
-                              onChanged: (newValue) => model.email = newValue,
+                              initialValue: model.email,
+                              onChanged: ref
+                                  .read(_signInFormProvider.notifier)
+                                  .setEmail,
                               validator: (value) {
                                 if (value == null || value.isEmpty) {
                                   return L10S.Please_enter_email_address.tr;
@@ -176,7 +184,11 @@ class SignInComponent extends HookWidget {
                               onPressed: () {
                                 if (formKey.currentState?.validate() ?? false) {
                                   FocusScope.of(context).unfocus();
-                                  bloc.add(SignInEventAuth(model.email));
+                                  bloc.add(
+                                    SignInEventAuth(
+                                      ref.read(_signInFormProvider).email,
+                                    ),
+                                  );
                                 }
                               },
                             ).paddingAll(DimensionsHelper.paddingMD),

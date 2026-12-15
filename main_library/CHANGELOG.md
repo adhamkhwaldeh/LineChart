@@ -1,3 +1,6 @@
+## 0.0.11
+-refactor location picker
+
 ## 0.0.10
 -Replace GetWidget by material_UI and remove unused packages
 
