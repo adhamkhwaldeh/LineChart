@@ -1,3 +1,6 @@
+## 0.0.14
+-Include the assets in the release
+
 ## 0.0.13
 -Refactor `LocalizationHelper.isLTR` to use `Bidi.isRtlLanguage` and add unit tests for LTR and RTL locales.
 

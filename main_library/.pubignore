@@ -8,3 +8,6 @@ pubspec_overrides.yaml
 
 # Ship generated parts referenced by the package's Dart sources.
 !/lib/**/*.g.dart
+
+# Ship assets 
+!/assets/

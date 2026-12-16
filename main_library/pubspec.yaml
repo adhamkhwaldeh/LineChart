@@ -1,6 +1,6 @@
 name: main_library
 description: Shared Flutter components for paging, loading and error states, forms, maps, networking, and app utilities.
-version: 0.0.13
+version: 0.0.14
 repository: https://github.com/adhamkhwaldeh/LineChart/tree/main/main_library
 issue_tracker: https://github.com/adhamkhwaldeh/LineChart/issues
 
@@ -113,11 +113,6 @@ flutter:
   assets:
     - assets/
     - assets/images/
-  # To add assets to your package, add an assets section, like this:
-  # assets:
-  #   - images/a_dot_burr.jpeg
-  #   - images/a_dot_ham.jpeg
-  #
   # For details regarding assets in packages, see
   # https://flutter.dev/assets-and-images/#from-packages
   #
