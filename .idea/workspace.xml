@@ -9,11 +9,12 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="200c51af-1d30-4469-9385-8e32dfe6a801" name="Changes" comment="Refactor `LocalizationHelper.isLTR` to use `Bidi.isRtlLanguage` and add unit tests for LTR and RTL locales.">
+    <list default="true" id="200c51af-1d30-4469-9385-8e32dfe6a801" name="Changes" comment="include assets in release">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main_library/.pubignore" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/.pubignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main_library/CHANGELOG.md" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/CHANGELOG.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main_library/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/pubspec.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/gradle.properties" beforeDir="false" afterPath="$PROJECT_DIR$/android/gradle.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" afterPath="$PROJECT_DIR$/android/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/android/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/android/settings.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_library/test/main_library_test.dart" beforeDir="false" afterPath="$PROJECT_DIR$/main_library/test/main_library_test.dart" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -175,7 +176,8 @@
     <MESSAGE value="refactor location picker and migrate to riverpod" />
     <MESSAGE value="add status bar control and safe area extension" />
     <MESSAGE value="Refactor `LocalizationHelper.isLTR` to use `Bidi.isRtlLanguage` and add unit tests for LTR and RTL locales." />
-    <option name="LAST_COMMIT_MESSAGE" value="Refactor `LocalizationHelper.isLTR` to use `Bidi.isRtlLanguage` and add unit tests for LTR and RTL locales." />
+    <MESSAGE value="include assets in release" />
+    <option name="LAST_COMMIT_MESSAGE" value="include assets in release" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

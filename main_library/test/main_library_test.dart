@@ -1,6 +1,7 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:get_x_master/get_x_master.dart';
+import 'package:main_library/helpers/localization_helper.dart';
 import 'package:main_library/main_library.dart';
 
 void main() {
